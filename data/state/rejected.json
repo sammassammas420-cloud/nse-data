@@ -1,0 +1,5 @@
+{
+ "eq:2025-10-22": "DATE1 '21-Oct-2025' does not match file date 2025-10-22",
+ "eq:2025-11-05": "DATE1 '04-Nov-2025' does not match file date 2025-11-05",
+ "eq:2025-12-25": "DATE1 '24-Dec-2025' does not match file date 2025-12-25"
+}
