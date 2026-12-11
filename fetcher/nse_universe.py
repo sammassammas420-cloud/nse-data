@@ -17,7 +17,9 @@ import json
 import sys
 from urllib.parse import quote
 
-from nse_fetch import DATA, NSE, flush_log, log, now_ist, read_json, write_json
+import requests
+
+from nse_fetch import DATA, NSE, STATE, flush_log, log, now_ist, read_json, write_json
 
 ALL_INDICES_URL = "https://www.nseindia.com/api/allIndices"
 INDEX_URL = "https://www.nseindia.com/api/equity-stockIndices?index={}"
@@ -25,40 +27,76 @@ REFERER = "https://www.nseindia.com/market-data/live-equity-market"
 UNI = DATA / "universe"
 APP = DATA / "app"
 FFMC_KEYS = ("ffmc", "freeFloatMarketCap", "ffMktCap")
+# NSE lists these two as sectoral indices, but its allIndices feed files them under "derivatives"
+ALSO_SECTORAL = ["NIFTY BANK", "NIFTY FINANCIAL SERVICES"]
+WARM_PAGES = ["https://www.nseindia.com/", REFERER]
+DEBUG = {"samples": []}
+
+
+def warm(nse):
+    """Visit the home page and the live-market page so the session holds all cookies."""
+    for url in WARM_PAGES:
+        nse._pause()
+        try:
+            r = nse.s.get(url, timeout=20)
+            log("warmup", url, r.status_code, len(r.content))
+        except requests.RequestException as e:
+            log("warmup", url, "ERR", 0, type(e).__name__)
 
 
 def get_json(nse, url, kind):
     result, text = nse.get(url, kind, referer=REFERER)
     if result != "ok":
-        return None
+        return None, result, text
     try:
-        return json.loads(text)
+        return json.loads(text), result, text
     except ValueError:
         log(kind, url, "PARSE", len(text), "not JSON")
-        return None
+        return None, "not JSON", text
+
+
+def note_debug(url, result, text):
+    if len(DEBUG["samples"]) < 3:
+        DEBUG["samples"].append({"url": url, "result": result, "bytes": len(text or ""),
+                                 "start": (text or "")[:800]})
 
 
 def index_groups(nse):
-    data = get_json(nse, ALL_INDICES_URL, "allidx") or {}
+    data, result, text = get_json(nse, ALL_INDICES_URL, "allidx")
     groups = {"SECTORAL": [], "THEMATIC": []}
-    for item in data.get("data", []):
+    items = data.get("data", []) if isinstance(data, dict) else []
+    if not items:
+        note_debug(ALL_INDICES_URL, result, text)
+        return groups
+    for item in items:
         key = str(item.get("key", "")).upper()
         name = str(item.get("index", "")).strip()
         if not name:
             continue
-        if "SECTORAL" in key:
+        if "SECTORAL" in key or name.upper() in ALSO_SECTORAL:
             groups["SECTORAL"].append(name)
         elif "THEMATIC" in key:
             groups["THEMATIC"].append(name)
+    for name in ALSO_SECTORAL:
+        if name not in [g.upper() for g in groups["SECTORAL"]]:
+            groups["SECTORAL"].insert(0, name)
     return groups
 
 
 def members(nse, index_name):
     """Return {symbol: ffmc or None} for one index."""
     url = INDEX_URL.format(quote(index_name.upper(), safe=""))
-    data = get_json(nse, url, "index") or {}
+    items = []
+    for attempt in range(2):
+        data, result, text = get_json(nse, url, "index")
+        items = data.get("data") if isinstance(data, dict) else None
+        if items:
+            break
+        note_debug(url, result, text)
+        if attempt == 0 and not nse.blocked:
+            warm(nse)
     out = {}
-    for item in data.get("data", []):
+    for item in items or []:
         sym = str(item.get("symbol", "")).strip()
         if not sym or sym.upper() == index_name.upper() or item.get("priority") == 1:
             continue
@@ -81,6 +119,12 @@ def weights(member_map):
         return {s: None for s in member_map}
     total = sum(values)
     return {s: round(v / total * 100, 4) for s, v in member_map.items()}
+
+
+def save_debug(nse):
+    DEBUG["cookies"] = sorted(nse.s.cookies.keys())
+    DEBUG["time_ist"] = now_ist().strftime("%Y-%m-%d %H:%M")
+    write_json(STATE / "universe_debug.json", DEBUG)
 
 
 def read_nifty50():
@@ -115,10 +159,11 @@ def main():
         return 1
 
     nse = NSE()
-    nse.warm_up()
+    warm(nse)
     groups = index_groups(nse)
-    if not groups["SECTORAL"]:
-        print("ERROR: could not read NSE's sectoral index list.")
+    if len(groups["SECTORAL"]) <= len(ALSO_SECTORAL):
+        print("ERROR: could not read NSE's index list.")
+        save_debug(nse)
         flush_log()
         return 1
 
@@ -135,12 +180,13 @@ def main():
             table.append([group, name, sym, "" if ffmc is None else ffmc, "" if w[sym] is None else w[sym]])
             memb.setdefault(sym, []).append((group, name, w[sym], len(m)))
 
-    for name in groups["SECTORAL"]:
-        if nse.blocked:
-            break
+    for i, name in enumerate(groups["SECTORAL"]):
+        if nse.blocked or (i >= 3 and len(failed) == i):
+            break  # blocked, or the first 3 indices all came back empty: NSE is refusing this API
         add_index("SECTORAL", name)
+    sectoral_done = len(failed) < len(groups["SECTORAL"]) and not (len(failed) >= 3 and not memb)
     no_sector = [s for s in n50 if not any(x[0] == "SECTORAL" for x in memb.get(s, []))]
-    if no_sector:
+    if no_sector and sectoral_done:
         for name in groups["THEMATIC"]:
             if nse.blocked:
                 break
@@ -152,6 +198,13 @@ def main():
     prev = read_json(UNI / "sector_map.json", {})
     sector_failed = [n for n in failed if n in groups["SECTORAL"]]
     unsure = bool(sector_failed) or nse.blocked  # incomplete data must not change the mapping
+    incomplete = nse.blocked or not memb or len(sector_failed) * 2 > len(groups["SECTORAL"])
+    if incomplete:
+        save_debug(nse)
+        if prev.get("map"):
+            print("Too many indices failed - keeping the last good mapping unchanged.")
+            flush_log()
+            return 1
     keep = bool(prev.get("map")) and (prev.get("signature") == signature or unsure)
     mapping = dict(prev["map"]) if keep else {}
     locked_since = prev.get("locked_since", now) if keep else now
@@ -200,11 +253,14 @@ def main():
         "unmapped": unmapped,
         "failed_indices": failed,
         "blocked_by_nse": nse.blocked,
+        "complete": not incomplete,
         "rows": rows,
     })
     flush_log()
     print(f"Mapped {len(n50) - len(unmapped)}/{len(n50)}; unmapped: {unmapped}; failed indices: {failed}")
-    return 1 if nse.blocked else 0
+    if incomplete:
+        print("NSE did not return index constituents - see data/state/universe_debug.json")
+    return 1 if incomplete else 0
 
 
 if __name__ == "__main__":
