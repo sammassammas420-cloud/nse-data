@@ -22,7 +22,8 @@ import requests
 from nse_fetch import DATA, NSE, STATE, flush_log, log, now_ist, read_json, write_json
 
 ALL_INDICES_URL = "https://www.nseindia.com/api/allIndices"
-INDEX_URL = "https://www.nseindia.com/api/equity-stockIndices?index={}"
+# NSE retired /api/equity-stockIndices (404). Its site now uses this NextApi endpoint:
+INDEX_URL = "https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getIndicesData&symbol={}"
 REFERER = "https://www.nseindia.com/market-data/live-equity-market"
 UNI = DATA / "universe"
 APP = DATA / "app"
@@ -30,7 +31,8 @@ FFMC_KEYS = ("ffmc", "freeFloatMarketCap", "ffMktCap")
 # NSE lists these two as sectoral indices, but its allIndices feed files them under "derivatives"
 ALSO_SECTORAL = ["NIFTY BANK", "NIFTY FINANCIAL SERVICES"]
 WARM_PAGES = ["https://www.nseindia.com/", REFERER]
-DEBUG = {"samples": []}
+DEBUG = {"samples": [], "ok_samples": []}
+INDEX_SYMBOL = {}  # index name -> NSE indexSymbol (from allIndices)
 
 
 def warm(nse):
@@ -73,6 +75,7 @@ def index_groups(nse):
         name = str(item.get("index", "")).strip()
         if not name:
             continue
+        INDEX_SYMBOL[name.upper()] = str(item.get("indexSymbol", "")).strip()
         if "SECTORAL" in key or name.upper() in ALSO_SECTORAL:
             groups["SECTORAL"].append(name)
         elif "THEMATIC" in key:
@@ -83,33 +86,76 @@ def index_groups(nse):
     return groups
 
 
+def _key(d, *names):
+    """Return the value of the first key whose lower-case name matches or contains one of names."""
+    for k, v in d.items():
+        kl = str(k).lower()
+        if any(kl == n or n in kl for n in names):
+            return v
+    return None
+
+
+def find_rows(obj):
+    """Find the first list of dicts that look like stock rows (they have a 'symbol' field)."""
+    if isinstance(obj, list):
+        dicts = [x for x in obj[:5] if isinstance(x, dict)]
+        if dicts and any(any(str(k).lower() == "symbol" for k in x) for x in dicts):
+            return obj
+        for x in obj:
+            found = find_rows(x)
+            if found:
+                return found
+    elif isinstance(obj, dict):
+        for v in obj.values():
+            found = find_rows(v)
+            if found:
+                return found
+    return None
+
+
+def symbol_candidates(index_name):
+    name = index_name.upper().strip()
+    out = [name[6:]] if name.startswith("NIFTY ") else []
+    out.append(name)
+    alt = INDEX_SYMBOL.get(name, "").upper()
+    if alt and alt not in out:
+        out.append(alt)
+    return out
+
+
 def members(nse, index_name):
-    """Return {symbol: ffmc or None} for one index."""
-    url = INDEX_URL.format(quote(index_name.upper(), safe=""))
-    items = []
-    for attempt in range(2):
+    """Return {symbol: ffmc or None} for one index (tries NSE's symbol formats in turn)."""
+    own = {c for c in symbol_candidates(index_name)}
+    for cand in symbol_candidates(index_name):
+        url = INDEX_URL.format(quote(cand, safe=""))
         data, result, text = get_json(nse, url, "index")
-        items = data.get("data") if isinstance(data, dict) else None
-        if items:
-            break
-        note_debug(url, result, text)
-        if attempt == 0 and not nse.blocked:
-            warm(nse)
-    out = {}
-    for item in items or []:
-        sym = str(item.get("symbol", "")).strip()
-        if not sym or sym.upper() == index_name.upper() or item.get("priority") == 1:
+        rows = find_rows(data) if data is not None else None
+        if not rows:
+            note_debug(url, result, text)
+            if nse.blocked:
+                return {}
             continue
-        ffmc = None
-        for k in FFMC_KEYS:
+        out = {}
+        for item in rows:
+            if not isinstance(item, dict):
+                continue
+            sym = str(_key(item, "symbol") or "").strip()
+            if not sym or sym.upper() in own or sym.upper() == index_name.upper() or item.get("priority") == 1:
+                continue
+            ffmc = None
+            raw = _key(item, "ffmc", "freefloat")
             try:
-                if item.get(k) not in (None, "", "-"):
-                    ffmc = float(item[k])
-                    break
+                if raw not in (None, "", "-"):
+                    ffmc = float(str(raw).replace(",", ""))
             except (TypeError, ValueError):
                 pass
-        out[sym] = ffmc
-    return out
+            out[sym] = ffmc
+        if out:
+            if len(DEBUG["ok_samples"]) < 2:
+                DEBUG["ok_samples"].append({"url": url, "rows": len(out),
+                                            "first_row": rows[0] if isinstance(rows[0], dict) else str(rows[0])})
+            return out
+    return {}
 
 
 def weights(member_map):
@@ -254,8 +300,10 @@ def main():
         "failed_indices": failed,
         "blocked_by_nse": nse.blocked,
         "complete": not incomplete,
+        "weights_available": any(r["sector_weight_pct"] is not None for r in rows),
         "rows": rows,
     })
+    save_debug(nse)
     flush_log()
     print(f"Mapped {len(n50) - len(unmapped)}/{len(n50)}; unmapped: {unmapped}; failed indices: {failed}")
     if incomplete:
