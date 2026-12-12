@@ -1,0 +1,256 @@
+{
+ "time_ist": "2026-12-12 13:54",
+ "cookies": [
+  "_abck",
+  "bm_sz"
+ ],
+ "probes": {
+  "board_meetings": {
+   "url": "https://www.nseindia.com/api/corporate-board-meetings?index=equities&from_date=12-12-2026&to_date=26-12-2026",
+   "status": 200,
+   "bytes": 21644,
+   "start": "[{\"bm_symbol\":\"CANFINHOME\",\"bm_date\":\"22-Dec-2026\",\"bm_purpose\":\"Board Meeting Intimation\",\"bm_desc\":\"CAN FIN HOMES LIMITED has informed the Exchange about Board Meeting to be held on 22-Dec-2026 to c",
+   "shape": {
+    "list_len": 30,
+    "first": {
+     "bm_symbol": "str",
+     "bm_date": "str",
+     "bm_purpose": "str",
+     "bm_desc": "str",
+     "sm_indusrty": "str",
+     "bm_timestamp": "str",
+     "sm_name": "str",
+     "sm_isin": "str",
+     "diff": "str",
+     "sysTime": "str",
+     "attFileSize": "str",
+     "attachment": "str",
+     "intimationType": "NoneType",
+     "ixbrl": "str",
+     "ixbrlFileSize": "str",
+     "meetingType": "NoneType",
+     "oriiginalMeetingDate": "NoneType",
+     "proposedMeetingDate": "NoneType"
+    }
+   },
+   "sample_row": {
+    "bm_symbol": "CANFINHOME",
+    "bm_date": "22-Dec-2026",
+    "bm_purpose": "Board Meeting Intimation",
+    "bm_desc": "CAN FIN HOMES LIMITED has informed the Exchange about Board Meeting to be held on 22-Dec-2026 to consider Dividend.",
+    "sm_indusrty": "Finance - Housing",
+    "bm_timestamp": "11-Dec-2026 19:04:00",
+    "sm_name": "Can Fin Homes Limited",
+    "sm_isin": "INE477A01012",
+    "diff": "00:00:02",
+    "sysTime": "11-Dec-2026 19:04:02",
+    "attFileSize": "13.92 KB",
+    "attachment": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_760_WebXMLFile_20261211_190358331.xml",
+    "intimationType": null,
+    "ixbrl": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_760_20261211_190358370_WEB.html",
+    "ixbrlFileSize": "2.69 KB",
+    "meetingType": null,
+    "oriiginalMeetingDate": null,
+    "proposedMeetingDate": null
+   }
+  },
+  "event_calendar": {
+   "url": "https://www.nseindia.com/api/event-calendar?index=equities&from_date=12-12-2026&to_date=26-12-2026",
+   "status": 200,
+   "bytes": 3003,
+   "start": "[{\"symbol\":\"PFOCUS\",\"company\":\"Prime Focus Limited\",\"purpose\":\"Bonus/Other business matters\",\"bm_desc\":\"Board Meeting Intimation for Notice of Board Meeting to be held on December 12, 2026\",\"date\":\"12",
+   "shape": {
+    "list_len": 13,
+    "first": {
+     "symbol": "str",
+     "company": "str",
+     "purpose": "str",
+     "bm_desc": "str",
+     "date": "str"
+    }
+   },
+   "sample_row": {
+    "symbol": "PFOCUS",
+    "company": "Prime Focus Limited",
+    "purpose": "Bonus/Other business matters",
+    "bm_desc": "Board Meeting Intimation for Notice of Board Meeting to be held on December 12, 2026",
+    "date": "12-Dec-2026"
+   }
+  },
+  "results_declared": {
+   "url": "https://www.nseindia.com/api/corporates-financial-results?index=equities&period=Quarterly&from_date=12-11-2026&to_date=12-12-2026",
+   "status": 200,
+   "bytes": 22083,
+   "start": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta content=\"noindex, nofollow\" name=\"robots\"/>\n    <meta charset=\"UTF-8\">\n    <title>NSE India</title>\n    <style>\n        body {\n            font-family: A"
+  },
+  "integrated_filing": {
+   "url": "https://www.nseindia.com/api/integrated-filing-results?index=equities&period_ended=all&type=Integrated%20Filing-%20Financials",
+   "status": 200,
+   "bytes": 16295,
+   "start": "{\"data\":[{\"attFileSize\":\"0 Bytes\",\"audited\":\"Audited\",\"broadcast_Date\":null,\"cmName\":\"Chennai Petroleum Corporation Limited\",\"consolidated\":\"Consolidated\",\"creation_Date\":\"05-Dec-2026 10:05:34\",\"diff\"",
+   "shape": {
+    "data": {
+     "list_len": 20,
+     "first": {
+      "attFileSize": "str",
+      "audited": "str",
+      "broadcast_Date": "NoneType",
+      "cmName": "str",
+      "consolidated": "str",
+      "creation_Date": "str",
+      "diff": "str",
+      "ixbrl": "str",
+      "ixbrlFileSize": "str",
+      "pdf_attach": "str",
+      "qe_Date": "str",
+      "revised_Date": "str",
+      "revision_Remark": "str",
+      "seq_Id": "str",
+      "smName": "str",
+      "symbol": "str",
+      "type": "str",
+      "type_Sub": "str",
+      "xbrl": "str",
+      "xbrlFileSize": "str"
+     }
+    },
+    "size": "int",
+    "page": "int",
+    "totalCount": "int"
+   },
+   "sample_row": {
+    "attFileSize": "0 Bytes",
+    "audited": "Audited",
+    "broadcast_Date": null,
+    "cmName": "Chennai Petroleum Corporation Limited",
+    "consolidated": "Consolidated",
+    "creation_Date": "05-Dec-2026 10:05:34",
+    "diff": "00:00:17",
+    "ixbrl": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217772_05122026100533_iXBRL_WEB.html",
+    "ixbrlFileSize": "79.92 KB",
+    "pdf_attach": "https://nsearchives.nseindia.in/corporate/null",
+    "qe_Date": "30-SEP-2026",
+    "revised_Date": "05-DEC-2026 10:05:17",
+    "revision_Remark": "Revised Consolidated EPS as per the Board Meeting Outcome  PDF",
+    "seq_Id": "217772",
+    "smName": "Chennai Petroleum Corporation Limited",
+    "symbol": "CHENNPETRO",
+    "type": "Integrated Filing- Financials",
+    "type_Sub": "Revision",
+    "xbrl": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1763526_05122026100532_WEB.xml",
+    "xbrlFileSize": "60.15 KB"
+   }
+  },
+  "preopen_nifty": {
+   "url": "https://www.nseindia.com/api/market-data-pre-open?key=NIFTY",
+   "status": 200,
+   "bytes": 33,
+   "start": "{\"data\":[],\"msg\":\"No Data Found\"}",
+   "shape": {
+    "data": {
+     "list_len": 0,
+     "first": null
+    },
+    "msg": "str"
+   }
+  },
+  "movers_gainers": {
+   "url": "https://www.nseindia.com/api/live-analysis-variations?index=gainers",
+   "status": 200,
+   "bytes": 44713,
+   "start": "{\"legends\":[[\"NIFTY\",\"NIFTY 50\"],[\"BANKNIFTY\",\"BANK NIFTY\"],[\"NIFTYNEXT50\",\"NIFTY NEXT 50\"],[\"SecGtr20\",\"Securities > Rs 20\"],[\"SecLwr20\",\"Securities < Rs 20\"],[\"FOSec\",\"F&O Securities\"],[\"allSec\",\"Al",
+   "shape": {
+    "legends": {
+     "list_len": 7,
+     "first": {
+      "list_len": 2,
+      "first": null
+     }
+    },
+    "NIFTY": {
+     "data": "list",
+     "timestamp": "str"
+    },
+    "BANKNIFTY": {
+     "data": "list",
+     "timestamp": "str"
+    },
+    "NIFTYNEXT50": {
+     "data": "list",
+     "timestamp": "str"
+    },
+    "SecGtr20": {
+     "data": "list",
+     "timestamp": "str"
+    },
+    "SecLwr20": {
+     "data": "list",
+     "timestamp": "str"
+    },
+    "FOSec": {
+     "data": "list",
+     "timestamp": "str"
+    },
+    "allSec": {
+     "data": "list",
+     "timestamp": "str"
+    }
+   }
+  },
+  "movers_losers": {
+   "url": "https://www.nseindia.com/api/live-analysis-variations?index=loosers",
+   "status": 200,
+   "bytes": 42485,
+   "start": "{\"legends\":[[\"NIFTY\",\"NIFTY 50\"],[\"BANKNIFTY\",\"BANK NIFTY\"],[\"NIFTYNEXT50\",\"NIFTY NEXT 50\"],[\"SecGtr20\",\"Securities > Rs 20\"],[\"SecLwr20\",\"Securities < Rs 20\"],[\"FOSec\",\"F&O Securities\"],[\"allSec\",\"Al",
+   "shape": {
+    "legends": {
+     "list_len": 7,
+     "first": {
+      "list_len": 2,
+      "first": null
+     }
+    },
+    "NIFTY": {
+     "data": "list",
+     "timestamp": "str"
+    },
+    "BANKNIFTY": {
+     "data": "list",
+     "timestamp": "str"
+    },
+    "NIFTYNEXT50": {
+     "data": "list",
+     "timestamp": "str"
+    },
+    "SecGtr20": {
+     "data": "list",
+     "timestamp": "str"
+    },
+    "SecLwr20": {
+     "data": "list",
+     "timestamp": "str"
+    },
+    "FOSec": {
+     "data": "list",
+     "timestamp": "str"
+    },
+    "allSec": {
+     "data": "list",
+     "timestamp": "str"
+    }
+   }
+  },
+  "nextapi_preopen": {
+   "url": "https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getPreOpenData&symbol=NIFTY",
+   "status": 200,
+   "bytes": 22083,
+   "start": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta content=\"noindex, nofollow\" name=\"robots\"/>\n    <meta charset=\"UTF-8\">\n    <title>NSE India</title>\n    <style>\n        body {\n            font-family: A"
+  },
+  "nextapi_gainers": {
+   "url": "https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getTopGainers&symbol=NIFTY%2050",
+   "status": 200,
+   "bytes": 22083,
+   "start": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta content=\"noindex, nofollow\" name=\"robots\"/>\n    <meta charset=\"UTF-8\">\n    <title>NSE India</title>\n    <style>\n        body {\n            font-family: A"
+  }
+ }
+}
