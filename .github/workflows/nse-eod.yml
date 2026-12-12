@@ -37,6 +37,10 @@ jobs:
           START_DATE: ${{ github.event.inputs.start_date }}
         run: python fetcher/nse_fetch.py
 
+      - name: Build tab data (stack ranks etc.)
+        if: always()
+        run: python fetcher/build_all.py
+
       - name: Save data to repo
         if: always()
         run: |
