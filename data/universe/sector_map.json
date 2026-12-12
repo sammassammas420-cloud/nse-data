@@ -1,5 +1,256 @@
 {
- "locked_since": "2026-12-11 17:56",
- "map": {},
- "signature": null
+ "locked_since": "2026-12-12 05:24",
+ "map": {
+  "ADANIENT": {
+   "group": "SECTORAL",
+   "index": "NIFTY METAL",
+   "method": "highest weight"
+  },
+  "ADANIPORTS": {
+   "group": "THEMATIC",
+   "index": "NIFTY TRANSPORTATION & LOGISTICS",
+   "method": "highest weight"
+  },
+  "APOLLOHOSP": {
+   "group": "SECTORAL",
+   "index": "NIFTY HEALTHCARE INDEX",
+   "method": "highest weight"
+  },
+  "ASIANPAINT": {
+   "group": "THEMATIC",
+   "index": "NIFTY CORE HOUSING",
+   "method": "highest weight"
+  },
+  "AXISBANK": {
+   "group": "SECTORAL",
+   "index": "NIFTY PRIVATE BANK",
+   "method": "highest weight"
+  },
+  "BAJAJ-AUTO": {
+   "group": "SECTORAL",
+   "index": "NIFTY AUTO",
+   "method": "highest weight"
+  },
+  "BAJAJFINSV": {
+   "group": "SECTORAL",
+   "index": "NIFTY FINANCIAL SERVICES EX-BANK",
+   "method": "highest weight"
+  },
+  "BAJFINANCE": {
+   "group": "SECTORAL",
+   "index": "NIFTY FINANCIAL SERVICES EX-BANK",
+   "method": "highest weight"
+  },
+  "BEL": {
+   "group": "THEMATIC",
+   "index": "NIFTY INDIA DEFENCE",
+   "method": "highest weight"
+  },
+  "BHARTIARTL": {
+   "group": "THEMATIC",
+   "index": "NIFTY INDIA DIGITAL",
+   "method": "highest weight"
+  },
+  "BSE": {
+   "group": "SECTORAL",
+   "index": "NIFTY FINANCIAL SERVICES EX-BANK",
+   "method": "highest weight"
+  },
+  "CIPLA": {
+   "group": "SECTORAL",
+   "index": "NIFTY PHARMA",
+   "method": "highest weight"
+  },
+  "COALINDIA": {
+   "group": "THEMATIC",
+   "index": "NIFTY CPSE",
+   "method": "highest weight"
+  },
+  "DRREDDY": {
+   "group": "SECTORAL",
+   "index": "NIFTY PHARMA",
+   "method": "highest weight"
+  },
+  "EICHERMOT": {
+   "group": "SECTORAL",
+   "index": "NIFTY AUTO",
+   "method": "highest weight"
+  },
+  "ETERNAL": {
+   "group": "THEMATIC",
+   "index": "NIFTY INDIA INTERNET",
+   "method": "highest weight"
+  },
+  "GRASIM": {
+   "group": "SECTORAL",
+   "index": "NIFTY CEMENT",
+   "method": "highest weight"
+  },
+  "HCLTECH": {
+   "group": "SECTORAL",
+   "index": "NIFTY IT",
+   "method": "highest weight"
+  },
+  "HDFCBANK": {
+   "group": "SECTORAL",
+   "index": "NIFTY PRIVATE BANK",
+   "method": "highest weight"
+  },
+  "HDFCLIFE": {
+   "group": "SECTORAL",
+   "index": "NIFTY FINANCIAL SERVICES EX-BANK",
+   "method": "highest weight"
+  },
+  "HINDALCO": {
+   "group": "SECTORAL",
+   "index": "NIFTY METAL",
+   "method": "highest weight"
+  },
+  "HINDUNILVR": {
+   "group": "SECTORAL",
+   "index": "NIFTY FMCG",
+   "method": "highest weight"
+  },
+  "ICICIBANK": {
+   "group": "SECTORAL",
+   "index": "NIFTY PRIVATE BANK",
+   "method": "highest weight"
+  },
+  "INDIGO": {
+   "group": "THEMATIC",
+   "index": "NIFTY INDIA TOURISM",
+   "method": "highest weight"
+  },
+  "INFY": {
+   "group": "SECTORAL",
+   "index": "NIFTY IT",
+   "method": "highest weight"
+  },
+  "ITC": {
+   "group": "SECTORAL",
+   "index": "NIFTY FMCG",
+   "method": "highest weight"
+  },
+  "JIOFIN": {
+   "group": "SECTORAL",
+   "index": "NIFTY FINANCIAL SERVICES EX-BANK",
+   "method": "highest weight"
+  },
+  "JSWSTEEL": {
+   "group": "SECTORAL",
+   "index": "NIFTY METAL",
+   "method": "highest weight"
+  },
+  "KOTAKBANK": {
+   "group": "SECTORAL",
+   "index": "NIFTY PRIVATE BANK",
+   "method": "highest weight"
+  },
+  "LT": {
+   "group": "THEMATIC",
+   "index": "NIFTY CONGLOMERATE 50",
+   "method": "highest weight"
+  },
+  "M&M": {
+   "group": "SECTORAL",
+   "index": "NIFTY AUTO",
+   "method": "highest weight"
+  },
+  "MARUTI": {
+   "group": "SECTORAL",
+   "index": "NIFTY AUTO",
+   "method": "highest weight"
+  },
+  "MAXHEALTH": {
+   "group": "SECTORAL",
+   "index": "NIFTY HEALTHCARE INDEX",
+   "method": "highest weight"
+  },
+  "NESTLEIND": {
+   "group": "SECTORAL",
+   "index": "NIFTY FMCG",
+   "method": "highest weight"
+  },
+  "NTPC": {
+   "group": "THEMATIC",
+   "index": "NIFTY INDIA RAILWAYS PSU",
+   "method": "highest weight"
+  },
+  "ONGC": {
+   "group": "SECTORAL",
+   "index": "NIFTY OIL & GAS",
+   "method": "highest weight"
+  },
+  "POWERGRID": {
+   "group": "THEMATIC",
+   "index": "NIFTY CPSE",
+   "method": "highest weight"
+  },
+  "RELIANCE": {
+   "group": "SECTORAL",
+   "index": "NIFTY OIL & GAS",
+   "method": "highest weight"
+  },
+  "SBILIFE": {
+   "group": "SECTORAL",
+   "index": "NIFTY FINANCIAL SERVICES EX-BANK",
+   "method": "highest weight"
+  },
+  "SBIN": {
+   "group": "SECTORAL",
+   "index": "NIFTY PSU BANK",
+   "method": "highest weight"
+  },
+  "SHRIRAMFIN": {
+   "group": "SECTORAL",
+   "index": "NIFTY FINANCIAL SERVICES EX-BANK",
+   "method": "highest weight"
+  },
+  "SUNPHARMA": {
+   "group": "SECTORAL",
+   "index": "NIFTY PHARMA",
+   "method": "highest weight"
+  },
+  "TATACONSUM": {
+   "group": "SECTORAL",
+   "index": "NIFTY FMCG",
+   "method": "highest weight"
+  },
+  "TATASTEEL": {
+   "group": "SECTORAL",
+   "index": "NIFTY METAL",
+   "method": "highest weight"
+  },
+  "TCS": {
+   "group": "SECTORAL",
+   "index": "NIFTY IT",
+   "method": "highest weight"
+  },
+  "TECHM": {
+   "group": "SECTORAL",
+   "index": "NIFTY IT",
+   "method": "highest weight"
+  },
+  "TITAN": {
+   "group": "SECTORAL",
+   "index": "NIFTY CONSUMER DURABLES",
+   "method": "highest weight"
+  },
+  "TMPV": {
+   "group": "SECTORAL",
+   "index": "NIFTY AUTO",
+   "method": "highest weight"
+  },
+  "TRENT": {
+   "group": "THEMATIC",
+   "index": "NIFTY INDIA CORPORATE GROUP INDEX - TATA GROUP 25% CAP",
+   "method": "highest weight"
+  },
+  "ULTRACEMCO": {
+   "group": "SECTORAL",
+   "index": "NIFTY CEMENT",
+   "method": "highest weight"
+  }
+ },
+ "signature": "e757d22cd2be928fa05056e8deae84e5eaa32c01"
 }

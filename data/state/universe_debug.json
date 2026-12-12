@@ -2,31 +2,99 @@
  "cookies": [
   "_abck",
   "ak_bmsc",
-  "bm_mi",
   "bm_sv",
   "bm_sz",
-  "browse-url",
-  "nsit"
+  "browse-url"
+ ],
+ "ok_samples": [
+  {
+   "first_row": {
+    "change": 202.35,
+    "chart30Path": "",
+    "chart365Path": "",
+    "companyName": null,
+    "date30dAgo": "11-Nov-2026",
+    "date365dAgo": "11-Dec-2025",
+    "dayHigh": 25953.9,
+    "dayLow": 25549.9,
+    "ffmc": null,
+    "identifier": "NIFTY 50",
+    "lastPrice": 25921.8,
+    "lastUpdateTime": "2026-12-11 15:50:00",
+    "marketType": null,
+    "nearWKH": 1.711586003973731,
+    "nearWKL": -16.870680210460822,
+    "open": 25590.35,
+    "pChange": 0.79,
+    "perChange30d": 2.64,
+    "perChange365d": 0.09,
+    "previousClose": 25719.45,
+    "priority": 1,
+    "series": null,
+    "stockIndClosePrice": 25927.85,
+    "symbol": "NIFTY 50",
+    "totalTradedValue": 276316800871.11,
+    "totalTradedVolume": 295644523,
+    "yearHigh": 26373.2,
+    "yearLow": 22179.9
+   },
+   "rows": 50,
+   "url": "https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getIndicesData&symbol=NIFTY%2050"
+  },
+  {
+   "first_row": {
+    "change": 683.35,
+    "chart30Path": "",
+    "chart365Path": "",
+    "companyName": null,
+    "date30dAgo": "11-Nov-2026",
+    "date365dAgo": "11-Dec-2025",
+    "dayHigh": 64639.85,
+    "dayLow": 63439.95,
+    "ffmc": null,
+    "identifier": "NIFTY BANK",
+    "lastPrice": 64552.9,
+    "lastUpdateTime": "2026-12-11 15:49:59",
+    "marketType": null,
+    "nearWKH": 0.9824614148057932,
+    "nearWKL": -29.22248790657964,
+    "open": 63536.35,
+    "pChange": 1.07,
+    "perChange30d": 6.19,
+    "perChange365d": 9.02,
+    "previousClose": 63869.55,
+    "priority": 1,
+    "series": null,
+    "stockIndClosePrice": 64517.15,
+    "symbol": "NIFTY BANK",
+    "totalTradedValue": 85363151808.06,
+    "totalTradedVolume": 249429492,
+    "yearHigh": 65193.4,
+    "yearLow": 49954.85
+   },
+   "rows": 14,
+   "url": "https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getIndicesData&symbol=NIFTY%20BANK"
+  }
  ],
  "samples": [
   {
-   "bytes": 0,
-   "result": "missing",
-   "start": "",
-   "url": "https://www.nseindia.com/api/equity-stockIndices?index=NIFTY%2050"
+   "bytes": 11,
+   "result": "ok",
+   "start": "{\"data\":{}}",
+   "url": "https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getIndicesData&symbol=50"
   },
   {
-   "bytes": 0,
-   "result": "missing",
-   "start": "",
-   "url": "https://www.nseindia.com/api/equity-stockIndices?index=NIFTY%2050"
+   "bytes": 11,
+   "result": "ok",
+   "start": "{\"data\":{}}",
+   "url": "https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getIndicesData&symbol=BANK"
   },
   {
-   "bytes": 0,
-   "result": "missing",
-   "start": "",
-   "url": "https://www.nseindia.com/api/equity-stockIndices?index=NIFTY%20BANK"
+   "bytes": 11,
+   "result": "ok",
+   "start": "{\"data\":{}}",
+   "url": "https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getIndicesData&symbol=FINANCIAL%20SERVICES"
   }
  ],
- "time_ist": "2026-12-11 17:57"
+ "time_ist": "2026-12-12 05:30"
 }
