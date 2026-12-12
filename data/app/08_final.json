@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-12 14:03",
+ "generated_ist": "2026-12-12 20:40",
  "D1": "2026-12-11",
  "NTD": "2026-12-14",
  "defaults": {
@@ -355,7 +355,7 @@
    "sector_d1_deliv": 14640859.0,
    "sector_d2_deliv": 17831006.0,
    "board_meeting_date": null,
-   "result_date": null,
+   "result_date": "2026-12-10",
    "conditions": {
     "1": false,
     "2": false,
@@ -1315,7 +1315,7 @@
    "sector_d1_deliv": 349836.0,
    "sector_d2_deliv": 591089.0,
    "board_meeting_date": null,
-   "result_date": null,
+   "result_date": "2026-11-13",
    "conditions": {
     "1": false,
     "2": false,
