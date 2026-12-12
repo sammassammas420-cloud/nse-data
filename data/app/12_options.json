@@ -1,0 +1,7123 @@
+{
+ "generated_ist": "2026-12-12 10:32",
+ "D1": "2026-12-11",
+ "universe_count": 150,
+ "groups": {
+  "NIFTY 50": 50,
+  "NIFTY NEXT 50": 50,
+  "NIFTY MIDCAP 50": 50
+ },
+ "periods": {
+  "monthly": {
+   "label": "2026-11",
+   "start": "2026-11-01",
+   "end": "2026-11-30",
+   "trading_days": 19
+  },
+  "quarterly": {
+   "label": "2026-Q3",
+   "start": "2026-07-01",
+   "end": "2026-09-30",
+   "trading_days": 65
+  },
+  "half_yearly": {
+   "label": "2026-H1",
+   "start": "2026-01-01",
+   "end": "2026-06-30",
+   "trading_days": 119
+  },
+  "yearly": {
+   "label": "2025",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "trading_days": 247
+  }
+ },
+ "fo_note": "F&O bhavcopy of 2026-12-11",
+ "final_list": [
+  {
+   "symbol": "JSWENERGY",
+   "group": "NIFTY MIDCAP 50",
+   "period": "2026-11",
+   "direction": "LOW",
+   "monthly_high": 527.7,
+   "monthly_low": 478.2,
+   "d1_close": 493.75,
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 490.0,
+   "strike_gap": 10.0,
+   "strike_value": 50.0,
+   "calculated_value": 428.2,
+   "target_strike": 400.0
+  },
+  {
+   "symbol": "SWIGGY",
+   "group": "NIFTY MIDCAP 50",
+   "period": "2026-11",
+   "direction": "HIGH",
+   "monthly_high": 201.3,
+   "monthly_low": 174.52,
+   "d1_close": 217.23,
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 215.0,
+   "strike_gap": 5.0,
+   "strike_value": 25.0,
+   "calculated_value": 226.3,
+   "target_strike": 250.0
+  }
+ ],
+ "rows": [
+  {
+   "symbol": "ADANIENT",
+   "group": "NIFTY 50",
+   "d1_volume": 2850108.0,
+   "d1_deliv": 1204155.0,
+   "d1_high": 2506.0,
+   "d1_low": 2455.1,
+   "d1_close": 2475.4,
+   "monthly": {
+    "vol_max": 4158514.0,
+    "deliv_max": 3072609.0,
+    "high": 2785.8,
+    "low": 2575.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 12872435.0,
+    "deliv_max": 9771644.0,
+    "high": 3245.0,
+    "low": 2793.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 11211381.0,
+    "deliv_max": 7036035.0,
+    "high": 3105.0,
+    "low": 1753.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 7965135.0,
+    "deliv_max": 2688555.0,
+    "high": 2695.0,
+    "low": 2026.55,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "group": "NIFTY 50",
+   "d1_volume": 1814904.0,
+   "d1_deliv": 1074724.0,
+   "d1_high": 1889.9,
+   "d1_low": 1862.1,
+   "d1_close": 1872.6,
+   "monthly": {
+    "vol_max": 6750224.0,
+    "deliv_max": 5467889.0,
+    "high": 1979.0,
+    "low": 1822.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 9621819.0,
+    "deliv_max": 7910724.0,
+    "high": 1891.1,
+    "low": 1593.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 11977119.0,
+    "deliv_max": 5036834.0,
+    "high": 1857.8,
+    "low": 1292.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 14191797.0,
+    "deliv_max": 8038198.0,
+    "high": 1549.0,
+    "low": 1010.75,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "APOLLOHOSP",
+   "group": "NIFTY 50",
+   "d1_volume": 244204.0,
+   "d1_deliv": 107452.0,
+   "d1_high": 9432.0,
+   "d1_low": 9258.0,
+   "d1_close": 9360.0,
+   "monthly": {
+    "vol_max": 1412562.0,
+    "deliv_max": 723799.0,
+    "high": 9410.0,
+    "low": 8252.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 2108531.0,
+    "deliv_max": 1240085.0,
+    "high": 9070.5,
+    "low": 8053.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 1496488.0,
+    "deliv_max": 714104.0,
+    "high": 8770.0,
+    "low": 6696.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 2291645.0,
+    "deliv_max": 860243.0,
+    "high": 8099.5,
+    "low": 6001.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "group": "NIFTY 50",
+   "d1_volume": 719468.0,
+   "d1_deliv": 336860.0,
+   "d1_high": 2643.1,
+   "d1_low": 2555.0,
+   "d1_close": 2616.6,
+   "monthly": {
+    "vol_max": 3356066.0,
+    "deliv_max": 2680732.0,
+    "high": 2665.5,
+    "low": 2323.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 3803474.0,
+    "deliv_max": 1153052.0,
+    "high": 2864.0,
+    "low": 2381.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 5062328.0,
+    "deliv_max": 3790723.0,
+    "high": 2914.5,
+    "low": 2115.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 7106393.0,
+    "deliv_max": 5284658.0,
+    "high": 2985.7,
+    "low": 2124.75,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "AXISBANK",
+   "group": "NIFTY 50",
+   "d1_volume": 8952219.0,
+   "d1_deliv": 5283592.0,
+   "d1_high": 1470.0,
+   "d1_low": 1415.9,
+   "d1_close": 1467.5,
+   "monthly": {
+    "vol_max": 21477017.0,
+    "deliv_max": 15000903.0,
+    "high": 1458.9,
+    "low": 1201.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 25314148.0,
+    "deliv_max": 16693350.0,
+    "high": 1377.7,
+    "low": 1175.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 22715357.0,
+    "deliv_max": 11923800.0,
+    "high": 1418.3,
+    "low": 1150.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 38053695.0,
+    "deliv_max": 25743449.0,
+    "high": 1304.0,
+    "low": 933.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "BSE",
+   "group": "NIFTY 50",
+   "d1_volume": 3370125.0,
+   "d1_deliv": 876641.0,
+   "d1_high": 4130.0,
+   "d1_low": 3965.9,
+   "d1_close": 4085.0,
+   "monthly": {
+    "vol_max": 10411266.0,
+    "deliv_max": 4070386.0,
+    "high": 4079.9,
+    "low": 3471.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 30101047.0,
+    "deliv_max": 22637963.0,
+    "high": 3970.2,
+    "low": 3075.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 17810099.0,
+    "deliv_max": 3710859.0,
+    "high": 4446.8,
+    "low": 2530.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 20297200.0,
+    "deliv_max": 6418090.0,
+    "high": 7588.0,
+    "low": 2021.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "BAJAJ-AUTO",
+   "group": "NIFTY 50",
+   "d1_volume": 479618.0,
+   "d1_deliv": 303429.0,
+   "d1_high": 10491.0,
+   "d1_low": 10157.0,
+   "d1_close": 10450.0,
+   "monthly": {
+    "vol_max": 801127.0,
+    "deliv_max": 522160.0,
+    "high": 11173.0,
+    "low": 10227.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 1448948.0,
+    "deliv_max": 647909.0,
+    "high": 12470.0,
+    "low": 9716.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 1498254.0,
+    "deliv_max": 532847.0,
+    "high": 10834.0,
+    "low": 8624.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 1434828.0,
+    "deliv_max": 804411.0,
+    "high": 9490.0,
+    "low": 7089.35,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "BAJFINANCE",
+   "group": "NIFTY 50",
+   "d1_volume": 5974095.0,
+   "d1_deliv": 3178238.0,
+   "d1_high": 1103.0,
+   "d1_low": 1064.0,
+   "d1_close": 1096.0,
+   "monthly": {
+    "vol_max": 29819613.0,
+    "deliv_max": 21802554.0,
+    "high": 1148.0,
+    "low": 940.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 40814590.0,
+    "deliv_max": 23774041.0,
+    "high": 1176.4,
+    "low": 955.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 46752428.0,
+    "deliv_max": 32611816.0,
+    "high": 1046.0,
+    "low": 787.9,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 24415481.0,
+    "deliv_max": 15759519.0,
+    "high": 9788.0,
+    "low": 849.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "BAJAJFINSV",
+   "group": "NIFTY 50",
+   "d1_volume": 938505.0,
+   "d1_deliv": 420016.0,
+   "d1_high": 1881.0,
+   "d1_low": 1815.7,
+   "d1_close": 1865.0,
+   "monthly": {
+    "vol_max": 5034092.0,
+    "deliv_max": 2489852.0,
+    "high": 1990.0,
+    "low": 1667.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 3731886.0,
+    "deliv_max": 1592781.0,
+    "high": 2118.5,
+    "low": 1702.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 4700126.0,
+    "deliv_max": 2866819.0,
+    "high": 2082.0,
+    "low": 1597.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 8022190.0,
+    "deliv_max": 5436973.0,
+    "high": 2195.0,
+    "low": 1565.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "BEL",
+   "group": "NIFTY 50",
+   "d1_volume": 8425618.0,
+   "d1_deliv": 3903437.0,
+   "d1_high": 421.9,
+   "d1_low": 416.6,
+   "d1_close": 421.0,
+   "monthly": {
+    "vol_max": 31936528.0,
+    "deliv_max": 20545612.0,
+    "high": 423.65,
+    "low": 370.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 35317783.0,
+    "deliv_max": 20582382.0,
+    "high": 429.9,
+    "low": 382.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 71986647.0,
+    "deliv_max": 31260285.0,
+    "high": 473.45,
+    "low": 394.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 122552435.0,
+    "deliv_max": 96767818.0,
+    "high": 436.0,
+    "low": 240.25,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "BHARTIARTL",
+   "group": "NIFTY 50",
+   "d1_volume": 4079179.0,
+   "d1_deliv": 2569296.0,
+   "d1_high": 2028.1,
+   "d1_low": 1980.7,
+   "d1_close": 2024.0,
+   "monthly": {
+    "vol_max": 18603124.0,
+    "deliv_max": 13714216.0,
+    "high": 2172.9,
+    "low": 1977.9,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 16921326.0,
+    "deliv_max": 13819345.0,
+    "high": 2031.0,
+    "low": 1753.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 52886264.0,
+    "deliv_max": 39726520.0,
+    "high": 2125.0,
+    "low": 1740.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 100662047.0,
+    "deliv_max": 75555296.0,
+    "high": 2174.5,
+    "low": 1559.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "CIPLA",
+   "group": "NIFTY 50",
+   "d1_volume": 1143795.0,
+   "d1_deliv": 665983.0,
+   "d1_high": 1509.8,
+   "d1_low": 1482.8,
+   "d1_close": 1496.0,
+   "monthly": {
+    "vol_max": 3948506.0,
+    "deliv_max": 3200034.0,
+    "high": 1471.9,
+    "low": 1364.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 4248433.0,
+    "deliv_max": 1418712.0,
+    "high": 1491.2,
+    "low": 1344.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 9540984.0,
+    "deliv_max": 6976077.0,
+    "high": 1539.7,
+    "low": 1165.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 7040777.0,
+    "deliv_max": 4208913.0,
+    "high": 1673.0,
+    "low": 1335.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "COALINDIA",
+   "group": "NIFTY 50",
+   "d1_volume": 9212438.0,
+   "d1_deliv": 5349824.0,
+   "d1_high": 391.55,
+   "d1_low": 384.5,
+   "d1_close": 389.55,
+   "monthly": {
+    "vol_max": 25494480.0,
+    "deliv_max": 17151481.0,
+    "high": 411.0,
+    "low": 380.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 38504284.0,
+    "deliv_max": 30565559.0,
+    "high": 445.45,
+    "low": 395.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 117042535.0,
+    "deliv_max": 59080308.0,
+    "high": 491.25,
+    "low": 398.25,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 26856509.0,
+    "deliv_max": 16361570.0,
+    "high": 417.25,
+    "low": 349.25,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "DRREDDY",
+   "group": "NIFTY 50",
+   "d1_volume": 2850235.0,
+   "d1_deliv": 1360327.0,
+   "d1_high": 1420.1,
+   "d1_low": 1366.8,
+   "d1_close": 1367.8,
+   "monthly": {
+    "vol_max": 2850542.0,
+    "deliv_max": 1928225.0,
+    "high": 1408.3,
+    "low": 1336.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 8410883.0,
+    "deliv_max": 4361177.0,
+    "high": 1390.4,
+    "low": 1101.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 16407707.0,
+    "deliv_max": 3989603.0,
+    "high": 1414.9,
+    "low": 1148.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 8883497.0,
+    "deliv_max": 5844768.0,
+    "high": 1405.9,
+    "low": 1020.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "EICHERMOT",
+   "group": "NIFTY 50",
+   "d1_volume": 343301.0,
+   "d1_deliv": 133044.0,
+   "d1_high": 8400.0,
+   "d1_low": 8190.0,
+   "d1_close": 8301.0,
+   "monthly": {
+    "vol_max": 1719822.0,
+    "deliv_max": 1130792.0,
+    "high": 8360.0,
+    "low": 7131.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 1496307.0,
+    "deliv_max": 586823.0,
+    "high": 8165.0,
+    "low": 7053.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 2474671.0,
+    "deliv_max": 1704611.0,
+    "high": 8230.0,
+    "low": 6442.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 2863478.0,
+    "deliv_max": 1365824.0,
+    "high": 7374.5,
+    "low": 4646.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "ETERNAL",
+   "group": "NIFTY 50",
+   "d1_volume": 19776612.0,
+   "d1_deliv": 9282898.0,
+   "d1_high": 408.2,
+   "d1_low": 399.6,
+   "d1_close": 408.0,
+   "monthly": {
+    "vol_max": 37072542.0,
+    "deliv_max": 22528950.0,
+    "high": 381.8,
+    "low": 340.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 272151922.0,
+    "deliv_max": 236125194.0,
+    "high": 344.4,
+    "low": 265.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 154979819.0,
+    "deliv_max": 72146246.0,
+    "high": 308.55,
+    "low": 212.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 467574032.0,
+    "deliv_max": 297354324.0,
+    "high": 368.45,
+    "low": 209.86,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": true
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "GRASIM",
+   "group": "NIFTY 50",
+   "d1_volume": 316561.0,
+   "d1_deliv": 166587.0,
+   "d1_high": 3182.9,
+   "d1_low": 3132.0,
+   "d1_close": 3156.3,
+   "monthly": {
+    "vol_max": 1608779.0,
+    "deliv_max": 1317456.0,
+    "high": 3239.0,
+    "low": 2980.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 2568033.0,
+    "deliv_max": 1620979.0,
+    "high": 3411.1,
+    "low": 3046.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 4417489.0,
+    "deliv_max": 1457958.0,
+    "high": 3200.0,
+    "low": 2502.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 2913912.0,
+    "deliv_max": 2479593.0,
+    "high": 2977.8,
+    "low": 2276.95,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "HCLTECH",
+   "group": "NIFTY 50",
+   "d1_volume": 2407703.0,
+   "d1_deliv": 1103879.0,
+   "d1_high": 1565.0,
+   "d1_low": 1530.0,
+   "d1_close": 1536.1,
+   "monthly": {
+    "vol_max": 6487255.0,
+    "deliv_max": 4414044.0,
+    "high": 1469.0,
+    "low": 1309.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 12768463.0,
+    "deliv_max": 4118030.0,
+    "high": 1379.8,
+    "low": 1030.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 33066256.0,
+    "deliv_max": 14960919.0,
+    "high": 1780.1,
+    "low": 1068.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 15819311.0,
+    "deliv_max": 8771029.0,
+    "high": 2012.2,
+    "low": 1302.75,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "HDFCBANK",
+   "group": "NIFTY 50",
+   "d1_volume": 26261620.0,
+   "d1_deliv": 15793066.0,
+   "d1_high": 874.0,
+   "d1_low": 848.0,
+   "d1_close": 867.65,
+   "monthly": {
+    "vol_max": 73482878.0,
+    "deliv_max": 46426788.0,
+    "high": 874.3,
+    "low": 688.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 78157067.0,
+    "deliv_max": 43310150.0,
+    "high": 843.0,
+    "low": 681.9,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 171637393.0,
+    "deliv_max": 99628149.0,
+    "high": 1006.4,
+    "low": 726.65,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 43526526.0,
+    "deliv_max": 29430278.0,
+    "high": 2037.7,
+    "low": 939.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "HDFCLIFE",
+   "group": "NIFTY 50",
+   "d1_volume": 2012517.0,
+   "d1_deliv": 939868.0,
+   "d1_high": 591.85,
+   "d1_low": 573.2,
+   "d1_close": 591.85,
+   "monthly": {
+    "vol_max": 8379402.0,
+    "deliv_max": 3499259.0,
+    "high": 609.75,
+    "low": 518.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 17905953.0,
+    "deliv_max": 7889343.0,
+    "high": 588.0,
+    "low": 508.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 34338299.0,
+    "deliv_max": 22932269.0,
+    "high": 779.9,
+    "low": 543.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 24198675.0,
+    "deliv_max": 13946657.0,
+    "high": 820.75,
+    "low": 584.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "HINDALCO",
+   "group": "NIFTY 50",
+   "d1_volume": 3729709.0,
+   "d1_deliv": 1838840.0,
+   "d1_high": 910.95,
+   "d1_low": 891.45,
+   "d1_close": 905.45,
+   "monthly": {
+    "vol_max": 13374061.0,
+    "deliv_max": 9005428.0,
+    "high": 971.0,
+    "low": 879.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 9284747.0,
+    "deliv_max": 5716635.0,
+    "high": 1087.95,
+    "low": 935.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 16533658.0,
+    "deliv_max": 8635653.0,
+    "high": 1176.0,
+    "low": 835.95,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 34786635.0,
+    "deliv_max": 20910093.0,
+    "high": 890.0,
+    "low": 546.45,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "HINDUNILVR",
+   "group": "NIFTY 50",
+   "d1_volume": 1052365.0,
+   "d1_deliv": 566115.0,
+   "d1_high": 2230.0,
+   "d1_low": 2192.8,
+   "d1_close": 2198.8,
+   "monthly": {
+    "vol_max": 5338938.0,
+    "deliv_max": 3582703.0,
+    "high": 2190.1,
+    "low": 1865.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 9947304.0,
+    "deliv_max": 5235302.0,
+    "high": 2239.3,
+    "low": 1863.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 17701621.0,
+    "deliv_max": 12077857.0,
+    "high": 2479.6,
+    "low": 2022.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 7242235.0,
+    "deliv_max": 4181617.0,
+    "high": 2750.0,
+    "low": 2136.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "ICICIBANK",
+   "group": "NIFTY 50",
+   "d1_volume": 7872422.0,
+   "d1_deliv": 4750075.0,
+   "d1_high": 1678.1,
+   "d1_low": 1645.3,
+   "d1_close": 1674.0,
+   "monthly": {
+    "vol_max": 40383259.0,
+    "deliv_max": 27140211.0,
+    "high": 1685.1,
+    "low": 1375.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 22236415.0,
+    "deliv_max": 13622393.0,
+    "high": 1480.0,
+    "low": 1291.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 38929053.0,
+    "deliv_max": 26199158.0,
+    "high": 1443.9,
+    "low": 1187.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 60494318.0,
+    "deliv_max": 49106116.0,
+    "high": 1500.0,
+    "low": 1186.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "ITC",
+   "group": "NIFTY 50",
+   "d1_volume": 15176116.0,
+   "d1_deliv": 7697471.0,
+   "d1_high": 306.45,
+   "d1_low": 299.1,
+   "d1_close": 305.5,
+   "monthly": {
+    "vol_max": 49035309.0,
+    "deliv_max": 22833684.0,
+    "high": 313.05,
+    "low": 264.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 45392755.0,
+    "deliv_max": 21310209.0,
+    "high": 292.55,
+    "low": 255.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 282626710.0,
+    "deliv_max": 156367722.0,
+    "high": 402.7,
+    "low": 275.05,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 431851622.0,
+    "deliv_max": 324148854.0,
+    "high": 491.0,
+    "low": 390.15,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "INFY",
+   "group": "NIFTY 50",
+   "d1_volume": 17554732.0,
+   "d1_deliv": 12403872.0,
+   "d1_high": 1220.0,
+   "d1_low": 1201.8,
+   "d1_close": 1204.0,
+   "monthly": {
+    "vol_max": 20646497.0,
+    "deliv_max": 12087602.0,
+    "high": 1198.8,
+    "low": 1072.6,
+    "vol_bo": "0",
+    "deliv_bo": "BO",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 34400369.0,
+    "deliv_max": 20131710.0,
+    "high": 1195.0,
+    "low": 980.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 69085430.0,
+    "deliv_max": 47911031.0,
+    "high": 1728.0,
+    "low": 996.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 23098923.0,
+    "deliv_max": 17433819.0,
+    "high": 1982.8,
+    "low": 1307.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "Monthly Only"
+  },
+  {
+   "symbol": "INDIGO",
+   "group": "NIFTY 50",
+   "d1_volume": 1243133.0,
+   "d1_deliv": 619784.0,
+   "d1_high": 5820.0,
+   "d1_low": 5617.5,
+   "d1_close": 5820.0,
+   "monthly": {
+    "vol_max": 2237065.0,
+    "deliv_max": 1123150.0,
+    "high": 5765.0,
+    "low": 4870.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 2880861.0,
+    "deliv_max": 1574096.0,
+    "high": 5508.0,
+    "low": 4701.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 5538528.0,
+    "deliv_max": 2813810.0,
+    "high": 5464.9,
+    "low": 3895.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 28753330.0,
+    "deliv_max": 22549897.0,
+    "high": 6232.5,
+    "low": 3945.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "JSWSTEEL",
+   "group": "NIFTY 50",
+   "d1_volume": 1249991.0,
+   "d1_deliv": 658139.0,
+   "d1_high": 1311.4,
+   "d1_low": 1296.1,
+   "d1_close": 1307.2,
+   "monthly": {
+    "vol_max": 8232913.0,
+    "deliv_max": 7234382.0,
+    "high": 1370.0,
+    "low": 1246.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 3988761.0,
+    "deliv_max": 2950628.0,
+    "high": 1351.0,
+    "low": 1210.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 5339554.0,
+    "deliv_max": 4016453.0,
+    "high": 1328.0,
+    "low": 1102.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 9697195.0,
+    "deliv_max": 7141151.0,
+    "high": 1223.9,
+    "low": 880.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "JIOFIN",
+   "group": "NIFTY 50",
+   "d1_volume": 7729310.0,
+   "d1_deliv": 2927562.0,
+   "d1_high": 214.25,
+   "d1_low": 210.01,
+   "d1_close": 213.1,
+   "monthly": {
+    "vol_max": 31295501.0,
+    "deliv_max": 13392632.0,
+    "high": 233.87,
+    "low": 206.56,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 95978862.0,
+    "deliv_max": 21348350.0,
+    "high": 268.2,
+    "low": 215.36,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 74432271.0,
+    "deliv_max": 32091885.0,
+    "high": 306.0,
+    "low": 223.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 188868886.0,
+    "deliv_max": 147719236.0,
+    "high": 338.6,
+    "low": 198.65,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "group": "NIFTY 50",
+   "d1_volume": 13377402.0,
+   "d1_deliv": 7430174.0,
+   "d1_high": 520.95,
+   "d1_low": 504.5,
+   "d1_close": 520.5,
+   "monthly": {
+    "vol_max": 27158499.0,
+    "deliv_max": 19400354.0,
+    "high": 521.5,
+    "low": 455.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 34164881.0,
+    "deliv_max": 24934520.0,
+    "high": 429.1,
+    "low": 368.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 74467483.0,
+    "deliv_max": 51534409.0,
+    "high": 2228.0,
+    "low": 345.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 18850808.0,
+    "deliv_max": 15594431.0,
+    "high": 2301.9,
+    "low": 1723.75,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "LT",
+   "group": "NIFTY 50",
+   "d1_volume": 1565270.0,
+   "d1_deliv": 903597.0,
+   "d1_high": 4170.0,
+   "d1_low": 4080.0,
+   "d1_close": 4163.5,
+   "monthly": {
+    "vol_max": 3838083.0,
+    "deliv_max": 2180380.0,
+    "high": 4259.0,
+    "low": 3870.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 5117653.0,
+    "deliv_max": 3639822.0,
+    "high": 4142.8,
+    "low": 3720.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 10778730.0,
+    "deliv_max": 7112796.0,
+    "high": 4440.0,
+    "low": 3288.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 8760659.0,
+    "deliv_max": 5063512.0,
+    "high": 4140.0,
+    "low": 2965.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "M&M",
+   "group": "NIFTY 50",
+   "d1_volume": 2156226.0,
+   "d1_deliv": 937641.0,
+   "d1_high": 3502.3,
+   "d1_low": 3367.4,
+   "d1_close": 3480.0,
+   "monthly": {
+    "vol_max": 8911073.0,
+    "deliv_max": 5394647.0,
+    "high": 3570.0,
+    "low": 2853.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 6131873.0,
+    "deliv_max": 3140396.0,
+    "high": 3534.6,
+    "low": 2925.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 11402867.0,
+    "deliv_max": 8312886.0,
+    "high": 3839.9,
+    "low": 2896.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 8940621.0,
+    "deliv_max": 5748231.0,
+    "high": 3795.0,
+    "low": 2425.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "MARUTI",
+   "group": "NIFTY 50",
+   "d1_volume": 340329.0,
+   "d1_deliv": 134364.0,
+   "d1_high": 13810.0,
+   "d1_low": 13495.0,
+   "d1_close": 13750.0,
+   "monthly": {
+    "vol_max": 1648162.0,
+    "deliv_max": 861632.0,
+    "high": 14333.0,
+    "low": 11545.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 1397790.0,
+    "deliv_max": 775771.0,
+    "high": 14598.0,
+    "low": 11831.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 1584483.0,
+    "deliv_max": 1003504.0,
+    "high": 17370.0,
+    "low": 12201.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 2154781.0,
+    "deliv_max": 1270612.0,
+    "high": 16818.0,
+    "low": 10800.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "MAXHEALTH",
+   "group": "NIFTY 50",
+   "d1_volume": 2173939.0,
+   "d1_deliv": 639226.0,
+   "d1_high": 1091.1,
+   "d1_low": 1057.9,
+   "d1_close": 1081.9,
+   "monthly": {
+    "vol_max": 9531767.0,
+    "deliv_max": 3856995.0,
+    "high": 1107.7,
+    "low": 863.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 13817675.0,
+    "deliv_max": 7723069.0,
+    "high": 1167.9,
+    "low": 907.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 15388949.0,
+    "deliv_max": 11184857.0,
+    "high": 1159.0,
+    "low": 903.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 48051997.0,
+    "deliv_max": 37348594.0,
+    "high": 1314.3,
+    "low": 940.05,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "NTPC",
+   "group": "NIFTY 50",
+   "d1_volume": 12767640.0,
+   "d1_deliv": 6085166.0,
+   "d1_high": 321.95,
+   "d1_low": 312.35,
+   "d1_close": 318.2,
+   "monthly": {
+    "vol_max": 25727789.0,
+    "deliv_max": 21229282.0,
+    "high": 335.35,
+    "low": 308.75,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 18554536.0,
+    "deliv_max": 11867451.0,
+    "high": 360.85,
+    "low": 317.55,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 49895302.0,
+    "deliv_max": 38451958.0,
+    "high": 414.4,
+    "low": 329.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 100814893.0,
+    "deliv_max": 56206300.0,
+    "high": 371.45,
+    "low": 292.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "NESTLEIND",
+   "group": "NIFTY 50",
+   "d1_volume": 609910.0,
+   "d1_deliv": 341737.0,
+   "d1_high": 1294.4,
+   "d1_low": 1274.1,
+   "d1_close": 1287.7,
+   "monthly": {
+    "vol_max": 3510938.0,
+    "deliv_max": 2215891.0,
+    "high": 1365.0,
+    "low": 1170.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 6542494.0,
+    "deliv_max": 3399827.0,
+    "high": 1553.0,
+    "low": 1310.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 13063475.0,
+    "deliv_max": 9301624.0,
+    "high": 1498.1,
+    "low": 1159.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 11470597.0,
+    "deliv_max": 9180128.0,
+    "high": 2515.0,
+    "low": 1084.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "ONGC",
+   "group": "NIFTY 50",
+   "d1_volume": 12257376.0,
+   "d1_deliv": 5976648.0,
+   "d1_high": 221.41,
+   "d1_low": 217.95,
+   "d1_close": 219.29,
+   "monthly": {
+    "vol_max": 27519580.0,
+    "deliv_max": 19006043.0,
+    "high": 236.78,
+    "low": 219.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 27128531.0,
+    "deliv_max": 16782235.0,
+    "high": 254.2,
+    "low": 223.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 74403401.0,
+    "deliv_max": 51989539.0,
+    "high": 307.5,
+    "low": 227.65,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 52956766.0,
+    "deliv_max": 21968356.0,
+    "high": 273.5,
+    "low": 205.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "POWERGRID",
+   "group": "NIFTY 50",
+   "d1_volume": 6777939.0,
+   "d1_deliv": 3205869.0,
+   "d1_high": 267.45,
+   "d1_low": 262.0,
+   "d1_close": 265.45,
+   "monthly": {
+    "vol_max": 26933061.0,
+    "deliv_max": 21874244.0,
+    "high": 279.75,
+    "low": 253.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 25174350.0,
+    "deliv_max": 16810545.0,
+    "high": 294.1,
+    "low": 258.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 77407363.0,
+    "deliv_max": 59567179.0,
+    "high": 324.95,
+    "low": 250.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 49791096.0,
+    "deliv_max": 43123324.0,
+    "high": 322.0,
+    "low": 247.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "RELIANCE",
+   "group": "NIFTY 50",
+   "d1_volume": 13572546.0,
+   "d1_deliv": 6623493.0,
+   "d1_high": 1291.0,
+   "d1_low": 1269.0,
+   "d1_close": 1284.7,
+   "monthly": {
+    "vol_max": 88121121.0,
+    "deliv_max": 49083159.0,
+    "high": 1401.7,
+    "low": 1214.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 34871137.0,
+    "deliv_max": 30329813.0,
+    "high": 1345.9,
+    "low": 1181.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 42634247.0,
+    "deliv_max": 31551860.0,
+    "high": 1611.8,
+    "low": 1253.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 32538970.0,
+    "deliv_max": 22729686.0,
+    "high": 1581.3,
+    "low": 1114.85,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "SBILIFE",
+   "group": "NIFTY 50",
+   "d1_volume": 418123.0,
+   "d1_deliv": 229228.0,
+   "d1_high": 1796.9,
+   "d1_low": 1768.3,
+   "d1_close": 1787.0,
+   "monthly": {
+    "vol_max": 2699339.0,
+    "deliv_max": 1527990.0,
+    "high": 1887.0,
+    "low": 1642.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 3449627.0,
+    "deliv_max": 1782128.0,
+    "high": 1915.0,
+    "low": 1652.9,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 5283235.0,
+    "deliv_max": 3665172.0,
+    "high": 2132.0,
+    "low": 1700.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 10321746.0,
+    "deliv_max": 5297415.0,
+    "high": 2086.6,
+    "low": 1379.85,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "SHRIRAMFIN",
+   "group": "NIFTY 50",
+   "d1_volume": 6520648.0,
+   "d1_deliv": 3086561.0,
+   "d1_high": 907.95,
+   "d1_low": 886.35,
+   "d1_close": 905.85,
+   "monthly": {
+    "vol_max": 20990978.0,
+    "deliv_max": 10026523.0,
+    "high": 1024.8,
+    "low": 829.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 12605459.0,
+    "deliv_max": 8085496.0,
+    "high": 1153.7,
+    "low": 965.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 28550627.0,
+    "deliv_max": 16283901.0,
+    "high": 1108.0,
+    "low": 863.45,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 35297309.0,
+    "deliv_max": 15876493.0,
+    "high": 3098.0,
+    "low": 493.35,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "SBIN",
+   "group": "NIFTY 50",
+   "d1_volume": 6618708.0,
+   "d1_deliv": 3123978.0,
+   "d1_high": 1141.0,
+   "d1_low": 1119.2,
+   "d1_close": 1141.0,
+   "monthly": {
+    "vol_max": 35420675.0,
+    "deliv_max": 22606059.0,
+    "high": 1181.6,
+    "low": 961.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 29410622.0,
+    "deliv_max": 18768750.0,
+    "high": 1124.5,
+    "low": 953.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 48065909.0,
+    "deliv_max": 28316556.0,
+    "high": 1234.7,
+    "low": 933.9,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 37240692.0,
+    "deliv_max": 17570656.0,
+    "high": 999.0,
+    "low": 680.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "group": "NIFTY 50",
+   "d1_volume": 1809492.0,
+   "d1_deliv": 1072500.0,
+   "d1_high": 1939.0,
+   "d1_low": 1912.0,
+   "d1_close": 1927.0,
+   "monthly": {
+    "vol_max": 4925315.0,
+    "deliv_max": 3632821.0,
+    "high": 1970.0,
+    "low": 1722.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 5414380.0,
+    "deliv_max": 4497897.0,
+    "high": 2046.9,
+    "low": 1814.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 26995361.0,
+    "deliv_max": 13589516.0,
+    "high": 1916.6,
+    "low": 1583.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 9366820.0,
+    "deliv_max": 7582188.0,
+    "high": 1902.95,
+    "low": 1548.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "TCS",
+   "group": "NIFTY 50",
+   "d1_volume": 2690706.0,
+   "d1_deliv": 1218033.0,
+   "d1_high": 2692.9,
+   "d1_low": 2634.9,
+   "d1_close": 2646.6,
+   "monthly": {
+    "vol_max": 7386320.0,
+    "deliv_max": 4185134.0,
+    "high": 2640.3,
+    "low": 2317.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 12382622.0,
+    "deliv_max": 4621574.0,
+    "high": 2495.0,
+    "low": 1976.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 16331582.0,
+    "deliv_max": 11346245.0,
+    "high": 3350.0,
+    "low": 2018.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 8817365.0,
+    "deliv_max": 5087477.0,
+    "high": 4322.95,
+    "low": 2866.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "TATACONSUM",
+   "group": "NIFTY 50",
+   "d1_volume": 963097.0,
+   "d1_deliv": 548403.0,
+   "d1_high": 1150.7,
+   "d1_low": 1115.0,
+   "d1_close": 1146.1,
+   "monthly": {
+    "vol_max": 5459961.0,
+    "deliv_max": 4487775.0,
+    "high": 1185.8,
+    "low": 1020.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 2410899.0,
+    "deliv_max": 1613567.0,
+    "high": 1130.0,
+    "low": 949.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 19203071.0,
+    "deliv_max": 7236380.0,
+    "high": 1282.7,
+    "low": 1007.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 8717812.0,
+    "deliv_max": 3769089.0,
+    "high": 1202.8,
+    "low": 911.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "TMPV",
+   "group": "NIFTY 50",
+   "d1_volume": 25494975.0,
+   "d1_deliv": 7060202.0,
+   "d1_high": 269.9,
+   "d1_low": 253.85,
+   "d1_close": 266.65,
+   "monthly": {
+    "vol_max": 46771481.0,
+    "deliv_max": 18879367.0,
+    "high": 301.85,
+    "low": 251.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 31933028.0,
+    "deliv_max": 14032932.0,
+    "high": 354.6,
+    "low": 272.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 51987488.0,
+    "deliv_max": 20660573.0,
+    "high": 408.0,
+    "low": 294.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 74052760.0,
+    "deliv_max": 57351632.0,
+    "high": 419.0,
+    "low": 337.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": true
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "TATASTEEL",
+   "group": "NIFTY 50",
+   "d1_volume": 20829883.0,
+   "d1_deliv": 10760715.0,
+   "d1_high": 161.5,
+   "d1_low": 159.5,
+   "d1_close": 161.3,
+   "monthly": {
+    "vol_max": 168843913.0,
+    "deliv_max": 70753194.0,
+    "high": 194.0,
+    "low": 156.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 47597415.0,
+    "deliv_max": 27747352.0,
+    "high": 193.65,
+    "low": 180.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 82443790.0,
+    "deliv_max": 46178174.0,
+    "high": 224.4,
+    "low": 177.33,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 121806340.0,
+    "deliv_max": 49464819.0,
+    "high": 186.94,
+    "low": 122.62,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "TECHM",
+   "group": "NIFTY 50",
+   "d1_volume": 4997712.0,
+   "d1_deliv": 2451328.0,
+   "d1_high": 957.5,
+   "d1_low": 941.05,
+   "d1_close": 955.5,
+   "monthly": {
+    "vol_max": 5053512.0,
+    "deliv_max": 3318693.0,
+    "high": 1869.4,
+    "low": 897.9,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 10632264.0,
+    "deliv_max": 3913524.0,
+    "high": 1686.6,
+    "low": 1355.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 11668801.0,
+    "deliv_max": 6019184.0,
+    "high": 1854.0,
+    "low": 1304.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 8211667.0,
+    "deliv_max": 5157883.0,
+    "high": 1736.4,
+    "low": 1209.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "TITAN",
+   "group": "NIFTY 50",
+   "d1_volume": 1239462.0,
+   "d1_deliv": 684658.0,
+   "d1_high": 4819.0,
+   "d1_low": 4683.0,
+   "d1_close": 4811.8,
+   "monthly": {
+    "vol_max": 4132719.0,
+    "deliv_max": 1635470.0,
+    "high": 5056.6,
+    "low": 4420.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 3664718.0,
+    "deliv_max": 1513989.0,
+    "high": 5186.7,
+    "low": 4383.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 5925166.0,
+    "deliv_max": 2737801.0,
+    "high": 4605.0,
+    "low": 3825.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 7524068.0,
+    "deliv_max": 6881771.0,
+    "high": 4061.9,
+    "low": 2925.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "TRENT",
+   "group": "NIFTY 50",
+   "d1_volume": 343588.0,
+   "d1_deliv": 159104.0,
+   "d1_high": 3245.7,
+   "d1_low": 3206.1,
+   "d1_close": 3225.0,
+   "monthly": {
+    "vol_max": 1846939.0,
+    "deliv_max": 841944.0,
+    "high": 3355.4,
+    "low": 2990.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 9059505.0,
+    "deliv_max": 3654179.0,
+    "high": 3399.7,
+    "low": 2580.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 6144187.0,
+    "deliv_max": 2605976.0,
+    "high": 4498.0,
+    "low": 2680.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 10424185.0,
+    "deliv_max": 7524664.0,
+    "high": 7493.05,
+    "low": 3930.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "ULTRACEMCO",
+   "group": "NIFTY 50",
+   "d1_volume": 338949.0,
+   "d1_deliv": 183249.0,
+   "d1_high": 12278.0,
+   "d1_low": 12053.0,
+   "d1_close": 12200.0,
+   "monthly": {
+    "vol_max": 519388.0,
+    "deliv_max": 328806.0,
+    "high": 12988.0,
+    "low": 11050.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 830840.0,
+    "deliv_max": 445460.0,
+    "high": 12239.0,
+    "low": 10639.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 1776975.0,
+    "deliv_max": 1304073.0,
+    "high": 13110.0,
+    "low": 10325.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 1722295.0,
+    "deliv_max": 1106730.0,
+    "high": 13097.0,
+    "low": 10047.85,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "ABB",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 148609.0,
+   "d1_deliv": 73324.0,
+   "d1_high": 7427.0,
+   "d1_low": 7288.0,
+   "d1_close": 7343.0,
+   "monthly": {
+    "vol_max": 819644.0,
+    "deliv_max": 368267.0,
+    "high": 7313.0,
+    "low": 6330.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 2577801.0,
+    "deliv_max": 698545.0,
+    "high": 7924.5,
+    "low": 6660.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 4034978.0,
+    "deliv_max": 922829.0,
+    "high": 7822.5,
+    "low": 4637.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 3924895.0,
+    "deliv_max": 747332.0,
+    "high": 6947.7,
+    "low": 4684.45,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "ADANIENSOL",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 1120895.0,
+   "d1_deliv": 402583.0,
+   "d1_high": 1333.0,
+   "d1_low": 1305.0,
+   "d1_close": 1324.0,
+   "monthly": {
+    "vol_max": 8674998.0,
+    "deliv_max": 6851322.0,
+    "high": 1524.5,
+    "low": 1328.9,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 35589890.0,
+    "deliv_max": 29550724.0,
+    "high": 1789.0,
+    "low": 1275.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 8950325.0,
+    "deliv_max": 7064815.0,
+    "high": 1614.8,
+    "low": 803.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 17999962.0,
+    "deliv_max": 12781508.0,
+    "high": 1050.0,
+    "low": 639.45,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "ADANIGREEN",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 3039193.0,
+   "d1_deliv": 771061.0,
+   "d1_high": 1193.6,
+   "d1_low": 1145.2,
+   "d1_close": 1158.0,
+   "monthly": {
+    "vol_max": 29605736.0,
+    "deliv_max": 26235605.0,
+    "high": 1479.0,
+    "low": 1274.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 7893921.0,
+    "deliv_max": 2496467.0,
+    "high": 1631.5,
+    "low": 1214.9,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 22973223.0,
+    "deliv_max": 6308581.0,
+    "high": 1557.0,
+    "low": 765.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 43947584.0,
+    "deliv_max": 25676116.0,
+    "high": 1177.55,
+    "low": 758.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "ADANIPOWER",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 25130225.0,
+   "d1_deliv": 9383767.0,
+   "d1_high": 189.9,
+   "d1_low": 187.01,
+   "d1_close": 188.49,
+   "monthly": {
+    "vol_max": 34334345.0,
+    "deliv_max": 16996909.0,
+    "high": 216.16,
+    "low": 189.66,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 70024737.0,
+    "deliv_max": 35395341.0,
+    "high": 229.8,
+    "low": 192.45,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 127464037.0,
+    "deliv_max": 83623385.0,
+    "high": 254.2,
+    "low": 128.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 192595137.0,
+    "deliv_max": 65836214.0,
+    "high": 723.0,
+    "low": 135.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "AMBUJACEM",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 1234351.0,
+   "d1_deliv": 636686.0,
+   "d1_high": 366.45,
+   "d1_low": 360.6,
+   "d1_close": 366.15,
+   "monthly": {
+    "vol_max": 9381622.0,
+    "deliv_max": 5460891.0,
+    "high": 405.0,
+    "low": 351.05,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 6241411.0,
+    "deliv_max": 3636548.0,
+    "high": 450.5,
+    "low": 365.75,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 12403895.0,
+    "deliv_max": 5468507.0,
+    "high": 573.1,
+    "low": 394.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 39018032.0,
+    "deliv_max": 23758763.0,
+    "high": 624.95,
+    "low": 455.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "DMART",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 287284.0,
+   "d1_deliv": 152522.0,
+   "d1_high": 3554.9,
+   "d1_low": 3505.6,
+   "d1_close": 3535.0,
+   "monthly": {
+    "vol_max": 1137553.0,
+    "deliv_max": 689285.0,
+    "high": 3614.8,
+    "low": 3185.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 2412848.0,
+    "deliv_max": 1190115.0,
+    "high": 4374.7,
+    "low": 3650.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 2710202.0,
+    "deliv_max": 1523382.0,
+    "high": 4644.0,
+    "low": 3600.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 9284385.0,
+    "deliv_max": 2049286.0,
+    "high": 4949.5,
+    "low": 3340.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "BAJAJHLDNG",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 52605.0,
+   "d1_deliv": 15381.0,
+   "d1_high": 12227.0,
+   "d1_low": 11704.0,
+   "d1_close": 12175.0,
+   "monthly": {
+    "vol_max": 215134.0,
+    "deliv_max": 117368.0,
+    "high": 12798.0,
+    "low": 10143.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 147900.0,
+    "deliv_max": 110107.0,
+    "high": 11644.0,
+    "low": 10132.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 287380.0,
+    "deliv_max": 106034.0,
+    "high": 11660.0,
+    "low": 8588.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 706323.0,
+    "deliv_max": 241688.0,
+    "high": 14763.0,
+    "low": 10245.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "BANKBARODA",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 9506553.0,
+   "d1_deliv": 4880008.0,
+   "d1_high": 300.75,
+   "d1_low": 290.1,
+   "d1_close": 300.75,
+   "monthly": {
+    "vol_max": 47147546.0,
+    "deliv_max": 22741239.0,
+    "high": 289.67,
+    "low": 241.67,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 39345727.0,
+    "deliv_max": 21071250.0,
+    "high": 274.1,
+    "low": 223.82,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 32633870.0,
+    "deliv_max": 17653842.0,
+    "high": 325.5,
+    "low": 241.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 53589794.0,
+    "deliv_max": 20258714.0,
+    "high": 303.95,
+    "low": 190.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "BPCL",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 9739093.0,
+   "d1_deliv": 4461950.0,
+   "d1_high": 306.75,
+   "d1_low": 295.0,
+   "d1_close": 305.0,
+   "monthly": {
+    "vol_max": 16963744.0,
+    "deliv_max": 9738348.0,
+    "high": 322.9,
+    "low": 287.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 15951234.0,
+    "deliv_max": 8582226.0,
+    "high": 329.95,
+    "low": 296.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 34756111.0,
+    "deliv_max": 19299354.0,
+    "high": 391.65,
+    "low": 266.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 107524873.0,
+    "deliv_max": 86353904.0,
+    "high": 386.0,
+    "low": 234.01,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "BOSCHLTD",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 47203.0,
+   "d1_deliv": 22620.0,
+   "d1_high": 57000.0,
+   "d1_low": 56035.0,
+   "d1_close": 56900.0,
+   "monthly": {
+    "vol_max": 225332.0,
+    "deliv_max": 76506.0,
+    "high": 53600.0,
+    "low": 47335.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 150509.0,
+    "deliv_max": 39670.0,
+    "high": 50000.0,
+    "low": 39705.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 262676.0,
+    "deliv_max": 111842.0,
+    "high": 41385.0,
+    "low": 28610.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 183316.0,
+    "deliv_max": 104210.0,
+    "high": 41945.0,
+    "low": 25921.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "BRITANNIA",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 175877.0,
+   "d1_deliv": 93212.0,
+   "d1_high": 4959.2,
+   "d1_low": 4867.5,
+   "d1_close": 4959.0,
+   "monthly": {
+    "vol_max": 1019504.0,
+    "deliv_max": 721174.0,
+    "high": 5213.4,
+    "low": 4585.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 1342849.0,
+    "deliv_max": 478592.0,
+    "high": 5689.5,
+    "low": 4758.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 3173832.0,
+    "deliv_max": 1742561.0,
+    "high": 6271.0,
+    "low": 5035.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 6750074.0,
+    "deliv_max": 5361823.0,
+    "high": 6336.0,
+    "low": 4506.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "CGPOWER",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 2669808.0,
+   "d1_deliv": 1135692.0,
+   "d1_high": 797.35,
+   "d1_low": 782.5,
+   "d1_close": 785.1,
+   "monthly": {
+    "vol_max": 16333874.0,
+    "deliv_max": 5835994.0,
+    "high": 841.9,
+    "low": 733.75,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 24732145.0,
+    "deliv_max": 10744191.0,
+    "high": 980.9,
+    "low": 814.85,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 17314136.0,
+    "deliv_max": 8800708.0,
+    "high": 969.9,
+    "low": 525.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 22929049.0,
+    "deliv_max": 10584416.0,
+    "high": 797.55,
+    "low": 517.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "CANBK",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 24274464.0,
+   "d1_deliv": 8970929.0,
+   "d1_high": 136.22,
+   "d1_low": 132.62,
+   "d1_close": 136.0,
+   "monthly": {
+    "vol_max": 76946610.0,
+    "deliv_max": 34625704.0,
+    "high": 140.3,
+    "low": 117.01,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 48778366.0,
+    "deliv_max": 22334963.0,
+    "high": 133.11,
+    "low": 118.03,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 89710392.0,
+    "deliv_max": 66456678.0,
+    "high": 162.89,
+    "low": 121.79,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 93428789.0,
+    "deliv_max": 50083323.0,
+    "high": 158.0,
+    "low": 78.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "CHOLAFIN",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 865729.0,
+   "d1_deliv": 428100.0,
+   "d1_high": 1789.8,
+   "d1_low": 1736.7,
+   "d1_close": 1782.7,
+   "monthly": {
+    "vol_max": 3930841.0,
+    "deliv_max": 2108933.0,
+    "high": 1902.5,
+    "low": 1591.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 4152387.0,
+    "deliv_max": 1893180.0,
+    "high": 1952.5,
+    "low": 1600.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 9382761.0,
+    "deliv_max": 3781252.0,
+    "high": 1831.5,
+    "low": 1299.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 7716481.0,
+    "deliv_max": 4396617.0,
+    "high": 1782.0,
+    "low": 1169.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "CUMMINSIND",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 278138.0,
+   "d1_deliv": 129909.0,
+   "d1_high": 4270.8,
+   "d1_low": 4158.0,
+   "d1_close": 4251.0,
+   "monthly": {
+    "vol_max": 5850005.0,
+    "deliv_max": 2797856.0,
+    "high": 4755.0,
+    "low": 3902.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 2063594.0,
+    "deliv_max": 940222.0,
+    "high": 5740.0,
+    "low": 4741.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 4040019.0,
+    "deliv_max": 3178026.0,
+    "high": 6100.0,
+    "low": 3883.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 4080348.0,
+    "deliv_max": 1736546.0,
+    "high": 4615.0,
+    "low": 2580.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "DLF",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 2568221.0,
+   "d1_deliv": 1490447.0,
+   "d1_high": 800.65,
+   "d1_low": 780.1,
+   "d1_close": 798.8,
+   "monthly": {
+    "vol_max": 7182436.0,
+    "deliv_max": 4093374.0,
+    "high": 816.0,
+    "low": 687.65,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 17000327.0,
+    "deliv_max": 11697922.0,
+    "high": 692.0,
+    "low": 611.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 16165925.0,
+    "deliv_max": 10759312.0,
+    "high": 715.0,
+    "low": 489.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 22921338.0,
+    "deliv_max": 5311915.0,
+    "high": 886.8,
+    "low": 601.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "DIVISLAB",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 388703.0,
+   "d1_deliv": 219487.0,
+   "d1_high": 12845.0,
+   "d1_low": 12333.0,
+   "d1_close": 12721.0,
+   "monthly": {
+    "vol_max": 2586198.0,
+    "deliv_max": 833538.0,
+    "high": 12158.5,
+    "low": 9863.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 1798150.0,
+    "deliv_max": 695323.0,
+    "high": 9740.0,
+    "low": 6530.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 1263189.0,
+    "deliv_max": 681664.0,
+    "high": 6968.0,
+    "low": 5647.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 2712326.0,
+    "deliv_max": 1520669.0,
+    "high": 7071.5,
+    "low": 4955.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "GAIL",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 14648351.0,
+   "d1_deliv": 9187033.0,
+   "d1_high": 202.9,
+   "d1_low": 198.12,
+   "d1_close": 201.72,
+   "monthly": {
+    "vol_max": 30206608.0,
+    "deliv_max": 24158836.0,
+    "high": 192.3,
+    "low": 168.78,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 38893443.0,
+    "deliv_max": 15173148.0,
+    "high": 182.38,
+    "low": 167.27,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 36426464.0,
+    "deliv_max": 22145019.0,
+    "high": 178.47,
+    "low": 134.36,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 60244650.0,
+    "deliv_max": 20999799.0,
+    "high": 202.79,
+    "low": 150.52,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "GODREJCP",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 1033613.0,
+   "d1_deliv": 533344.0,
+   "d1_high": 908.9,
+   "d1_low": 886.25,
+   "d1_close": 896.55,
+   "monthly": {
+    "vol_max": 3734768.0,
+    "deliv_max": 1861853.0,
+    "high": 963.0,
+    "low": 808.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 22527411.0,
+    "deliv_max": 12452111.0,
+    "high": 1118.0,
+    "low": 848.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 6037448.0,
+    "deliv_max": 4269193.0,
+    "high": 1273.9,
+    "low": 967.05,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 7790654.0,
+    "deliv_max": 5077249.0,
+    "high": 1309.0,
+    "low": 979.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "HDFCAMC",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 398838.0,
+   "d1_deliv": 194900.0,
+   "d1_high": 2683.6,
+   "d1_low": 2624.5,
+   "d1_close": 2682.5,
+   "monthly": {
+    "vol_max": 2438391.0,
+    "deliv_max": 1515281.0,
+    "high": 2766.5,
+    "low": 2307.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 2845724.0,
+    "deliv_max": 1440868.0,
+    "high": 2838.4,
+    "low": 2223.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 5308340.0,
+    "deliv_max": 4080550.0,
+    "high": 2901.5,
+    "low": 2205.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 2915803.0,
+    "deliv_max": 1336994.0,
+    "high": 5934.5,
+    "low": 2510.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "HAL",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 573993.0,
+   "d1_deliv": 214366.0,
+   "d1_high": 5512.0,
+   "d1_low": 5425.0,
+   "d1_close": 5484.5,
+   "monthly": {
+    "vol_max": 3083784.0,
+    "deliv_max": 1525149.0,
+    "high": 5306.0,
+    "low": 4644.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 4796689.0,
+    "deliv_max": 2200890.0,
+    "high": 5149.9,
+    "low": 4305.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 6343724.0,
+    "deliv_max": 3244505.0,
+    "high": 4836.3,
+    "low": 3479.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 8438062.0,
+    "deliv_max": 2266081.0,
+    "high": 5165.0,
+    "low": 3046.05,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "HINDZINC",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 4255259.0,
+   "d1_deliv": 1374351.0,
+   "d1_high": 542.95,
+   "d1_low": 522.0,
+   "d1_close": 540.95,
+   "monthly": {
+    "vol_max": 9455430.0,
+    "deliv_max": 3647996.0,
+    "high": 582.6,
+    "low": 499.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 19983225.0,
+    "deliv_max": 6630030.0,
+    "high": 632.0,
+    "low": 514.95,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 52966214.0,
+    "deliv_max": 18381741.0,
+    "high": 733.0,
+    "low": 484.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 142069446.0,
+    "deliv_max": 70574256.0,
+    "high": 656.35,
+    "low": 378.15,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "POWERINDIA",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 164845.0,
+   "d1_deliv": 42499.0,
+   "d1_high": 30870.0,
+   "d1_low": 30070.0,
+   "d1_close": 30450.0,
+   "monthly": {
+    "vol_max": 892554.0,
+    "deliv_max": 169393.0,
+    "high": 32250.0,
+    "low": 26715.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 684714.0,
+    "deliv_max": 270442.0,
+    "high": 36590.0,
+    "low": 29645.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 993958.0,
+    "deliv_max": 258569.0,
+    "high": 38785.0,
+    "low": 16111.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 1850704.0,
+    "deliv_max": 1323140.0,
+    "high": 22840.0,
+    "low": 8801.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "HYUNDAI",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 559533.0,
+   "d1_deliv": 266490.0,
+   "d1_high": 1966.0,
+   "d1_low": 1935.1,
+   "d1_close": 1942.0,
+   "monthly": {
+    "vol_max": 2078042.0,
+    "deliv_max": 883820.0,
+    "high": 2247.7,
+    "low": 1937.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 5531547.0,
+    "deliv_max": 1211205.0,
+    "high": 2281.0,
+    "low": 1895.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 20806845.0,
+    "deliv_max": 12323377.0,
+    "high": 2366.8,
+    "low": 1658.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 29179375.0,
+    "deliv_max": 15788790.0,
+    "high": 2890.0,
+    "low": 1541.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "IOC",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 12926241.0,
+   "d1_deliv": 4417814.0,
+   "d1_high": 148.38,
+   "d1_low": 145.3,
+   "d1_close": 146.87,
+   "monthly": {
+    "vol_max": 25830379.0,
+    "deliv_max": 14791542.0,
+    "high": 151.84,
+    "low": 132.51,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 33976686.0,
+    "deliv_max": 16144451.0,
+    "high": 145.2,
+    "low": 131.02,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 45807508.0,
+    "deliv_max": 23902714.0,
+    "high": 188.96,
+    "low": 130.22,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 58449093.0,
+    "deliv_max": 28568789.0,
+    "high": 174.5,
+    "low": 110.72,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "IRFC",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 8284274.0,
+   "d1_deliv": 2379781.0,
+   "d1_high": 80.29,
+   "d1_low": 78.27,
+   "d1_close": 79.96,
+   "monthly": {
+    "vol_max": 79124490.0,
+    "deliv_max": 14513860.0,
+    "high": 89.93,
+    "low": 73.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 38110222.0,
+    "deliv_max": 8271947.0,
+    "high": 91.92,
+    "low": 77.07,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 80616106.0,
+    "deliv_max": 30236097.0,
+    "high": 129.75,
+    "low": 87.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 163985127.0,
+    "deliv_max": 33578432.0,
+    "high": 156.8,
+    "low": 108.04,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "JINDALSTEL",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 1138945.0,
+   "d1_deliv": 469713.0,
+   "d1_high": 1114.7,
+   "d1_low": 1092.9,
+   "d1_close": 1109.0,
+   "monthly": {
+    "vol_max": 2428457.0,
+    "deliv_max": 1598525.0,
+    "high": 1175.5,
+    "low": 1060.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 3331254.0,
+    "deliv_max": 2060404.0,
+    "high": 1196.4,
+    "low": 1010.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 4716546.0,
+    "deliv_max": 2639963.0,
+    "high": 1306.2,
+    "low": 997.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 22676494.0,
+    "deliv_max": 7222322.0,
+    "high": 1098.0,
+    "low": 723.35,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "LTM",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 175061.0,
+   "d1_deliv": 41540.0,
+   "d1_high": 4464.8,
+   "d1_low": 4401.1,
+   "d1_close": 4435.0,
+   "monthly": {
+    "vol_max": 832995.0,
+    "deliv_max": 158528.0,
+    "high": 4515.6,
+    "low": 4002.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 1900137.0,
+    "deliv_max": 695333.0,
+    "high": 4850.0,
+    "low": 3535.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 1338486.0,
+    "deliv_max": 743277.0,
+    "high": 4784.0,
+    "low": 3528.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": true
+   },
+   "yearly": {
+    "vol_max": null,
+    "deliv_max": null,
+    "high": null,
+    "low": null,
+    "vol_bo": "NO DATA",
+    "deliv_bo": "NO DATA",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "MAZDOCK",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 500686.0,
+   "d1_deliv": 135659.0,
+   "d1_high": 1924.7,
+   "d1_low": 1884.8,
+   "d1_close": 1918.0,
+   "monthly": {
+    "vol_max": 2380659.0,
+    "deliv_max": 486535.0,
+    "high": 1959.9,
+    "low": 1710.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 4183448.0,
+    "deliv_max": 1043478.0,
+    "high": 2656.8,
+    "low": 2081.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 12648976.0,
+    "deliv_max": 1430938.0,
+    "high": 2810.0,
+    "low": 2057.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 16561103.0,
+    "deliv_max": 2892069.0,
+    "high": 3775.0,
+    "low": 1918.05,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "MUTHOOTFIN",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 1631896.0,
+   "d1_deliv": 612540.0,
+   "d1_high": 2512.7,
+   "d1_low": 2463.6,
+   "d1_close": 2491.0,
+   "monthly": {
+    "vol_max": 2172336.0,
+    "deliv_max": 1038790.0,
+    "high": 2953.8,
+    "low": 2305.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 8573629.0,
+    "deliv_max": 3354666.0,
+    "high": 3246.5,
+    "low": 2671.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 6498829.0,
+    "deliv_max": 3119201.0,
+    "high": 4149.5,
+    "low": 2822.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 8765092.0,
+    "deliv_max": 1928801.0,
+    "high": 3890.0,
+    "low": 1965.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "PIDILITIND",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 1100363.0,
+   "d1_deliv": 479391.0,
+   "d1_high": 1641.5,
+   "d1_low": 1585.0,
+   "d1_close": 1638.0,
+   "monthly": {
+    "vol_max": 2445051.0,
+    "deliv_max": 1611654.0,
+    "high": 1630.0,
+    "low": 1456.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 2924363.0,
+    "deliv_max": 1464477.0,
+    "high": 1707.5,
+    "low": 1461.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 5494105.0,
+    "deliv_max": 3148877.0,
+    "high": 1620.7,
+    "low": 1259.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 3427226.0,
+    "deliv_max": 2782336.0,
+    "high": 3149.9,
+    "low": 1437.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "POLYCAB",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 226629.0,
+   "d1_deliv": 88959.0,
+   "d1_high": 7440.0,
+   "d1_low": 7304.5,
+   "d1_close": 7428.0,
+   "monthly": {
+    "vol_max": 1027023.0,
+    "deliv_max": 592558.0,
+    "high": 8277.0,
+    "low": 7238.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 1645809.0,
+    "deliv_max": 1195469.0,
+    "high": 9979.5,
+    "low": 8026.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 1837111.0,
+    "deliv_max": 1041428.0,
+    "high": 10126.0,
+    "low": 6663.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 6042777.0,
+    "deliv_max": 1524169.0,
+    "high": 7903.0,
+    "low": 4555.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "PFC",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 4735596.0,
+   "d1_deliv": 2116126.0,
+   "d1_high": 320.0,
+   "d1_low": 313.8,
+   "d1_close": 317.05,
+   "monthly": {
+    "vol_max": 15126555.0,
+    "deliv_max": 8050269.0,
+    "high": 347.65,
+    "low": 314.45,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 27986683.0,
+    "deliv_max": 14504548.0,
+    "high": 433.8,
+    "low": 320.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 23065922.0,
+    "deliv_max": 12387002.0,
+    "high": 486.5,
+    "low": 351.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 40786410.0,
+    "deliv_max": 15115739.0,
+    "high": 474.85,
+    "low": 329.9,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "PNB",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 23666840.0,
+   "d1_deliv": 10313399.0,
+   "d1_high": 151.79,
+   "d1_low": 147.93,
+   "d1_close": 150.95,
+   "monthly": {
+    "vol_max": 82355494.0,
+    "deliv_max": 36859434.0,
+    "high": 156.49,
+    "low": 120.09,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 118992976.0,
+    "deliv_max": 31832220.0,
+    "high": 119.5,
+    "low": 100.45,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 86346948.0,
+    "deliv_max": 35086407.0,
+    "high": 135.15,
+    "low": 98.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 89567019.0,
+    "deliv_max": 32519852.0,
+    "high": 127.8,
+    "low": 85.46,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "MOTHERSON",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 10441208.0,
+   "d1_deliv": 3959400.0,
+   "d1_high": 169.3,
+   "d1_low": 164.05,
+   "d1_close": 169.25,
+   "monthly": {
+    "vol_max": 55918137.0,
+    "deliv_max": 27366942.0,
+    "high": 172.93,
+    "low": 152.56,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 115582755.0,
+    "deliv_max": 30395356.0,
+    "high": 173.27,
+    "low": 136.71,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 84670792.0,
+    "deliv_max": 53796986.0,
+    "high": 155.25,
+    "low": 102.82,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 68460187.0,
+    "deliv_max": 43293311.0,
+    "high": 162.25,
+    "low": 89.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "ENRIN",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 603436.0,
+   "d1_deliv": 299426.0,
+   "d1_high": 3409.0,
+   "d1_low": 3333.2,
+   "d1_close": 3409.0,
+   "monthly": {
+    "vol_max": 3158904.0,
+    "deliv_max": 805281.0,
+    "high": 3354.8,
+    "low": 2725.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 7973925.0,
+    "deliv_max": 1105601.0,
+    "high": 3760.0,
+    "low": 2968.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 3683159.0,
+    "deliv_max": 1467156.0,
+    "high": 3968.0,
+    "low": 2115.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 14975777.0,
+    "deliv_max": 9093676.0,
+    "high": 3625.0,
+    "low": 2540.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": true
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "SIEMENS",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 135251.0,
+   "d1_deliv": 49924.0,
+   "d1_high": 3666.3,
+   "d1_low": 3601.1,
+   "d1_close": 3630.7,
+   "monthly": {
+    "vol_max": 802452.0,
+    "deliv_max": 224570.0,
+    "high": 3752.9,
+    "low": 3286.9,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 1382371.0,
+    "deliv_max": 407450.0,
+    "high": 4149.4,
+    "low": 3398.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 2134727.0,
+    "deliv_max": 974725.0,
+    "high": 3937.3,
+    "low": 2826.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 2780253.0,
+    "deliv_max": 1252398.0,
+    "high": 6740.0,
+    "low": 2450.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "SOLARINDS",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 66256.0,
+   "d1_deliv": 23854.0,
+   "d1_high": 20345.0,
+   "d1_low": 19825.0,
+   "d1_close": 20025.0,
+   "monthly": {
+    "vol_max": 524521.0,
+    "deliv_max": 145327.0,
+    "high": 20880.0,
+    "low": 17711.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 1304570.0,
+    "deliv_max": 425477.0,
+    "high": 22700.0,
+    "low": 17028.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 688909.0,
+    "deliv_max": 324621.0,
+    "high": 18874.0,
+    "low": 12000.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 819536.0,
+    "deliv_max": 559188.0,
+    "high": 17820.0,
+    "low": 8482.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "TVSMOTOR",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 969298.0,
+   "d1_deliv": 512808.0,
+   "d1_high": 4493.7,
+   "d1_low": 4272.6,
+   "d1_close": 4480.0,
+   "monthly": {
+    "vol_max": 1603786.0,
+    "deliv_max": 1062709.0,
+    "high": 4636.1,
+    "low": 4171.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 3225267.0,
+    "deliv_max": 2006645.0,
+    "high": 4484.5,
+    "low": 3463.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 4095846.0,
+    "deliv_max": 2963592.0,
+    "high": 3970.0,
+    "low": 3228.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 3748828.0,
+    "deliv_max": 2846982.0,
+    "high": 3734.9,
+    "low": 2171.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "TATACAP",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 387971.0,
+   "d1_deliv": 179171.0,
+   "d1_high": 339.0,
+   "d1_low": 333.95,
+   "d1_close": 338.1,
+   "monthly": {
+    "vol_max": 3525402.0,
+    "deliv_max": 2425821.0,
+    "high": 362.0,
+    "low": 317.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 12164724.0,
+    "deliv_max": 3303307.0,
+    "high": 390.2,
+    "low": 321.55,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 47899182.0,
+    "deliv_max": 26490918.0,
+    "high": 379.95,
+    "low": 296.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 117611923.0,
+    "deliv_max": 81646650.0,
+    "high": 355.0,
+    "low": 315.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": true
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "TMCV",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 4078859.0,
+   "d1_deliv": 1765420.0,
+   "d1_high": 428.0,
+   "d1_low": 415.8,
+   "d1_close": 426.4,
+   "monthly": {
+    "vol_max": 23130499.0,
+    "deliv_max": 8504147.0,
+    "high": 464.4,
+    "low": 393.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 23160197.0,
+    "deliv_max": 9302583.0,
+    "high": 487.8,
+    "low": 398.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 69678556.0,
+    "deliv_max": 40645652.0,
+    "high": 509.0,
+    "low": 357.05,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 22672738.0,
+    "deliv_max": 16058625.0,
+    "high": 432.3,
+    "low": 317.75,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": true
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "TATAPOWER",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 3162288.0,
+   "d1_deliv": 1218058.0,
+   "d1_high": 328.6,
+   "d1_low": 321.25,
+   "d1_close": 328.3,
+   "monthly": {
+    "vol_max": 18924224.0,
+    "deliv_max": 13944281.0,
+    "high": 370.2,
+    "low": 319.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 16236355.0,
+    "deliv_max": 6914235.0,
+    "high": 390.4,
+    "low": 347.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 25154921.0,
+    "deliv_max": 9374547.0,
+    "high": 464.9,
+    "low": 342.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 18848985.0,
+    "deliv_max": 10866483.0,
+    "high": 416.8,
+    "low": 326.35,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "TORNTPHARM",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 170250.0,
+   "d1_deliv": 102643.0,
+   "d1_high": 5014.5,
+   "d1_low": 4950.0,
+   "d1_close": 4988.0,
+   "monthly": {
+    "vol_max": 1610970.0,
+    "deliv_max": 1139871.0,
+    "high": 5176.6,
+    "low": 4553.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 5061339.0,
+    "deliv_max": 3383130.0,
+    "high": 5250.0,
+    "low": 4574.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 3002937.0,
+    "deliv_max": 2099228.0,
+    "high": 4742.9,
+    "low": 3695.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 2377398.0,
+    "deliv_max": 1334618.0,
+    "high": 3882.2,
+    "low": 2886.45,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "UNIONBANK",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 10860471.0,
+   "d1_deliv": 4747593.0,
+   "d1_high": 213.45,
+   "d1_low": 209.02,
+   "d1_close": 213.34,
+   "monthly": {
+    "vol_max": 33103439.0,
+    "deliv_max": 15869622.0,
+    "high": 219.72,
+    "low": 180.88,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 60853488.0,
+    "deliv_max": 19517376.0,
+    "high": 192.33,
+    "low": 153.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 88500243.0,
+    "deliv_max": 55638692.0,
+    "high": 205.49,
+    "low": 152.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 63642549.0,
+    "deliv_max": 31901090.0,
+    "high": 160.15,
+    "low": 100.81,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "VBL",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 1990708.0,
+   "d1_deliv": 945081.0,
+   "d1_high": 423.4,
+   "d1_low": 413.25,
+   "d1_close": 418.0,
+   "monthly": {
+    "vol_max": 11339894.0,
+    "deliv_max": 7103199.0,
+    "high": 443.4,
+    "low": 393.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 47975773.0,
+    "deliv_max": 19943342.0,
+    "high": 523.8,
+    "low": 396.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 36094833.0,
+    "deliv_max": 12542839.0,
+    "high": 555.8,
+    "low": 381.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 48247867.0,
+    "deliv_max": 28050027.0,
+    "high": 663.6,
+    "low": 419.55,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "VAML",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 7389119.0,
+   "d1_deliv": 4412852.0,
+   "d1_high": 381.4,
+   "d1_low": 367.2,
+   "d1_close": 371.95,
+   "monthly": {
+    "vol_max": 23556148.0,
+    "deliv_max": 15812481.0,
+    "high": 407.5,
+    "low": 349.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 56303173.0,
+    "deliv_max": 38919983.0,
+    "high": 487.7,
+    "low": 401.15,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 14936582.0,
+    "deliv_max": 8887036.0,
+    "high": 455.98,
+    "low": 435.67,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": true
+   },
+   "yearly": {
+    "vol_max": null,
+    "deliv_max": null,
+    "high": null,
+    "low": null,
+    "vol_bo": "NO DATA",
+    "deliv_bo": "NO DATA",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "VEDL",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 8581825.0,
+   "d1_deliv": 3245150.0,
+   "d1_high": 235.13,
+   "d1_low": 230.22,
+   "d1_close": 233.99,
+   "monthly": {
+    "vol_max": 18633063.0,
+    "deliv_max": 10774887.0,
+    "high": 265.0,
+    "low": 230.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 26401833.0,
+    "deliv_max": 13530353.0,
+    "high": 291.0,
+    "low": 249.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 174644055.0,
+    "deliv_max": 80973416.0,
+    "high": 795.0,
+    "low": 268.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 38812827.0,
+    "deliv_max": 15654913.0,
+    "high": 616.0,
+    "low": 363.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "IDEA",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 216799397.0,
+   "d1_deliv": 37531834.0,
+   "d1_high": 11.82,
+   "d1_low": 11.58,
+   "d1_close": 11.73,
+   "monthly": {
+    "vol_max": 425459035.0,
+    "deliv_max": 106183294.0,
+    "high": 13.15,
+    "low": 11.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 1534470198.0,
+    "deliv_max": 663435062.0,
+    "high": 15.79,
+    "low": 12.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 3038646084.0,
+    "deliv_max": 528498108.0,
+    "high": 15.34,
+    "low": 8.13,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 3354154203.0,
+    "deliv_max": 1223174563.0,
+    "high": 12.8,
+    "low": 6.12,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "WIPRO",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 5830074.0,
+   "d1_deliv": 2644650.0,
+   "d1_high": 198.85,
+   "d1_low": 195.6,
+   "d1_close": 197.74,
+   "monthly": {
+    "vol_max": 23133833.0,
+    "deliv_max": 14663931.0,
+    "high": 202.0,
+    "low": 180.25,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 164453787.0,
+    "deliv_max": 144035654.0,
+    "high": 191.34,
+    "low": 156.79,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 82734524.0,
+    "deliv_max": 40644613.0,
+    "high": 272.5,
+    "low": 170.05,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 54875421.0,
+    "deliv_max": 21979319.0,
+    "high": 324.6,
+    "low": 228.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "group": "NIFTY NEXT 50",
+   "d1_volume": 1524192.0,
+   "d1_deliv": 787711.0,
+   "d1_high": 1263.5,
+   "d1_low": 1244.4,
+   "d1_close": 1254.9,
+   "monthly": {
+    "vol_max": 4943064.0,
+    "deliv_max": 1905380.0,
+    "high": 1266.6,
+    "low": 1152.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 8187351.0,
+    "deliv_max": 2209528.0,
+    "high": 1232.1,
+    "low": 1086.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 13503459.0,
+    "deliv_max": 2846084.0,
+    "high": 1128.5,
+    "low": 835.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 10251029.0,
+    "deliv_max": 4697293.0,
+    "high": 1059.05,
+    "low": 795.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "APLAPOLLO",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 1847980.0,
+   "d1_deliv": 988181.0,
+   "d1_high": 1615.0,
+   "d1_low": 1593.0,
+   "d1_close": 1597.1,
+   "monthly": {
+    "vol_max": 45104767.0,
+    "deliv_max": 11903824.0,
+    "high": 2312.3,
+    "low": 1342.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 4251591.0,
+    "deliv_max": 2010454.0,
+    "high": 2281.0,
+    "low": 1750.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 2529874.0,
+    "deliv_max": 1718710.0,
+    "high": 2301.4,
+    "low": 1736.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 2521996.0,
+    "deliv_max": 1578653.0,
+    "high": 1936.0,
+    "low": 1272.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "AUBANK",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 1479796.0,
+   "d1_deliv": 477740.0,
+   "d1_high": 977.7,
+   "d1_low": 948.0,
+   "d1_close": 955.1,
+   "monthly": {
+    "vol_max": 4420077.0,
+    "deliv_max": 2899600.0,
+    "high": 1021.95,
+    "low": 867.9,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 5688015.0,
+    "deliv_max": 3075009.0,
+    "high": 1144.1,
+    "low": 960.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 22827452.0,
+    "deliv_max": 15558649.0,
+    "high": 1079.55,
+    "low": 831.65,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 20564151.0,
+    "deliv_max": 7746989.0,
+    "high": 1007.25,
+    "low": 478.35,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "ASHOKLEY",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 23318276.0,
+   "d1_deliv": 8863402.0,
+   "d1_high": 152.95,
+   "d1_low": 147.4,
+   "d1_close": 152.3,
+   "monthly": {
+    "vol_max": 99066311.0,
+    "deliv_max": 27777061.0,
+    "high": 178.83,
+    "low": 145.66,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 47817945.0,
+    "deliv_max": 21638136.0,
+    "high": 182.7,
+    "low": 147.59,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 102302775.0,
+    "deliv_max": 46948378.0,
+    "high": 215.42,
+    "low": 138.03,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 90218203.0,
+    "deliv_max": 38698994.0,
+    "high": 254.4,
+    "low": 114.96,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "AUROPHARMA",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 976502.0,
+   "d1_deliv": 459020.0,
+   "d1_high": 1910.1,
+   "d1_low": 1861.2,
+   "d1_close": 1901.2,
+   "monthly": {
+    "vol_max": 3099393.0,
+    "deliv_max": 1409016.0,
+    "high": 1859.9,
+    "low": 1656.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 2416718.0,
+    "deliv_max": 1406275.0,
+    "high": 1740.0,
+    "low": 1512.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 8584671.0,
+    "deliv_max": 3814828.0,
+    "high": 1588.9,
+    "low": 1106.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 7501804.0,
+    "deliv_max": 3529748.0,
+    "high": 1356.2,
+    "low": 1010.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "BHARATFORG",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 648834.0,
+   "d1_deliv": 233802.0,
+   "d1_high": 1910.2,
+   "d1_low": 1872.5,
+   "d1_close": 1902.0,
+   "monthly": {
+    "vol_max": 4387724.0,
+    "deliv_max": 2540095.0,
+    "high": 1884.7,
+    "low": 1680.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 5058607.0,
+    "deliv_max": 1855844.0,
+    "high": 2295.0,
+    "low": 1850.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 7505450.0,
+    "deliv_max": 5057194.0,
+    "high": 2238.0,
+    "low": 1366.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 9224344.0,
+    "deliv_max": 6325536.0,
+    "high": 1490.9,
+    "low": 919.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "BHEL",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 9318945.0,
+   "d1_deliv": 3705273.0,
+   "d1_high": 436.1,
+   "d1_low": 421.3,
+   "d1_close": 433.75,
+   "monthly": {
+    "vol_max": 19982437.0,
+    "deliv_max": 5787306.0,
+    "high": 438.3,
+    "low": 388.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 55731908.0,
+    "deliv_max": 16334516.0,
+    "high": 446.5,
+    "low": 371.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 104983361.0,
+    "deliv_max": 47757045.0,
+    "high": 424.9,
+    "low": 239.17,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 75432122.0,
+    "deliv_max": 23365014.0,
+    "high": 295.25,
+    "low": 176.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "DABUR",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 707825.0,
+   "d1_deliv": 297181.0,
+   "d1_high": 401.35,
+   "d1_low": 393.65,
+   "d1_close": 401.25,
+   "monthly": {
+    "vol_max": 17385340.0,
+    "deliv_max": 4519880.0,
+    "high": 433.6,
+    "low": 363.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 9936721.0,
+    "deliv_max": 6351070.0,
+    "high": 456.0,
+    "low": 368.05,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 13072946.0,
+    "deliv_max": 9076414.0,
+    "high": 534.0,
+    "low": 403.35,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 17685374.0,
+    "deliv_max": 14087667.0,
+    "high": 577.0,
+    "low": 433.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "DIXON",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 372636.0,
+   "d1_deliv": 73114.0,
+   "d1_high": 12548.0,
+   "d1_low": 12222.0,
+   "d1_close": 12421.0,
+   "monthly": {
+    "vol_max": 1631850.0,
+    "deliv_max": 297729.0,
+    "high": 13655.0,
+    "low": 11057.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 2267533.0,
+    "deliv_max": 911542.0,
+    "high": 15000.0,
+    "low": 11785.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 2690187.0,
+    "deliv_max": 753678.0,
+    "high": 12930.0,
+    "low": 9600.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 2171945.0,
+    "deliv_max": 672938.0,
+    "high": 18700.0,
+    "low": 11646.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "NYKAA",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 4055865.0,
+   "d1_deliv": 2178087.0,
+   "d1_high": 376.5,
+   "d1_low": 364.9,
+   "d1_close": 376.5,
+   "monthly": {
+    "vol_max": 27418827.0,
+    "deliv_max": 14760313.0,
+    "high": 368.3,
+    "low": 342.05,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 33993425.0,
+    "deliv_max": 9968624.0,
+    "high": 349.55,
+    "low": 305.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 57686215.0,
+    "deliv_max": 21119816.0,
+    "high": 312.9,
+    "low": 232.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 193439927.0,
+    "deliv_max": 111639453.0,
+    "high": 273.22,
+    "low": 154.9,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "FEDERALBNK",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 14821001.0,
+   "d1_deliv": 8843918.0,
+   "d1_high": 349.6,
+   "d1_low": 339.95,
+   "d1_close": 345.9,
+   "monthly": {
+    "vol_max": 16852203.0,
+    "deliv_max": 12974513.0,
+    "high": 377.6,
+    "low": 329.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 44155126.0,
+    "deliv_max": 9652330.0,
+    "high": 371.7,
+    "low": 317.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 239376091.0,
+    "deliv_max": 130632060.0,
+    "high": 331.8,
+    "low": 242.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 55614063.0,
+    "deliv_max": 28061372.0,
+    "high": 271.1,
+    "low": 172.66,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "FORTIS",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 504955.0,
+   "d1_deliv": 222314.0,
+   "d1_high": 885.55,
+   "d1_low": 868.6,
+   "d1_close": 868.6,
+   "monthly": {
+    "vol_max": 3227100.0,
+    "deliv_max": 1522290.0,
+    "high": 839.0,
+    "low": 747.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 5818918.0,
+    "deliv_max": 2952846.0,
+    "high": 996.55,
+    "low": 757.45,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 7667314.0,
+    "deliv_max": 5508131.0,
+    "high": 1010.1,
+    "low": 766.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 59357806.0,
+    "deliv_max": 35423665.0,
+    "high": 1104.3,
+    "low": 577.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "GVT&D",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 1176400.0,
+   "d1_deliv": 509787.0,
+   "d1_high": 4200.0,
+   "d1_low": 4090.0,
+   "d1_close": 4156.0,
+   "monthly": {
+    "vol_max": 1962303.0,
+    "deliv_max": 942779.0,
+    "high": 4464.8,
+    "low": 3882.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 4274212.0,
+    "deliv_max": 1805068.0,
+    "high": 5043.0,
+    "low": 3962.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 3832922.0,
+    "deliv_max": 2654656.0,
+    "high": 5650.0,
+    "low": 2523.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 18009141.0,
+    "deliv_max": 10696810.0,
+    "high": 3323.8,
+    "low": 1254.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": true
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "GMRAIRPORT",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 22768833.0,
+   "d1_deliv": 7275511.0,
+   "d1_high": 99.33,
+   "d1_low": 94.68,
+   "d1_close": 96.32,
+   "monthly": {
+    "vol_max": 42597538.0,
+    "deliv_max": 30540658.0,
+    "high": 107.25,
+    "low": 86.86,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 59724643.0,
+    "deliv_max": 50861088.0,
+    "high": 115.64,
+    "low": 91.99,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 131030009.0,
+    "deliv_max": 63732849.0,
+    "high": 113.36,
+    "low": 84.11,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 103946808.0,
+    "deliv_max": 63748199.0,
+    "high": 110.36,
+    "low": 67.75,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "GLENMARK",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 823234.0,
+   "d1_deliv": 423166.0,
+   "d1_high": 3047.9,
+   "d1_low": 2957.1,
+   "d1_close": 3019.6,
+   "monthly": {
+    "vol_max": 5036760.0,
+    "deliv_max": 1063843.0,
+    "high": 2847.0,
+    "low": 2306.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 1307223.0,
+    "deliv_max": 839781.0,
+    "high": 2537.6,
+    "low": 2142.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 2017198.0,
+    "deliv_max": 755708.0,
+    "high": 2474.0,
+    "low": 1842.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 15680321.0,
+    "deliv_max": 5232003.0,
+    "high": 2284.8,
+    "low": 1275.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "GODREJPROP",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 414220.0,
+   "d1_deliv": 126739.0,
+   "d1_high": 1864.8,
+   "d1_low": 1800.0,
+   "d1_close": 1850.3,
+   "monthly": {
+    "vol_max": 1331382.0,
+    "deliv_max": 763807.0,
+    "high": 2045.0,
+    "low": 1585.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 2684348.0,
+    "deliv_max": 755951.0,
+    "high": 2180.0,
+    "low": 1623.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 5007112.0,
+    "deliv_max": 2741082.0,
+    "high": 2166.2,
+    "low": 1434.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 3874231.0,
+    "deliv_max": 1996284.0,
+    "high": 2830.6,
+    "low": 1900.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "HAVELLS",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 592399.0,
+   "d1_deliv": 286917.0,
+   "d1_high": 1106.0,
+   "d1_low": 1070.0,
+   "d1_close": 1100.0,
+   "monthly": {
+    "vol_max": 3820003.0,
+    "deliv_max": 2902097.0,
+    "high": 1221.3,
+    "low": 1012.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 4169240.0,
+    "deliv_max": 1554445.0,
+    "high": 1315.0,
+    "low": 1015.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 5666205.0,
+    "deliv_max": 4460462.0,
+    "high": 1514.7,
+    "low": 1123.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 6037735.0,
+    "deliv_max": 3542144.0,
+    "high": 1721.2,
+    "low": 1380.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "HEROMOTOCO",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 568704.0,
+   "d1_deliv": 295485.0,
+   "d1_high": 5517.0,
+   "d1_low": 5368.5,
+   "d1_close": 5502.5,
+   "monthly": {
+    "vol_max": 1339238.0,
+    "deliv_max": 797772.0,
+    "high": 5848.0,
+    "low": 5108.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 1914675.0,
+    "deliv_max": 749539.0,
+    "high": 5937.0,
+    "low": 4774.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 3355142.0,
+    "deliv_max": 2640573.0,
+    "high": 6049.0,
+    "low": 4671.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 8318930.0,
+    "deliv_max": 6679459.0,
+    "high": 6388.5,
+    "low": 3344.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "HINDPETRO",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 7969168.0,
+   "d1_deliv": 2803495.0,
+   "d1_high": 396.0,
+   "d1_low": 386.2,
+   "d1_close": 393.5,
+   "monthly": {
+    "vol_max": 19092653.0,
+    "deliv_max": 11357398.0,
+    "high": 404.6,
+    "low": 343.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 18852390.0,
+    "deliv_max": 10304704.0,
+    "high": 409.95,
+    "low": 337.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 25974676.0,
+    "deliv_max": 11114337.0,
+    "high": 508.45,
+    "low": 316.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 28073682.0,
+    "deliv_max": 14510723.0,
+    "high": 500.9,
+    "low": 287.55,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "ICICIGI",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 242186.0,
+   "d1_deliv": 144998.0,
+   "d1_high": 1692.0,
+   "d1_low": 1659.0,
+   "d1_close": 1680.0,
+   "monthly": {
+    "vol_max": 2023735.0,
+    "deliv_max": 1423631.0,
+    "high": 1774.8,
+    "low": 1533.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 13018936.0,
+    "deliv_max": 5797850.0,
+    "high": 1837.9,
+    "low": 1423.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 5111040.0,
+    "deliv_max": 4168742.0,
+    "high": 2021.5,
+    "low": 1629.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 7140189.0,
+    "deliv_max": 1978111.0,
+    "high": 2068.7,
+    "low": 1613.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "IDFCFIRSTB",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 15978652.0,
+   "d1_deliv": 8062916.0,
+   "d1_high": 84.18,
+   "d1_low": 82.65,
+   "d1_close": 83.83,
+   "monthly": {
+    "vol_max": 47882061.0,
+    "deliv_max": 22648680.0,
+    "high": 88.99,
+    "low": 71.9,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 177923165.0,
+    "deliv_max": 61724504.0,
+    "high": 89.61,
+    "low": 77.47,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 621433698.0,
+    "deliv_max": 202056656.0,
+    "high": 87.0,
+    "low": 58.08,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 172219370.0,
+    "deliv_max": 98635458.0,
+    "high": 86.0,
+    "low": 52.46,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "INDHOTEL",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 2634068.0,
+   "d1_deliv": 1391435.0,
+   "d1_high": 924.0,
+   "d1_low": 890.35,
+   "d1_close": 920.25,
+   "monthly": {
+    "vol_max": 8281650.0,
+    "deliv_max": 5123215.0,
+    "high": 925.75,
+    "low": 817.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 26142773.0,
+    "deliv_max": 20196083.0,
+    "high": 757.4,
+    "low": 701.55,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 8170486.0,
+    "deliv_max": 4911081.0,
+    "high": 751.3,
+    "low": 565.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 25416536.0,
+    "deliv_max": 18849026.0,
+    "high": 883.85,
+    "low": 672.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "INDUSTOWER",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 1445561.0,
+   "d1_deliv": 725762.0,
+   "d1_high": 375.8,
+   "d1_low": 370.7,
+   "d1_close": 375.0,
+   "monthly": {
+    "vol_max": 9434940.0,
+    "deliv_max": 5783677.0,
+    "high": 402.5,
+    "low": 376.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 18946184.0,
+    "deliv_max": 12671658.0,
+    "high": 414.9,
+    "low": 355.55,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 26527175.0,
+    "deliv_max": 9323664.0,
+    "high": 481.5,
+    "low": 386.35,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 50414456.0,
+    "deliv_max": 24304935.0,
+    "high": 434.7,
+    "low": 312.55,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "INDUSINDBK",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 1034445.0,
+   "d1_deliv": 398924.0,
+   "d1_high": 979.7,
+   "d1_low": 961.4,
+   "d1_close": 974.75,
+   "monthly": {
+    "vol_max": 19129803.0,
+    "deliv_max": 7298799.0,
+    "high": 1004.6,
+    "low": 827.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 7505583.0,
+    "deliv_max": 4656142.0,
+    "high": 1077.85,
+    "low": 878.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 11559313.0,
+    "deliv_max": 6914922.0,
+    "high": 968.85,
+    "low": 750.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 108682122.0,
+    "deliv_max": 32775748.0,
+    "high": 1086.55,
+    "low": 606.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "NAUKRI",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 555287.0,
+   "d1_deliv": 269537.0,
+   "d1_high": 1294.2,
+   "d1_low": 1265.6,
+   "d1_close": 1275.0,
+   "monthly": {
+    "vol_max": 2751564.0,
+    "deliv_max": 1858163.0,
+    "high": 1241.6,
+    "low": 1140.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 16707549.0,
+    "deliv_max": 4283329.0,
+    "high": 1391.0,
+    "low": 974.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 10369509.0,
+    "deliv_max": 7784477.0,
+    "high": 1388.7,
+    "low": 908.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 6756189.0,
+    "deliv_max": 4624162.0,
+    "high": 9128.9,
+    "low": 1287.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "JSWENERGY",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 9318568.0,
+   "d1_deliv": 3852276.0,
+   "d1_high": 496.5,
+   "d1_low": 460.0,
+   "d1_close": 493.75,
+   "monthly": {
+    "vol_max": 3576803.0,
+    "deliv_max": 2450227.0,
+    "high": 527.7,
+    "low": 478.2,
+    "vol_bo": "BO",
+    "deliv_bo": "BO",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 5957635.0,
+    "deliv_max": 4340100.0,
+    "high": 585.25,
+    "low": 489.1,
+    "vol_bo": "BO",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 24092304.0,
+    "deliv_max": 10933223.0,
+    "high": 617.35,
+    "low": 427.75,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 28908664.0,
+    "deliv_max": 17703640.0,
+    "high": 656.5,
+    "low": 418.75,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "Multi-Timeframe BO",
+   "deliv_summary": "Monthly Only"
+  },
+  {
+   "symbol": "LAURUSLABS",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 1324824.0,
+   "d1_deliv": 676810.0,
+   "d1_high": 2756.0,
+   "d1_low": 2712.0,
+   "d1_close": 2724.0,
+   "monthly": {
+    "vol_max": 6844445.0,
+    "deliv_max": 2794563.0,
+    "high": 2573.7,
+    "low": 2190.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 30995343.0,
+    "deliv_max": 24140560.0,
+    "high": 2055.3,
+    "low": 1448.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 12321744.0,
+    "deliv_max": 8581418.0,
+    "high": 1531.2,
+    "low": 917.95,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 23508295.0,
+    "deliv_max": 4274921.0,
+    "high": 1119.0,
+    "low": 501.15,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "LUPIN",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 444725.0,
+   "d1_deliv": 279443.0,
+   "d1_high": 2110.0,
+   "d1_low": 2080.0,
+   "d1_close": 2080.0,
+   "monthly": {
+    "vol_max": 2710397.0,
+    "deliv_max": 1389010.0,
+    "high": 2126.9,
+    "low": 1944.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 3762236.0,
+    "deliv_max": 1976588.0,
+    "high": 2529.5,
+    "low": 2027.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 3278889.0,
+    "deliv_max": 2136553.0,
+    "high": 2494.0,
+    "low": 2073.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 4166570.0,
+    "deliv_max": 3004120.0,
+    "high": 2402.9,
+    "low": 1795.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "MANKIND",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 565168.0,
+   "d1_deliv": 318582.0,
+   "d1_high": 2785.0,
+   "d1_low": 2728.1,
+   "d1_close": 2744.4,
+   "monthly": {
+    "vol_max": 1515775.0,
+    "deliv_max": 887307.0,
+    "high": 2742.6,
+    "low": 2457.9,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 2362283.0,
+    "deliv_max": 1095034.0,
+    "high": 2642.0,
+    "low": 2222.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 4089986.0,
+    "deliv_max": 1565751.0,
+    "high": 2638.6,
+    "low": 1909.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 3971225.0,
+    "deliv_max": 2219229.0,
+    "high": 2998.4,
+    "low": 2090.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "MARICO",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 2165947.0,
+   "d1_deliv": 1113550.0,
+   "d1_high": 952.8,
+   "d1_low": 930.6,
+   "d1_close": 952.8,
+   "monthly": {
+    "vol_max": 14640938.0,
+    "deliv_max": 4373856.0,
+    "high": 939.1,
+    "low": 778.25,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 5349026.0,
+    "deliv_max": 2931931.0,
+    "high": 889.1,
+    "low": 786.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 7257304.0,
+    "deliv_max": 5525183.0,
+    "high": 848.8,
+    "low": 708.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 8525971.0,
+    "deliv_max": 4430079.0,
+    "high": 765.3,
+    "low": 577.85,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "MFSL",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 282978.0,
+   "d1_deliv": 134175.0,
+   "d1_high": 1392.4,
+   "d1_low": 1360.0,
+   "d1_close": 1376.2,
+   "monthly": {
+    "vol_max": 2962040.0,
+    "deliv_max": 1539581.0,
+    "high": 1538.8,
+    "low": 1172.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 11421840.0,
+    "deliv_max": 5752789.0,
+    "high": 1662.0,
+    "low": 1344.3,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 4724470.0,
+    "deliv_max": 3273137.0,
+    "high": 1892.5,
+    "low": 1433.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 6420988.0,
+    "deliv_max": 4971865.0,
+    "high": 1751.4,
+    "low": 950.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "MCX",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 1629124.0,
+   "d1_deliv": 467409.0,
+   "d1_high": 4109.9,
+   "d1_low": 3980.0,
+   "d1_close": 4106.5,
+   "monthly": {
+    "vol_max": 6301430.0,
+    "deliv_max": 2415785.0,
+    "high": 4100.7,
+    "low": 3178.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 6169318.0,
+    "deliv_max": 2966927.0,
+    "high": 3481.4,
+    "low": 2565.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 17655814.0,
+    "deliv_max": 10026277.0,
+    "high": 11160.0,
+    "low": 2125.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 2781460.0,
+    "deliv_max": 525714.0,
+    "high": 11219.0,
+    "low": 4408.15,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "NHPC",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 11739697.0,
+   "d1_deliv": 7281655.0,
+   "d1_high": 78.28,
+   "d1_low": 76.65,
+   "d1_close": 77.06,
+   "monthly": {
+    "vol_max": 55680793.0,
+    "deliv_max": 20831967.0,
+    "high": 83.53,
+    "low": 73.56,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 58291294.0,
+    "deliv_max": 37727496.0,
+    "high": 83.0,
+    "low": 72.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 212433185.0,
+    "deliv_max": 92391042.0,
+    "high": 86.83,
+    "low": 71.62,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 84926439.0,
+    "deliv_max": 53591364.0,
+    "high": 92.34,
+    "low": 71.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "NMDC",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 5794484.0,
+   "d1_deliv": 2206410.0,
+   "d1_high": 66.87,
+   "d1_low": 65.94,
+   "d1_close": 66.77,
+   "monthly": {
+    "vol_max": 37854303.0,
+    "deliv_max": 21262670.0,
+    "high": 73.07,
+    "low": 66.28,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 40748162.0,
+    "deliv_max": 15858312.0,
+    "high": 89.1,
+    "low": 76.02,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 102137637.0,
+    "deliv_max": 35162032.0,
+    "high": 97.49,
+    "low": 74.55,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 77610652.0,
+    "deliv_max": 31061936.0,
+    "high": 84.64,
+    "low": 59.53,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "NATIONALUM",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 3207291.0,
+   "d1_deliv": 1017398.0,
+   "d1_high": 297.5,
+   "d1_low": 293.25,
+   "d1_close": 296.3,
+   "monthly": {
+    "vol_max": 11520633.0,
+    "deliv_max": 6826739.0,
+    "high": 334.75,
+    "low": 285.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 34388331.0,
+    "deliv_max": 11008303.0,
+    "high": 422.2,
+    "low": 331.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 107733950.0,
+    "deliv_max": 63287458.0,
+    "high": 445.15,
+    "low": 312.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 72663239.0,
+    "deliv_max": 20235934.0,
+    "high": 319.85,
+    "low": 137.75,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "OIL",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 846782.0,
+   "d1_deliv": 379603.0,
+   "d1_high": 428.65,
+   "d1_low": 423.3,
+   "d1_close": 427.0,
+   "monthly": {
+    "vol_max": 6903299.0,
+    "deliv_max": 2290706.0,
+    "high": 464.4,
+    "low": 419.05,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 11117093.0,
+    "deliv_max": 3951378.0,
+    "high": 514.45,
+    "low": 412.05,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 31731906.0,
+    "deliv_max": 11110436.0,
+    "high": 531.0,
+    "low": 404.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 18996179.0,
+    "deliv_max": 9101853.0,
+    "high": 494.55,
+    "low": 325.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "PAYTM",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 4104547.0,
+   "d1_deliv": 2101161.0,
+   "d1_high": 1731.2,
+   "d1_low": 1690.0,
+   "d1_close": 1705.0,
+   "monthly": {
+    "vol_max": 21541921.0,
+    "deliv_max": 5310615.0,
+    "high": 1960.0,
+    "low": 1629.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 20046110.0,
+    "deliv_max": 7320970.0,
+    "high": 1855.5,
+    "low": 1150.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 21682253.0,
+    "deliv_max": 5356150.0,
+    "high": 1357.2,
+    "low": 930.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 52117312.0,
+    "deliv_max": 30756422.0,
+    "high": 1381.8,
+    "low": 651.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "POLICYBZR",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 1280474.0,
+   "d1_deliv": 418331.0,
+   "d1_high": 1246.4,
+   "d1_low": 1211.9,
+   "d1_close": 1231.7,
+   "monthly": {
+    "vol_max": 11042143.0,
+    "deliv_max": 3775025.0,
+    "high": 1216.2,
+    "low": 916.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 41589859.0,
+    "deliv_max": 16222680.0,
+    "high": 1904.9,
+    "low": 1031.4,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 14233176.0,
+    "deliv_max": 5669753.0,
+    "high": 1848.0,
+    "low": 1364.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 9107742.0,
+    "deliv_max": 3934911.0,
+    "high": 2246.9,
+    "low": 1311.35,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "PERSISTENT",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 347783.0,
+   "d1_deliv": 115526.0,
+   "d1_high": 6376.0,
+   "d1_low": 6145.0,
+   "d1_close": 6361.0,
+   "monthly": {
+    "vol_max": 1791480.0,
+    "deliv_max": 722416.0,
+    "high": 6441.5,
+    "low": 5768.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 1859078.0,
+    "deliv_max": 686362.0,
+    "high": 5910.0,
+    "low": 4311.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 6170867.0,
+    "deliv_max": 2774041.0,
+    "high": 6598.0,
+    "low": 4244.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 3549027.0,
+    "deliv_max": 1408275.0,
+    "high": 6599.0,
+    "low": 4148.95,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "PHOENIXLTD",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 298686.0,
+   "d1_deliv": 140520.0,
+   "d1_high": 2296.0,
+   "d1_low": 2220.0,
+   "d1_close": 2295.8,
+   "monthly": {
+    "vol_max": 1608118.0,
+    "deliv_max": 1079361.0,
+    "high": 2331.6,
+    "low": 1899.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 2598968.0,
+    "deliv_max": 1928034.0,
+    "high": 2169.8,
+    "low": 1820.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 1590912.0,
+    "deliv_max": 968942.0,
+    "high": 1993.0,
+    "low": 1465.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 5546416.0,
+    "deliv_max": 3054054.0,
+    "high": 1871.0,
+    "low": 1402.5,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "PRESTIGE",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 533088.0,
+   "d1_deliv": 210083.0,
+   "d1_high": 1765.3,
+   "d1_low": 1705.5,
+   "d1_close": 1759.0,
+   "monthly": {
+    "vol_max": 5492726.0,
+    "deliv_max": 2297001.0,
+    "high": 1891.9,
+    "low": 1448.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 1774100.0,
+    "deliv_max": 1055551.0,
+    "high": 1741.5,
+    "low": 1409.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 2513824.0,
+    "deliv_max": 1699123.0,
+    "high": 1676.9,
+    "low": 1090.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 3660768.0,
+    "deliv_max": 1947957.0,
+    "high": 1814.0,
+    "low": 1048.05,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "RECLTD",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 1990097.0,
+   "d1_deliv": 1047111.0,
+   "d1_high": 289.8,
+   "d1_low": 285.65,
+   "d1_close": 288.2,
+   "monthly": {
+    "vol_max": 12847831.0,
+    "deliv_max": 9795519.0,
+    "high": 316.65,
+    "low": 281.9,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 39781303.0,
+    "deliv_max": 30069786.0,
+    "high": 378.7,
+    "low": 292.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 24228761.0,
+    "deliv_max": 12349828.0,
+    "high": 387.8,
+    "low": 304.05,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 38611956.0,
+    "deliv_max": 21028230.0,
+    "high": 544.7,
+    "low": 330.95,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "SRF",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 248357.0,
+   "d1_deliv": 155100.0,
+   "d1_high": 2686.2,
+   "d1_low": 2660.1,
+   "d1_close": 2680.0,
+   "monthly": {
+    "vol_max": 513294.0,
+    "deliv_max": 302922.0,
+    "high": 2621.7,
+    "low": 2336.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 2407250.0,
+    "deliv_max": 778762.0,
+    "high": 2970.0,
+    "low": 2417.9,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 4206668.0,
+    "deliv_max": 1363557.0,
+    "high": 3102.4,
+    "low": 2355.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 10340857.0,
+    "deliv_max": 2759797.0,
+    "high": 3325.0,
+    "low": 2200.45,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "SUZLON",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 42188002.0,
+   "d1_deliv": 18886486.0,
+   "d1_high": 34.24,
+   "d1_low": 33.71,
+   "d1_close": 34.0,
+   "monthly": {
+    "vol_max": 118903115.0,
+    "deliv_max": 41535934.0,
+    "high": 39.59,
+    "low": 33.34,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 224762106.0,
+    "deliv_max": 78404013.0,
+    "high": 59.31,
+    "low": 38.9,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 337159969.0,
+    "deliv_max": 141727612.0,
+    "high": 60.45,
+    "low": 38.19,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 547640042.0,
+    "deliv_max": 175060064.0,
+    "high": 74.3,
+    "low": 46.15,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "SWIGGY",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 242289392.0,
+   "d1_deliv": 47467827.0,
+   "d1_high": 219.72,
+   "d1_low": 191.5,
+   "d1_close": 217.23,
+   "monthly": {
+    "vol_max": 36531731.0,
+    "deliv_max": 15176897.0,
+    "high": 201.3,
+    "low": 174.52,
+    "vol_bo": "BO",
+    "deliv_bo": "BO",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 184369387.0,
+    "deliv_max": 148767707.0,
+    "high": 305.0,
+    "low": 238.51,
+    "vol_bo": "BO",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 41695914.0,
+    "deliv_max": 21070676.0,
+    "high": 393.9,
+    "low": 235.75,
+    "vol_bo": "BO",
+    "deliv_bo": "BO",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 126308057.0,
+    "deliv_max": 89421699.0,
+    "high": 558.85,
+    "low": 297.0,
+    "vol_bo": "BO",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "Multi-Timeframe BO",
+   "deliv_summary": "Multi-Timeframe BO"
+  },
+  {
+   "symbol": "TIINDIA",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 144866.0,
+   "d1_deliv": 65351.0,
+   "d1_high": 2192.6,
+   "d1_low": 2139.0,
+   "d1_close": 2142.1,
+   "monthly": {
+    "vol_max": 1457926.0,
+    "deliv_max": 701084.0,
+    "high": 2349.0,
+    "low": 2056.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 4188005.0,
+    "deliv_max": 658688.0,
+    "high": 3128.3,
+    "low": 2373.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 2932099.0,
+    "deliv_max": 1409168.0,
+    "high": 3335.2,
+    "low": 2164.9,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 2398652.0,
+    "deliv_max": 1371845.0,
+    "high": 3693.6,
+    "low": 2407.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "UPL",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 1320574.0,
+   "d1_deliv": 513197.0,
+   "d1_high": 549.5,
+   "d1_low": 540.15,
+   "d1_close": 543.4,
+   "monthly": {
+    "vol_max": 5271116.0,
+    "deliv_max": 3559306.0,
+    "high": 577.4,
+    "low": 504.65,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 7452417.0,
+    "deliv_max": 3050593.0,
+    "high": 629.0,
+    "low": 532.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 22336295.0,
+    "deliv_max": 9710329.0,
+    "high": 812.2,
+    "low": 564.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 12713558.0,
+    "deliv_max": 6052563.0,
+    "high": 801.0,
+    "low": 497.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "UNITDSPR",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 327530.0,
+   "d1_deliv": 192091.0,
+   "d1_high": 1449.0,
+   "d1_low": 1421.1,
+   "d1_close": 1422.8,
+   "monthly": {
+    "vol_max": 2103413.0,
+    "deliv_max": 1522118.0,
+    "high": 1520.1,
+    "low": 1328.7,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 8761343.0,
+    "deliv_max": 6943269.0,
+    "high": 1563.4,
+    "low": 1337.6,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 5578937.0,
+    "deliv_max": 2562127.0,
+    "high": 1451.5,
+    "low": 1210.8,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 10485938.0,
+    "deliv_max": 4505486.0,
+    "high": 1700.0,
+    "low": 1271.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "VMM",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 12276136.0,
+   "d1_deliv": 5124226.0,
+   "d1_high": 83.5,
+   "d1_low": 82.01,
+   "d1_close": 83.03,
+   "monthly": {
+    "vol_max": 14666475.0,
+    "deliv_max": 6812038.0,
+    "high": 100.0,
+    "low": 84.16,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 154604116.0,
+    "deliv_max": 40151527.0,
+    "high": 123.69,
+    "low": 98.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 786031801.0,
+    "deliv_max": 675298112.0,
+    "high": 137.4,
+    "low": 98.77,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 1161343466.0,
+    "deliv_max": 913726755.0,
+    "high": 157.6,
+    "low": 95.99,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "WAAREEENER",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 336070.0,
+   "d1_deliv": 120713.0,
+   "d1_high": 2387.3,
+   "d1_low": 2357.6,
+   "d1_close": 2379.3,
+   "monthly": {
+    "vol_max": 2134516.0,
+    "deliv_max": 547996.0,
+    "high": 2629.9,
+    "low": 2296.1,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 4868001.0,
+    "deliv_max": 1138009.0,
+    "high": 2954.0,
+    "low": 2364.9,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 14831874.0,
+    "deliv_max": 2728980.0,
+    "high": 3557.0,
+    "low": 2403.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 21378307.0,
+    "deliv_max": 8668348.0,
+    "high": 3865.0,
+    "low": 1863.0,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  },
+  {
+   "symbol": "YESBANK",
+   "group": "NIFTY MIDCAP 50",
+   "d1_volume": 84724899.0,
+   "d1_deliv": 22896118.0,
+   "d1_high": 18.23,
+   "d1_low": 17.92,
+   "d1_close": 18.06,
+   "monthly": {
+    "vol_max": 514809386.0,
+    "deliv_max": 119544059.0,
+    "high": 18.25,
+    "low": 15.14,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "quarterly": {
+    "vol_max": 234792571.0,
+    "deliv_max": 88802001.0,
+    "high": 24.79,
+    "low": 20.71,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "half_yearly": {
+    "vol_max": 394351584.0,
+    "deliv_max": 176039546.0,
+    "high": 25.78,
+    "low": 17.2,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "yearly": {
+    "vol_max": 1425654994.0,
+    "deliv_max": 540660769.0,
+    "high": 24.3,
+    "low": 16.02,
+    "vol_bo": "0",
+    "deliv_bo": "0",
+    "partial": false
+   },
+   "vol_summary": "None",
+   "deliv_summary": "None"
+  }
+ ]
+}
