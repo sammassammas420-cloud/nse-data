@@ -43,11 +43,13 @@ def main():
     sec05b = {r["sector_index"]: r for r in f05b["rows"]}
     wk = {r["symbol"]: r for r in f05["rows"]}
     res = None
-    if f11 and f11.get("stocks") is not None:
+    if f11 and f11.get("stocks") is not None and f11.get("NTD") == out["NTD"]:
         out["results_available"] = True
         res = f11["stocks"]
+    elif f11 and f11.get("NTD") and f11.get("NTD") != out["NTD"]:
+        out["notes"].append(f"Results calendar is for {f11['NTD']}, not NTD {out['NTD']}: condition 7 shows PENDING.")
     else:
-        out["notes"].append("Results calendar (tab 11) not built yet: condition 7 shows PENDING.")
+        out["notes"].append("Results calendar (tab 11) not available: condition 7 shows PENDING.")
     stock_sector = f04.get("stock_sector", {})
     rows = []
     for r in f03["rows"]:
