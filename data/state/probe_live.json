@@ -1,5 +1,5 @@
 {
- "time_ist": "2026-12-12 13:54",
+ "time_ist": "2026-12-12 14:12",
  "cookies": [
   "_abck",
   "bm_sz"
@@ -86,8 +86,8 @@
   "integrated_filing": {
    "url": "https://www.nseindia.com/api/integrated-filing-results?index=equities&period_ended=all&type=Integrated%20Filing-%20Financials",
    "status": 200,
-   "bytes": 16295,
-   "start": "{\"data\":[{\"attFileSize\":\"0 Bytes\",\"audited\":\"Audited\",\"broadcast_Date\":null,\"cmName\":\"Chennai Petroleum Corporation Limited\",\"consolidated\":\"Consolidated\",\"creation_Date\":\"05-Dec-2026 10:05:34\",\"diff\"",
+   "bytes": 15399,
+   "start": "{\"data\":[{\"attFileSize\":\"0 Bytes\",\"audited\":\"Un-Audited\",\"broadcast_Date\":null,\"cmName\":\"Precot Limited\",\"consolidated\":\"Standalone\",\"creation_Date\":\"30-Nov-2026 13:05:48\",\"diff\":\"00:00:01\",\"ixbrl\":\"h",
    "shape": {
     "data": {
      "list_len": 20,
@@ -101,7 +101,7 @@
       "diff": "str",
       "ixbrl": "str",
       "ixbrlFileSize": "str",
-      "pdf_attach": "str",
+      "pdf_attach": "NoneType",
       "qe_Date": "str",
       "revised_Date": "str",
       "revision_Remark": "str",
@@ -120,25 +120,25 @@
    },
    "sample_row": {
     "attFileSize": "0 Bytes",
-    "audited": "Audited",
+    "audited": "Un-Audited",
     "broadcast_Date": null,
-    "cmName": "Chennai Petroleum Corporation Limited",
-    "consolidated": "Consolidated",
-    "creation_Date": "05-Dec-2026 10:05:34",
-    "diff": "00:00:17",
-    "ixbrl": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_217772_05122026100533_iXBRL_WEB.html",
-    "ixbrlFileSize": "79.92 KB",
-    "pdf_attach": "https://nsearchives.nseindia.in/corporate/null",
+    "cmName": "Precot Limited",
+    "consolidated": "Standalone",
+    "creation_Date": "30-Nov-2026 13:05:48",
+    "diff": "00:00:01",
+    "ixbrl": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_216993_30112026130548_iXBRL_WEB.html",
+    "ixbrlFileSize": "104.65 KB",
+    "pdf_attach": null,
     "qe_Date": "30-SEP-2026",
-    "revised_Date": "05-DEC-2026 10:05:17",
-    "revision_Remark": "Revised Consolidated EPS as per the Board Meeting Outcome  PDF",
-    "seq_Id": "217772",
-    "smName": "Chennai Petroleum Corporation Limited",
-    "symbol": "CHENNPETRO",
+    "revised_Date": "30-NOV-2026 13:05:47",
+    "revision_Remark": "There was an inadvertent omission of two transactions under the tab related party transactions now the same has been added as row 23 _ 24",
+    "seq_Id": "216993",
+    "smName": "Precot Limited",
+    "symbol": "PRECOT",
     "type": "Integrated Filing- Financials",
     "type_Sub": "Revision",
-    "xbrl": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1763526_05122026100532_WEB.xml",
-    "xbrlFileSize": "60.15 KB"
+    "xbrl": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1762208_30112026010547_WEB.xml",
+    "xbrlFileSize": "126.83 KB"
    }
   },
   "preopen_nifty": {
@@ -195,6 +195,24 @@
      "data": "list",
      "timestamp": "str"
     }
+   },
+   "sample_row": {
+    "symbol": "TMPV",
+    "series": "EQ",
+    "open_price": 257,
+    "high_price": 269.9,
+    "low_price": 253.85,
+    "ltp": 266.65,
+    "nearWKH": 34.64460784313726,
+    "nearWKL": -6.023856858846918,
+    "prev_price": 258,
+    "net_price": 3.35,
+    "trade_quantity": "254.95 L",
+    "turnover": "675.46 Cr",
+    "market_type": "N",
+    "ca_ex_dt": "19-Jun-2026",
+    "ca_purpose": "Dividend - Rs 3 Per Share",
+    "perChange": 3.35
    }
   },
   "movers_losers": {
@@ -238,6 +256,24 @@
      "data": "list",
      "timestamp": "str"
     }
+   },
+   "sample_row": {
+    "symbol": "DRREDDY",
+    "series": "EQ",
+    "open_price": 1410,
+    "high_price": 1420.1,
+    "low_price": 1366.8,
+    "ltp": 1367.8,
+    "nearWKH": 5.818357088755767,
+    "nearWKL": -24.232515894641235,
+    "prev_price": 1417,
+    "net_price": -3.47,
+    "trade_quantity": "28.50 L",
+    "turnover": "395.84 Cr",
+    "market_type": "N",
+    "ca_ex_dt": "10-Jul-2026",
+    "ca_purpose": "Dividend - Rs 8 Per Share",
+    "perChange": -3.47
    }
   },
   "nextapi_preopen": {
