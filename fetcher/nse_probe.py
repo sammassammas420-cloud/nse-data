@@ -53,6 +53,8 @@ def main():
                 p["shape"] = shape(r.json())
                 j = r.json()
                 rows = j if isinstance(j, list) else (j.get("data") if isinstance(j, dict) else None)
+                if isinstance(j, dict) and isinstance(j.get("NIFTY"), dict):
+                    rows = j["NIFTY"].get("data")
                 if isinstance(rows, list) and rows:
                     p["sample_row"] = rows[0]
             except Exception:
