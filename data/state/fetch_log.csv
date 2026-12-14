@@ -1023,3 +1023,6 @@ time_ist,kind,url,status,bytes,note
 2026-12-14 00:58:42,index,https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getIndicesData&symbol=CONGLOMERATE%2050,200,11,
 2026-12-14 00:58:45,index,https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getIndicesData&symbol=NIFTY%20CONGLOMERATE%2050,200,11,
 2026-12-14 00:58:48,index,https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getIndicesData&symbol=NIFTYCONGLOMERATE,200,31775,
+2026-12-14 09:54:10,warmup,https://www.nseindia.com/,403,370,
+2026-12-14 09:54:13,nifty50_live,https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getIndicesData&symbol=NIFTY%2050,200,31734,
+2026-12-14 09:54:15,preopen,https://www.nseindia.com/api/market-data-pre-open?key=NIFTY,200,33,

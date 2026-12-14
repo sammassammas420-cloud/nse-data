@@ -2,8 +2,8 @@
  "nifty50_live": {
   "url": "https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getIndicesData&symbol=NIFTY%2050",
   "result": "ok",
-  "bytes": 31769,
-  "start": "{\"data\":{\"aduCount\":{\"declines\":16,\"advances\":34,\"unchange\":0},\"data\":[{\"priority\":1,\"identifier\":\"NIFTY 50\",\"change\":202.35,\"symbol\":\"NIFTY 50\",\"series\":null,\"marketType\":null,\"lastPrice\":25921.8,\"totalTradedVolume\":295644523,\"open\":25590.35,\"dayHigh\":25953.9,\"dayLow\":25549.9,\"previousClose\":25719.45,\"totalTradedValue\":276316800871.11,\"yearHigh\":26373.2,\"yearLow\":22179.9,\"ffmc\":null,\"lastUpdateTime\":\"2026-12-11 15:49:55\",\"stockIndClosePrice\":25927.85,\"perChange365d\":0.09,\"perChange30d\":2.64,\"da",
+  "bytes": 31734,
+  "start": "{\"data\":{\"aduCount\":{\"declines\":21,\"advances\":29,\"unchange\":0},\"data\":[{\"priority\":1,\"identifier\":\"NIFTY 50\",\"change\":-2.65,\"symbol\":\"NIFTY 50\",\"series\":null,\"marketType\":null,\"lastPrice\":25919.15,\"totalTradedVolume\":43220169,\"open\":25989.15,\"dayHigh\":26046.4,\"dayLow\":25885.5,\"previousClose\":25921.8,\"totalTradedValue\":47195804938.55,\"yearHigh\":26373.2,\"yearLow\":22179.9,\"ffmc\":null,\"lastUpdateTime\":\"2026-12-14 09:53:44\",\"stockIndClosePrice\":0,\"perChange365d\":-0.49,\"perChange30d\":3.08,\"date365dAgo",
   "top_keys": [
    "data"
   ],
@@ -51,5 +51,5 @@
   "rows_found": 0,
   "first_row_paths": null
  },
- "time_ist": "2026-12-12 16:22"
+ "time_ist": "2026-12-14 09:54"
 }
