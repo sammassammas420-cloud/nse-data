@@ -1,17 +1,18 @@
 {
- "time_ist": "2026-12-12 14:12",
+ "time_ist": "2026-12-14 16:44",
  "cookies": [
   "_abck",
-  "bm_sz"
+  "bm_sz",
+  "browse-url"
  ],
  "probes": {
   "board_meetings": {
-   "url": "https://www.nseindia.com/api/corporate-board-meetings?index=equities&from_date=12-12-2026&to_date=26-12-2026",
+   "url": "https://www.nseindia.com/api/corporate-board-meetings?index=equities&from_date=14-12-2026&to_date=28-12-2026",
    "status": 200,
-   "bytes": 21644,
+   "bytes": 31279,
    "start": "[{\"bm_symbol\":\"CANFINHOME\",\"bm_date\":\"22-Dec-2026\",\"bm_purpose\":\"Board Meeting Intimation\",\"bm_desc\":\"CAN FIN HOMES LIMITED has informed the Exchange about Board Meeting to be held on 22-Dec-2026 to c",
    "shape": {
-    "list_len": 30,
+    "list_len": 44,
     "first": {
      "bm_symbol": "str",
      "bm_date": "str",
@@ -55,12 +56,12 @@
    }
   },
   "event_calendar": {
-   "url": "https://www.nseindia.com/api/event-calendar?index=equities&from_date=12-12-2026&to_date=26-12-2026",
+   "url": "https://www.nseindia.com/api/event-calendar?index=equities&from_date=14-12-2026&to_date=28-12-2026",
    "status": 200,
-   "bytes": 3003,
-   "start": "[{\"symbol\":\"PFOCUS\",\"company\":\"Prime Focus Limited\",\"purpose\":\"Bonus/Other business matters\",\"bm_desc\":\"Board Meeting Intimation for Notice of Board Meeting to be held on December 12, 2026\",\"date\":\"12",
+   "bytes": 4373,
+   "start": "[{\"symbol\":\"GLOBAL\",\"company\":\"Global Education Limited\",\"purpose\":\"Other business matters\",\"bm_desc\":\"To consider other business matters\",\"date\":\"14-Dec-2026\"},{\"symbol\":\"NDRINVIT\",\"company\":\"NDR INV",
    "shape": {
-    "list_len": 13,
+    "list_len": 20,
     "first": {
      "symbol": "str",
      "company": "str",
@@ -70,24 +71,28 @@
     }
    },
    "sample_row": {
-    "symbol": "PFOCUS",
-    "company": "Prime Focus Limited",
-    "purpose": "Bonus/Other business matters",
-    "bm_desc": "Board Meeting Intimation for Notice of Board Meeting to be held on December 12, 2026",
-    "date": "12-Dec-2026"
+    "symbol": "GLOBAL",
+    "company": "Global Education Limited",
+    "purpose": "Other business matters",
+    "bm_desc": "To consider other business matters",
+    "date": "14-Dec-2026"
    }
   },
   "results_declared": {
-   "url": "https://www.nseindia.com/api/corporates-financial-results?index=equities&period=Quarterly&from_date=12-11-2026&to_date=12-12-2026",
+   "url": "https://www.nseindia.com/api/corporates-financial-results?index=equities&period=Quarterly&from_date=14-11-2026&to_date=14-12-2026",
    "status": 200,
-   "bytes": 22083,
-   "start": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta content=\"noindex, nofollow\" name=\"robots\"/>\n    <meta charset=\"UTF-8\">\n    <title>NSE India</title>\n    <style>\n        body {\n            font-family: A"
+   "bytes": 2,
+   "start": "[]",
+   "shape": {
+    "list_len": 0,
+    "first": null
+   }
   },
   "integrated_filing": {
    "url": "https://www.nseindia.com/api/integrated-filing-results?index=equities&period_ended=all&type=Integrated%20Filing-%20Financials",
    "status": 200,
-   "bytes": 15399,
-   "start": "{\"data\":[{\"attFileSize\":\"0 Bytes\",\"audited\":\"Un-Audited\",\"broadcast_Date\":null,\"cmName\":\"Precot Limited\",\"consolidated\":\"Standalone\",\"creation_Date\":\"30-Nov-2026 13:05:48\",\"diff\":\"00:00:01\",\"ixbrl\":\"h",
+   "bytes": 16215,
+   "start": "{\"data\":[{\"attFileSize\":\"0 Bytes\",\"audited\":\"Un-Audited\",\"broadcast_Date\":null,\"cmName\":\"IL&FS Engineering and Construction Company Limited\",\"consolidated\":\"Consolidated\",\"creation_Date\":\"14-Dec-2026 ",
    "shape": {
     "data": {
      "list_len": 20,
@@ -101,7 +106,7 @@
       "diff": "str",
       "ixbrl": "str",
       "ixbrlFileSize": "str",
-      "pdf_attach": "NoneType",
+      "pdf_attach": "str",
       "qe_Date": "str",
       "revised_Date": "str",
       "revision_Remark": "str",
@@ -122,23 +127,23 @@
     "attFileSize": "0 Bytes",
     "audited": "Un-Audited",
     "broadcast_Date": null,
-    "cmName": "Precot Limited",
-    "consolidated": "Standalone",
-    "creation_Date": "30-Nov-2026 13:05:48",
-    "diff": "00:00:01",
-    "ixbrl": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_216993_30112026130548_iXBRL_WEB.html",
-    "ixbrlFileSize": "104.65 KB",
-    "pdf_attach": null,
+    "cmName": "IL&FS Engineering and Construction Company Limited",
+    "consolidated": "Consolidated",
+    "creation_Date": "14-Dec-2026 15:11:56",
+    "diff": "00:00:40",
+    "ixbrl": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218750_14122026151156_iXBRL_WEB.html",
+    "ixbrlFileSize": "76.25 KB",
+    "pdf_attach": "https://nsearchives.nseindia.in/corporate/null",
     "qe_Date": "30-SEP-2026",
-    "revised_Date": "30-NOV-2026 13:05:47",
-    "revision_Remark": "There was an inadvertent omission of two transactions under the tab related party transactions now the same has been added as row 23 _ 24",
-    "seq_Id": "216993",
-    "smName": "Precot Limited",
-    "symbol": "PRECOT",
+    "revised_Date": "14-DEC-2026 15:11:16",
+    "revision_Remark": "Due to casting adjustments in the earlier filing",
+    "seq_Id": "218750",
+    "smName": "IL&FS Engineering and Construction Company Limited",
+    "symbol": "IL&FSENGG",
     "type": "Integrated Filing- Financials",
     "type_Sub": "Revision",
-    "xbrl": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1762208_30112026010547_WEB.xml",
-    "xbrlFileSize": "126.83 KB"
+    "xbrl": "https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765246_14122026031156_WEB.xml",
+    "xbrlFileSize": "58.24 KB"
    }
   },
   "preopen_nifty": {
@@ -157,7 +162,7 @@
   "movers_gainers": {
    "url": "https://www.nseindia.com/api/live-analysis-variations?index=gainers",
    "status": 200,
-   "bytes": 44713,
+   "bytes": 43478,
    "start": "{\"legends\":[[\"NIFTY\",\"NIFTY 50\"],[\"BANKNIFTY\",\"BANK NIFTY\"],[\"NIFTYNEXT50\",\"NIFTY NEXT 50\"],[\"SecGtr20\",\"Securities > Rs 20\"],[\"SecLwr20\",\"Securities < Rs 20\"],[\"FOSec\",\"F&O Securities\"],[\"allSec\",\"Al",
    "shape": {
     "legends": {
@@ -197,28 +202,28 @@
     }
    },
    "sample_row": {
-    "symbol": "TMPV",
+    "symbol": "SUNPHARMA",
     "series": "EQ",
-    "open_price": 257,
-    "high_price": 269.9,
-    "low_price": 253.85,
-    "ltp": 266.65,
-    "nearWKH": 34.64460784313726,
-    "nearWKL": -6.023856858846918,
-    "prev_price": 258,
-    "net_price": 3.35,
-    "trade_quantity": "254.95 L",
-    "turnover": "675.46 Cr",
+    "open_price": 1949,
+    "high_price": 1995.8,
+    "low_price": 1949,
+    "ltp": 1991,
+    "nearWKH": 2.73095901118765,
+    "nearWKL": -25.71825471995959,
+    "prev_price": 1927,
+    "net_price": 3.32,
+    "trade_quantity": "51.34 L",
+    "turnover": "1,016.41 Cr",
     "market_type": "N",
-    "ca_ex_dt": "19-Jun-2026",
-    "ca_purpose": "Dividend - Rs 3 Per Share",
-    "perChange": 3.35
+    "ca_ex_dt": "07-Jul-2026",
+    "ca_purpose": "Dividend - Rs 5 Per Share",
+    "perChange": 3.32
    }
   },
   "movers_losers": {
    "url": "https://www.nseindia.com/api/live-analysis-variations?index=loosers",
    "status": 200,
-   "bytes": 42485,
+   "bytes": 44509,
    "start": "{\"legends\":[[\"NIFTY\",\"NIFTY 50\"],[\"BANKNIFTY\",\"BANK NIFTY\"],[\"NIFTYNEXT50\",\"NIFTY NEXT 50\"],[\"SecGtr20\",\"Securities > Rs 20\"],[\"SecLwr20\",\"Securities < Rs 20\"],[\"FOSec\",\"F&O Securities\"],[\"allSec\",\"Al",
    "shape": {
     "legends": {
@@ -258,35 +263,41 @@
     }
    },
    "sample_row": {
-    "symbol": "DRREDDY",
+    "symbol": "TRENT",
     "series": "EQ",
-    "open_price": 1410,
-    "high_price": 1420.1,
-    "low_price": 1366.8,
-    "ltp": 1367.8,
-    "nearWKH": 5.818357088755767,
-    "nearWKL": -24.232515894641235,
-    "prev_price": 1417,
-    "net_price": -3.47,
-    "trade_quantity": "28.50 L",
-    "turnover": "395.84 Cr",
+    "open_price": 3267.8,
+    "high_price": 3267.8,
+    "low_price": 3151.5,
+    "ltp": 3164,
+    "nearWKH": 8.686868686868687,
+    "nearWKL": -44.89368814885033,
+    "prev_price": 3225,
+    "net_price": -1.89,
+    "trade_quantity": "6.21 L",
+    "turnover": "197.33 Cr",
     "market_type": "N",
-    "ca_ex_dt": "10-Jul-2026",
-    "ca_purpose": "Dividend - Rs 8 Per Share",
-    "perChange": -3.47
+    "ca_ex_dt": "12-Jun-2026",
+    "ca_purpose": "Dividend - Rs 4 Per Share",
+    "perChange": -1.89
    }
   },
   "nextapi_preopen": {
    "url": "https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getPreOpenData&symbol=NIFTY",
-   "status": 200,
-   "bytes": 22083,
-   "start": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta content=\"noindex, nofollow\" name=\"robots\"/>\n    <meta charset=\"UTF-8\">\n    <title>NSE India</title>\n    <style>\n        body {\n            font-family: A"
+   "status": 400,
+   "bytes": 44,
+   "start": "{\"error\":\"Invalid function: getPreOpenData\"}",
+   "shape": {
+    "error": "str"
+   }
   },
   "nextapi_gainers": {
    "url": "https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getTopGainers&symbol=NIFTY%2050",
-   "status": 200,
-   "bytes": 22083,
-   "start": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta content=\"noindex, nofollow\" name=\"robots\"/>\n    <meta charset=\"UTF-8\">\n    <title>NSE India</title>\n    <style>\n        body {\n            font-family: A"
+   "status": 400,
+   "bytes": 43,
+   "start": "{\"error\":\"Invalid function: getTopGainers\"}",
+   "shape": {
+    "error": "str"
+   }
   }
  }
 }
