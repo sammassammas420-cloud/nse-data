@@ -1,12 +1,12 @@
 {
- "generated_ist": "2026-12-15 15:51",
- "D1": "2026-12-14",
- "D2": "2026-12-11",
+ "generated_ist": "2026-12-15 18:17",
+ "D1": "2026-12-15",
+ "D2": "2026-12-14",
  "status": {
-  "last_run_ist": "2026-12-15 15:51",
+  "last_run_ist": "2026-12-15 18:16",
   "blocked_by_nse": false,
   "backfill_complete": true,
-  "eq_days_stored": 481,
+  "eq_days_stored": 482,
   "pending": []
  },
  "rejected_count": 3,
@@ -17,56 +17,56 @@
    "ok": true
   },
   "02": {
-   "generated_ist": "2026-12-15 15:51",
+   "generated_ist": "2026-12-15 18:17",
    "D1": null,
    "ok": true
   },
   "03": {
-   "generated_ist": "2026-12-15 15:51",
-   "D1": "2026-12-14",
+   "generated_ist": "2026-12-15 18:17",
+   "D1": "2026-12-15",
    "ok": true
   },
   "04": {
-   "generated_ist": "2026-12-15 15:51",
-   "D1": "2026-12-14",
+   "generated_ist": "2026-12-15 18:17",
+   "D1": "2026-12-15",
    "ok": true
   },
   "05": {
-   "generated_ist": "2026-12-15 15:51",
-   "D1": "2026-12-14",
+   "generated_ist": "2026-12-15 18:17",
+   "D1": "2026-12-15",
    "ok": true
   },
   "05b": {
-   "generated_ist": "2026-12-15 15:51",
-   "D1": "2026-12-14",
+   "generated_ist": "2026-12-15 18:17",
+   "D1": "2026-12-15",
    "ok": true
   },
   "08": {
-   "generated_ist": "2026-12-15 15:51",
-   "D1": "2026-12-14",
+   "generated_ist": "2026-12-15 18:17",
+   "D1": "2026-12-15",
    "ok": true
   },
   "11": {
-   "generated_ist": "2026-12-15 15:51",
-   "D1": "2026-12-14",
+   "generated_ist": "2026-12-15 18:17",
+   "D1": "2026-12-15",
    "ok": true
   },
   "12": {
-   "generated_ist": "2026-12-15 15:51",
-   "D1": "2026-12-14",
+   "generated_ist": "2026-12-15 18:17",
+   "D1": "2026-12-15",
    "ok": true
   }
  },
  "market": {
   "volume": {
-   "d1_total": 236120254.0,
-   "d2_total": 295644523.0,
-   "ratio": 0.7987,
-   "status": false
+   "d1_total": 267881859.0,
+   "d2_total": 236120254.0,
+   "ratio": 1.1345,
+   "status": true
   },
   "dates": {
-   "D1": "2026-12-14",
-   "D2": "2026-12-11",
+   "D1": "2026-12-15",
+   "D2": "2026-12-14",
    "W1": "2026-12-11",
    "W2": "2026-12-04",
    "M1": "2026-11-30",
@@ -77,114 +77,121 @@
  "sectors": {
   "top": [
    {
-    "index": "NIFTY REALTY",
-    "daily_pct": 1.4579,
-    "weekly_pct": -0.8692
-   },
-   {
-    "index": "NIFTY HEALTHCARE INDEX",
-    "daily_pct": 1.372,
-    "weekly_pct": 0.9738
+    "index": "NIFTY PSU BANK",
+    "daily_pct": -0.0255,
+    "weekly_pct": 2.6264
    },
    {
     "index": "NIFTY AUTO",
-    "daily_pct": -0.0857,
+    "daily_pct": 0.8052,
     "weekly_pct": 2.6696
    },
    {
+    "index": "NIFTY HEALTHCARE INDEX",
+    "daily_pct": 1.0084,
+    "weekly_pct": 0.9738
+   },
+   {
     "index": "NIFTY PHARMA",
-    "daily_pct": 1.3195,
+    "daily_pct": 1.2226,
     "weekly_pct": 1.2865
    },
    {
-    "index": "NIFTY PSU BANK",
-    "daily_pct": -2.5876,
-    "weekly_pct": 2.6264
+    "index": "NIFTY CONSUMER DURABLES",
+    "daily_pct": 0.4633,
+    "weekly_pct": 1.3327
    }
   ],
   "bottom": [
    {
-    "index": "NIFTY MEDIA",
-    "daily_pct": 0.7591,
-    "weekly_pct": -3.1016
-   },
-   {
     "index": "NIFTY OIL & GAS",
-    "daily_pct": -0.3752,
+    "daily_pct": -1.2591,
     "weekly_pct": -0.4794
    },
    {
     "index": "NIFTY METAL",
-    "daily_pct": 0.295,
+    "daily_pct": -0.3126,
     "weekly_pct": -1.3469
+   },
+   {
+    "index": "NIFTY MEDIA",
+    "daily_pct": -1.1678,
+    "weekly_pct": -3.1016
    }
   ]
  },
  "stocks": {
   "status_counts": {
-   "Primary Long Focus": 7,
-   "Momentum Watch": 15,
-   "Neutral / Range": 19,
+   "Primary Long Focus": 5,
+   "Momentum Watch": 16,
+   "Neutral / Range": 20,
    "Avoid / Weak": 9
   },
   "top": [
    {
-    "symbol": "M&M",
-    "avg_rank": 10.25,
-    "daily_pct": 1.2931,
+    "symbol": "ETERNAL",
+    "avg_rank": 8.75,
+    "daily_pct": 0.8142,
+    "status": "Primary Long Focus"
+   },
+   {
+    "symbol": "INDIGO",
+    "avg_rank": 9.5,
+    "daily_pct": 0.8882,
     "status": "Primary Long Focus"
    },
    {
     "symbol": "SUNPHARMA",
+    "avg_rank": 11.25,
+    "daily_pct": 2.5917,
+    "status": "Primary Long Focus"
+   },
+   {
+    "symbol": "EICHERMOT",
+    "avg_rank": 11.75,
+    "daily_pct": 1.585,
+    "status": "Primary Long Focus"
+   },
+   {
+    "symbol": "HDFCLIFE",
     "avg_rank": 13.25,
-    "daily_pct": 3.3212,
-    "status": "Primary Long Focus"
-   },
-   {
-    "symbol": "BAJFINANCE",
-    "avg_rank": 13.25,
-    "daily_pct": 0.6843,
-    "status": "Primary Long Focus"
-   },
-   {
-    "symbol": "BAJAJFINSV",
-    "avg_rank": 13.5,
-    "daily_pct": 1.3887,
-    "status": "Primary Long Focus"
-   },
-   {
-    "symbol": "MAXHEALTH",
-    "avg_rank": 14.0,
-    "daily_pct": 1.1461,
+    "daily_pct": 1.179,
     "status": "Primary Long Focus"
    }
   ]
  },
  "breakouts": {
   "delivery_true": [
-   "ADANIPORTS",
+   "ADANIENT",
    "APOLLOHOSP",
-   "ASIANPAINT",
-   "BAJAJ-AUTO",
-   "BAJAJFINSV",
-   "BAJFINANCE",
-   "BEL",
-   "BSE",
-   "DRREDDY",
-   "GRASIM",
+   "AXISBANK",
+   "BHARTIARTL",
+   "CIPLA",
+   "EICHERMOT",
+   "HCLTECH",
+   "HDFCBANK",
    "HDFCLIFE",
    "HINDALCO",
-   "JIOFIN",
+   "HINDUNILVR",
+   "ICICIBANK",
+   "INDIGO",
+   "ITC",
+   "KOTAKBANK",
+   "LT",
    "M&M",
-   "MAXHEALTH",
-   "NESTLEIND",
+   "MARUTI",
+   "NTPC",
    "POWERGRID",
-   "SBILIFE",
-   "SBIN",
+   "RELIANCE",
    "SHRIRAMFIN",
-   "SUNPHARMA",
+   "TATACONSUM",
+   "TATASTEEL",
    "TCS",
-   "TRENT"
+   "TECHM",
+   "TITAN",
+   "TMPV",
+   "TRENT",
+   "ULTRACEMCO"
   ],
   "weekly_true": [
    "ADANIPORTS",
@@ -194,15 +201,16 @@
    "TITAN"
   ],
   "sector_delivery_true": [
-   "NIFTY TRANSPORTATION & LOGISTICS",
-   "NIFTY PSU BANK",
-   "NIFTY CORE HOUSING",
+   "NIFTY INFRASTRUCTURE",
+   "NIFTY INDIA DIGITAL",
    "NIFTY SHARIAH 25",
-   "NIFTY CEMENT",
-   "NIFTY INDIA DEFENCE",
-   "NIFTY PHARMA",
-   "NIFTY HEALTHCARE INDEX",
-   "NIFTY FINANCIAL SERVICES EX-BANK"
+   "NIFTY INDIA TOURISM",
+   "NIFTY ENERGY",
+   "NIFTY PRIVATE BANK",
+   "NIFTY CONSUMER DURABLES",
+   "NIFTY AUTO",
+   "NIFTY FMCG",
+   "NIFTY METAL"
   ],
   "sector_weekly_true": [
    "NIFTY INDIA INTERNET",
@@ -212,41 +220,47 @@
   ]
  },
  "action": {
-  "NTD": "2026-12-15",
+  "NTD": "2026-12-16",
   "results_available": true,
-  "qualified": [],
+  "qualified": [
+   {
+    "symbol": "TITAN",
+    "sector": "NIFTY CONSUMER DURABLES",
+    "passed": 7
+   }
+  ],
   "pending_result": [],
   "close_calls": [
    {
-    "symbol": "ADANIPORTS",
-    "passed": 6
-   },
-   {
-    "symbol": "ASIANPAINT",
+    "symbol": "AXISBANK",
     "passed": 5
    },
    {
-    "symbol": "BAJFINANCE",
+    "symbol": "BHARTIARTL",
     "passed": 5
    },
    {
-    "symbol": "BEL",
+    "symbol": "HINDUNILVR",
     "passed": 5
    },
    {
-    "symbol": "DRREDDY",
+    "symbol": "INDIGO",
+    "passed": 5
+   },
+   {
+    "symbol": "ITC",
     "passed": 5
    }
   ],
   "counts": {
-   "QUALIFIED": 0,
+   "QUALIFIED": 1,
    "PENDING RESULT CHECK": 0,
-   "NOT QUALIFIED": 50,
+   "NOT QUALIFIED": 49,
    "NO DATA": 0
   }
  },
  "results": {
-  "NTD": "2026-12-15",
+  "NTD": "2026-12-16",
   "on_ntd": [],
   "upcoming": []
  },
@@ -254,28 +268,22 @@
   "universe_count": 150,
   "final": [
    {
-    "symbol": "GMRAIRPORT",
+    "symbol": "TECHM",
     "direction": "LOW",
-    "target_strike": 80.0,
-    "status": "OK"
-   },
-   {
-    "symbol": "HEROMOTOCO",
-    "direction": "LOW",
-    "target_strike": 4750.0,
-    "status": "OK"
+    "target_strike": null,
+    "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
    },
    {
     "symbol": "SWIGGY",
     "direction": "HIGH",
-    "target_strike": 250.0,
-    "status": "OK"
+    "target_strike": null,
+    "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
    },
    {
     "symbol": "VMM",
     "direction": "LOW",
-    "target_strike": 75.0,
-    "status": "OK"
+    "target_strike": null,
+    "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
    }
   ]
  }
