@@ -1,0 +1,60 @@
+name: NSE EOD fetch
+on:
+  schedule:
+    - cron: "0 12 * * 1-5"    # 17:30 IST  main run: 3 tries (17:30, +5 min, +5 min)
+    - cron: "30 15 * * 1-5"   # 21:00 IST  last chance: 1 try, only if still missing
+    - cron: "30 2 * * 1-6"    # 08:00 IST  next-morning catch-up: 1 try, only if yesterday's file is still missing
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: nse-eod
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install requirements
+        run: pip install -r requirements.txt
+      - name: Fetch NSE files (bounded retries)
+        env:
+          TRIES: ${{ github.event.schedule == '0 12 * * 1-5' && '3' || '1' }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python fetcher/nse_fetch.py || true
+          else
+            for i in $(seq 1 $TRIES); do
+              python fetcher/gate.py eod_pending && rc=0 || rc=$?
+              if [ "$rc" -eq 1 ]; then echo "nothing pending - stopping"; break; fi
+              echo "--- fetch attempt $i/$TRIES (gate code $rc)"
+              python fetcher/nse_fetch.py || true
+              python fetcher/gate.py eod_pending && rc=0 || rc=$?
+              if [ "$rc" -eq 1 ]; then echo "data is in - stopping"; break; fi
+              if [ "$i" -lt "$TRIES" ]; then echo "not in yet - waiting 5 min"; sleep 300; fi
+            done
+          fi
+      - name: Build tab data (stack ranks etc.)
+        run: |
+          if [ -n "$(git status --porcelain data)" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python fetcher/build_all.py
+          else
+            echo "no new data - skipping build"
+          fi
+      - name: Save data to repo
+        run: |
+          git config user.name "nse-bot"
+          git config user.email "nse-bot@users.noreply.github.com"
+          git add -A data
+          git commit -m "EOD data $(date -u +%F)" || { echo "nothing to commit"; exit 0; }
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+      - name: Final check (red run = GitHub emails you)
+        if: github.event.schedule == '30 15 * * 1-5' || github.event.schedule == '30 2 * * 1-6'
+        run: |
+          python fetcher/gate.py eod_pending && rc=0 || rc=$?
+          if [ "$rc" -ne 1 ]; then echo "::error::Bhavcopy is still missing after the last automatic try"; exit 1; fi
+          echo "OK - data is stored"

@@ -1,0 +1,66 @@
+name: NSE live morning (pre-open and movers)
+on:
+  schedule:
+    - cron: "30 3 * * 1-5"    # 09:00 IST -> pre-open job waits until 09:11
+    - cron: "45 3 * * 1-5"    # 09:15 IST -> movers job waits until 09:25
+  workflow_dispatch:
+    inputs:
+      which:
+        description: "preopen or movers"
+        default: "preopen"
+permissions:
+  contents: write
+jobs:
+  preopen:
+    if: github.event.schedule == '30 3 * * 1-5' || (github.event_name == 'workflow_dispatch' && inputs.which == 'preopen')
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install requests
+      - name: Trading day check
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || python fetcher/gate.py trading_day; then echo "go=1" >> $GITHUB_OUTPUT; fi
+      - name: Wait for 09:11 IST, then fetch pre-open (max 2 tries, 5 min apart)
+        if: steps.gate.outputs.go == '1'
+        run: |
+          if [ ! -f fetcher/tab06.py ]; then echo "tab06.py not added yet - nothing to run"; exit 0; fi
+          python fetcher/wait_until.py 09:11 20 || exit 0
+          python fetcher/retry.py 2 300 -- python fetcher/tab06.py --live
+          python fetcher/tab15.py || true
+      - name: Save data
+        if: steps.gate.outputs.go == '1'
+        run: |
+          git config user.name "nse-bot"; git config user.email "nse-bot@users.noreply.github.com"
+          git add -A data/app
+          git commit -m "pre-open $(date -u +%FT%H:%MZ)" || { echo "nothing to commit"; exit 0; }
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+  movers:
+    if: github.event.schedule == '45 3 * * 1-5' || (github.event_name == 'workflow_dispatch' && inputs.which == 'movers')
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install requests
+      - name: Trading day check
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || python fetcher/gate.py trading_day; then echo "go=1" >> $GITHUB_OUTPUT; fi
+      - name: Wait for 09:25 IST, then fetch movers (max 3 tries, 5 min apart)
+        if: steps.gate.outputs.go == '1'
+        run: |
+          if [ ! -f fetcher/tab07.py ]; then echo "tab07.py not added yet - nothing to run"; exit 0; fi
+          python fetcher/wait_until.py 09:25 20 || exit 0
+          python fetcher/retry.py 3 300 -- python fetcher/tab07.py --live
+      - name: Save data
+        if: steps.gate.outputs.go == '1'
+        run: |
+          git config user.name "nse-bot"; git config user.email "nse-bot@users.noreply.github.com"
+          git add -A data/app
+          git commit -m "movers $(date -u +%FT%H:%MZ)" || { echo "nothing to commit"; exit 0; }
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
