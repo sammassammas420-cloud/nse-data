@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-15 18:17",
+ "generated_ist": "2026-12-16 11:38",
  "D1": "2026-12-15",
  "universe_count": 150,
  "groups": {
@@ -33,7 +33,7 @@
    "trading_days": 247
   }
  },
- "fo_note": "F&O bhavcopy for D1 is not published yet",
+ "fo_note": "F&O bhavcopy of 2026-12-15",
  "final_list": [
   {
    "symbol": "TECHM",
@@ -43,7 +43,13 @@
    "monthly_high": 1869.4,
    "monthly_low": 897.9,
    "d1_close": 958.35,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 960.0,
+   "strike_gap": 10.0,
+   "strike_value": 50.0,
+   "calculated_value": 847.9,
+   "target_strike": 800.0
   },
   {
    "symbol": "SWIGGY",
@@ -53,7 +59,13 @@
    "monthly_high": 201.3,
    "monthly_low": 174.52,
    "d1_close": 216.02,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 215.0,
+   "strike_gap": 5.0,
+   "strike_value": 25.0,
+   "calculated_value": 226.3,
+   "target_strike": 250.0
   },
   {
    "symbol": "VMM",
@@ -63,7 +75,13 @@
    "monthly_high": 100.0,
    "monthly_low": 84.16,
    "d1_close": 79.25,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 79.0,
+   "strike_gap": 1.0,
+   "strike_value": 5.0,
+   "calculated_value": 79.16,
+   "target_strike": 75.0
   }
  ],
  "rows": [
