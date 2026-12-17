@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-17 08:15",
+ "generated_ist": "2026-12-17 18:01",
  "D1": "2026-12-16",
  "D2": "2026-12-15",
  "error": null,
@@ -3307,7 +3307,7 @@
    "from_high_pct": -3.43,
    "n50": true,
    "sector": "NIFTY IT",
-   "weight": 1.3497
+   "weight": 1.2974
   },
   {
    "symbol": "MERCURYEV",
@@ -3527,7 +3527,7 @@
    "from_high_pct": -4.24,
    "n50": true,
    "sector": "NIFTY PSU BANK",
-   "weight": 3.9326
+   "weight": 3.7384
   },
   {
    "symbol": "WEBELSOLAR",
@@ -6455,7 +6455,7 @@
    "from_high_pct": -4.24,
    "n50": true,
    "sector": "NIFTY PSU BANK",
-   "weight": 3.9326
+   "weight": 3.7384
   },
   {
    "symbol": "DATAPATTNS",
@@ -6535,7 +6535,7 @@
    "from_high_pct": -1.56,
    "n50": true,
    "sector": "NIFTY INFRASTRUCTURE",
-   "weight": 4.0642
+   "weight": 4.2293
   },
   {
    "symbol": "HDFCBANK",
@@ -6555,7 +6555,7 @@
    "from_high_pct": -0.18,
    "n50": true,
    "sector": "NIFTY PRIVATE BANK",
-   "weight": 11.1043
+   "weight": 11.3612
   },
   {
    "symbol": "APLAPOLLO",
@@ -6595,7 +6595,7 @@
    "from_high_pct": -2.63,
    "n50": true,
    "sector": "NIFTY OIL & GAS",
-   "weight": 7.1638
+   "weight": 6.9832
   },
   {
    "symbol": "INFY",
@@ -6615,7 +6615,7 @@
    "from_high_pct": -2.4,
    "n50": true,
    "sector": "NIFTY IT",
-   "weight": 3.5466
+   "weight": 3.3551
   },
   {
    "symbol": "ICICIBANK",
@@ -6635,7 +6635,7 @@
    "from_high_pct": -1.54,
    "n50": true,
    "sector": "NIFTY PRIVATE BANK",
-   "weight": 10.0185
+   "weight": 9.8726
   },
   {
    "symbol": "INCRDFIN",
@@ -6675,7 +6675,7 @@
    "from_high_pct": -2.26,
    "n50": true,
    "sector": "NIFTY IT",
-   "weight": 2.2533
+   "weight": 2.2031
   },
   {
    "symbol": "BAJAJHCARE",
@@ -6735,7 +6735,7 @@
    "from_high_pct": 0.0,
    "n50": true,
    "sector": "NIFTY PHARMA",
-   "weight": 1.7017
+   "weight": 1.8589
   },
   {
    "symbol": "BLS",
@@ -6795,7 +6795,7 @@
    "from_high_pct": -1.69,
    "n50": true,
    "sector": "NIFTY INDIA INTERNET",
-   "weight": 2.4656
+   "weight": 2.4837
   },
   {
    "symbol": "LAURUSLABS",
@@ -6855,7 +6855,7 @@
    "from_high_pct": -1.12,
    "n50": true,
    "sector": "NIFTY PRIVATE BANK",
-   "weight": 3.1969
+   "weight": 3.2069
   },
   {
    "symbol": "AXISBANK",
@@ -6875,7 +6875,7 @@
    "from_high_pct": -1.5,
    "n50": true,
    "sector": "NIFTY PRIVATE BANK",
-   "weight": 3.5207
+   "weight": 3.4895
   },
   {
    "symbol": "MCX",
@@ -6955,7 +6955,7 @@
    "from_high_pct": -1.09,
    "n50": true,
    "sector": "NIFTY FINANCIAL SERVICES EX-BANK",
-   "weight": 1.392
+   "weight": 1.3897
   },
   {
    "symbol": "TVSMOTOR",
@@ -7015,7 +7015,7 @@
    "from_high_pct": -0.06,
    "n50": true,
    "sector": "NIFTY INDIA DIGITAL",
-   "weight": 5.1333
+   "weight": 5.1762
   },
   {
    "symbol": "JAIBALAJI",
@@ -7057,7 +7057,7 @@
    "from_high_pct": 0.0,
    "n50": true,
    "sector": "NIFTY PHARMA",
-   "weight": 1.7017
+   "weight": 1.8589
   },
   {
    "symbol": "NESTLEIND",
@@ -7077,7 +7077,7 @@
    "from_high_pct": -0.64,
    "n50": true,
    "sector": "NIFTY FMCG",
-   "weight": 0.77
+   "weight": 0.7942
   },
   {
    "symbol": "TATASTEEL",
@@ -7097,7 +7097,7 @@
    "from_high_pct": -0.64,
    "n50": true,
    "sector": "NIFTY METAL",
-   "weight": 1.1161
+   "weight": 1.1339
   },
   {
    "symbol": "MAXHEALTH",
@@ -7117,7 +7117,7 @@
    "from_high_pct": -2.04,
    "n50": true,
    "sector": "NIFTY HEALTHCARE INDEX",
-   "weight": 0.6718
+   "weight": 0.6939
   },
   {
    "symbol": "JSWSTEEL",
@@ -7137,7 +7137,7 @@
    "from_high_pct": -1.17,
    "n50": true,
    "sector": "NIFTY METAL",
-   "weight": 1.0495
+   "weight": 1.0643
   },
   {
    "symbol": "TATACONSUM",
@@ -7157,7 +7157,7 @@
    "from_high_pct": -0.35,
    "n50": true,
    "sector": "NIFTY FMCG",
-   "weight": 0.6224
+   "weight": 0.6323
   },
   {
    "symbol": "LT",
@@ -7177,7 +7177,7 @@
    "from_high_pct": -1.56,
    "n50": true,
    "sector": "NIFTY INFRASTRUCTURE",
-   "weight": 4.0642
+   "weight": 4.2293
   },
   {
    "symbol": "HDFCBANK",
@@ -7197,7 +7197,7 @@
    "from_high_pct": -0.18,
    "n50": true,
    "sector": "NIFTY PRIVATE BANK",
-   "weight": 11.1043
+   "weight": 11.3612
   },
   {
    "symbol": "HDFCLIFE",
@@ -7217,7 +7217,7 @@
    "from_high_pct": -0.24,
    "n50": true,
    "sector": "NIFTY FINANCIAL SERVICES EX-BANK",
-   "weight": 0.531
+   "weight": 0.5552
   },
   {
    "symbol": "POWERGRID",
@@ -7237,7 +7237,7 @@
    "from_high_pct": -0.62,
    "n50": true,
    "sector": "NIFTY ENERGY",
-   "weight": 1.0024
+   "weight": 1.0074
   },
   {
    "symbol": "KOTAKBANK",
@@ -7257,7 +7257,7 @@
    "from_high_pct": -1.12,
    "n50": true,
    "sector": "NIFTY PRIVATE BANK",
-   "weight": 3.1969
+   "weight": 3.2069
   },
   {
    "symbol": "INDIGO",
@@ -7277,7 +7277,7 @@
    "from_high_pct": -0.28,
    "n50": true,
    "sector": "NIFTY INDIA TOURISM",
-   "weight": 1.0987
+   "weight": 1.1058
   },
   {
    "symbol": "HINDALCO",
@@ -7297,7 +7297,7 @@
    "from_high_pct": -1.02,
    "n50": true,
    "sector": "NIFTY METAL",
-   "weight": 1.0932
+   "weight": 1.1279
   },
   {
    "symbol": "BHARTIARTL",
@@ -7317,7 +7317,7 @@
    "from_high_pct": -0.06,
    "n50": true,
    "sector": "NIFTY INDIA DIGITAL",
-   "weight": 5.1333
+   "weight": 5.1762
   },
   {
    "symbol": "ADANIPORTS",
@@ -7337,7 +7337,7 @@
    "from_high_pct": -0.26,
    "n50": true,
    "sector": "NIFTY TRANSPORTATION & LOGISTICS",
-   "weight": 1.2239
+   "weight": 1.2127
   },
   {
    "symbol": "APOLLOHOSP",
@@ -7357,7 +7357,7 @@
    "from_high_pct": -0.82,
    "n50": true,
    "sector": "NIFTY HEALTHCARE INDEX",
-   "weight": 0.8033
+   "weight": 0.8292
   },
   {
    "symbol": "ITC",
@@ -7377,7 +7377,7 @@
    "from_high_pct": -0.75,
    "n50": true,
    "sector": "NIFTY FMCG",
-   "weight": 2.4567
+   "weight": 2.4259
   },
   {
    "symbol": "NTPC",
@@ -7397,7 +7397,7 @@
    "from_high_pct": -0.9,
    "n50": true,
    "sector": "NIFTY ENERGY",
-   "weight": 1.2611
+   "weight": 1.2752
   },
   {
    "symbol": "HINDUNILVR",
@@ -7417,7 +7417,7 @@
    "from_high_pct": -0.91,
    "n50": true,
    "sector": "NIFTY FMCG",
-   "weight": 1.627
+   "weight": 1.6254
   },
   {
    "symbol": "GRASIM",
@@ -7437,7 +7437,7 @@
    "from_high_pct": -0.88,
    "n50": true,
    "sector": "NIFTY CEMENT",
-   "weight": 0.9934
+   "weight": 0.9971
   },
   {
    "symbol": "EICHERMOT",
@@ -7457,7 +7457,7 @@
    "from_high_pct": -1.11,
    "n50": true,
    "sector": "NIFTY AUTO",
-   "weight": 0.9552
+   "weight": 0.9797
   },
   {
    "symbol": "MARUTI",
@@ -7477,7 +7477,7 @@
    "from_high_pct": -1.73,
    "n50": true,
    "sector": "NIFTY AUTO",
-   "weight": 1.4912
+   "weight": 1.4896
   },
   {
    "symbol": "ETERNAL",
@@ -7497,7 +7497,7 @@
    "from_high_pct": -1.69,
    "n50": true,
    "sector": "NIFTY INDIA INTERNET",
-   "weight": 2.4656
+   "weight": 2.4837
   },
   {
    "symbol": "SBILIFE",
@@ -7517,7 +7517,7 @@
    "from_high_pct": -0.99,
    "n50": true,
    "sector": "NIFTY FINANCIAL SERVICES EX-BANK",
-   "weight": 0.6699
+   "weight": 0.683
   },
   {
    "symbol": "BSE",
@@ -7537,7 +7537,7 @@
    "from_high_pct": -1.09,
    "n50": true,
    "sector": "NIFTY FINANCIAL SERVICES EX-BANK",
-   "weight": 1.392
+   "weight": 1.3897
   },
   {
    "symbol": "COALINDIA",
@@ -7557,7 +7557,7 @@
    "from_high_pct": -1.49,
    "n50": true,
    "sector": "NIFTY ENERGY",
-   "weight": 0.7783
+   "weight": 0.7712
   },
   {
    "symbol": "ADANIENT",
@@ -7577,7 +7577,7 @@
    "from_high_pct": -2.01,
    "n50": true,
    "sector": "NIFTY METAL",
-   "weight": 0.7
+   "weight": 0.6922
   },
   {
    "symbol": "BEL",
@@ -7597,7 +7597,7 @@
    "from_high_pct": -1.21,
    "n50": true,
    "sector": "NIFTY INDIA DEFENCE",
-   "weight": 1.2574
+   "weight": 1.2766
   },
   {
    "symbol": "JIOFIN",
@@ -7617,7 +7617,7 @@
    "from_high_pct": -1.57,
    "n50": true,
    "sector": "NIFTY FINANCIAL SERVICES EX-BANK",
-   "weight": 0.6054
+   "weight": 0.6041
   },
   {
    "symbol": "DRREDDY",
@@ -7637,7 +7637,7 @@
    "from_high_pct": -1.14,
    "n50": true,
    "sector": "NIFTY PHARMA",
-   "weight": 0.6962
+   "weight": 0.7048
   },
   {
    "symbol": "CIPLA",
@@ -7657,7 +7657,7 @@
    "from_high_pct": -1.78,
    "n50": true,
    "sector": "NIFTY PHARMA",
-   "weight": 0.7022
+   "weight": 0.715
   },
   {
    "symbol": "M&M",
@@ -7677,7 +7677,7 @@
    "from_high_pct": -1.49,
    "n50": true,
    "sector": "NIFTY AUTO",
-   "weight": 2.593
+   "weight": 2.6256
   },
   {
    "symbol": "SHRIRAMFIN",
@@ -7697,7 +7697,7 @@
    "from_high_pct": -2.39,
    "n50": true,
    "sector": "NIFTY FINANCIAL SERVICES EX-BANK",
-   "weight": 1.0583
+   "weight": 1.0476
   },
   {
    "symbol": "ULTRACEMCO",
@@ -7717,7 +7717,7 @@
    "from_high_pct": -1.71,
    "n50": true,
    "sector": "NIFTY CEMENT",
-   "weight": 1.2043
+   "weight": 1.1953
   },
   {
    "symbol": "TITAN",
@@ -7737,7 +7737,7 @@
    "from_high_pct": -1.58,
    "n50": true,
    "sector": "NIFTY CONSUMER DURABLES",
-   "weight": 1.6585
+   "weight": 1.6478
   },
   {
    "symbol": "ASIANPAINT",
@@ -7757,7 +7757,7 @@
    "from_high_pct": -1.69,
    "n50": true,
    "sector": "NIFTY CORE HOUSING",
-   "weight": 0.9863
+   "weight": 0.9834
   },
   {
    "symbol": "TECHM",
@@ -7777,7 +7777,7 @@
    "from_high_pct": -1.38,
    "n50": true,
    "sector": "NIFTY IT",
-   "weight": 1.0129
+   "weight": 1.0117
   },
   {
    "symbol": "BAJFINANCE",
@@ -7797,7 +7797,7 @@
    "from_high_pct": -1.33,
    "n50": true,
    "sector": "NIFTY FINANCIAL SERVICES EX-BANK",
-   "weight": 2.5417
+   "weight": 2.5276
   },
   {
    "symbol": "BAJAJFINSV",
@@ -7817,7 +7817,7 @@
    "from_high_pct": -1.1,
    "n50": true,
    "sector": "NIFTY FINANCIAL SERVICES EX-BANK",
-   "weight": 0.9041
+   "weight": 0.9167
   },
   {
    "symbol": "AXISBANK",
@@ -7837,7 +7837,7 @@
    "from_high_pct": -1.5,
    "n50": true,
    "sector": "NIFTY PRIVATE BANK",
-   "weight": 3.5207
+   "weight": 3.4895
   },
   {
    "symbol": "TRENT",
@@ -7857,7 +7857,7 @@
    "from_high_pct": -1.04,
    "n50": true,
    "sector": "NIFTY SHARIAH 25",
-   "weight": 0.8948
+   "weight": 0.8841
   },
   {
    "symbol": "TMPV",
@@ -7877,7 +7877,7 @@
    "from_high_pct": -1.89,
    "n50": true,
    "sector": "NIFTY AUTO",
-   "weight": 0.4653
+   "weight": 0.4537
   },
   {
    "symbol": "ONGC",
@@ -7897,7 +7897,7 @@
    "from_high_pct": -1.79,
    "n50": true,
    "sector": "NIFTY OIL & GAS",
-   "weight": 0.7103
+   "weight": 0.7018
   },
   {
    "symbol": "ICICIBANK",
@@ -7917,7 +7917,7 @@
    "from_high_pct": -1.54,
    "n50": true,
    "sector": "NIFTY PRIVATE BANK",
-   "weight": 10.0185
+   "weight": 9.8726
   },
   {
    "symbol": "RELIANCE",
@@ -7937,7 +7937,7 @@
    "from_high_pct": -2.63,
    "n50": true,
    "sector": "NIFTY OIL & GAS",
-   "weight": 7.1638
+   "weight": 6.9832
   },
   {
    "symbol": "TCS",
@@ -7957,7 +7957,7 @@
    "from_high_pct": -2.26,
    "n50": true,
    "sector": "NIFTY IT",
-   "weight": 2.2533
+   "weight": 2.2031
   },
   {
    "symbol": "BAJAJ-AUTO",
@@ -7977,7 +7977,7 @@
    "from_high_pct": -2.78,
    "n50": true,
    "sector": "NIFTY AUTO",
-   "weight": 0.9509
+   "weight": 0.9631
   },
   {
    "symbol": "INFY",
@@ -7997,7 +7997,7 @@
    "from_high_pct": -2.4,
    "n50": true,
    "sector": "NIFTY IT",
-   "weight": 3.5466
+   "weight": 3.3551
   },
   {
    "symbol": "SBIN",
@@ -8017,7 +8017,7 @@
    "from_high_pct": -4.24,
    "n50": true,
    "sector": "NIFTY PSU BANK",
-   "weight": 3.9326
+   "weight": 3.7384
   },
   {
    "symbol": "HCLTECH",
@@ -8037,7 +8037,7 @@
    "from_high_pct": -3.43,
    "n50": true,
    "sector": "NIFTY IT",
-   "weight": 1.3497
+   "weight": 1.2974
   }
  ],
  "contributors": {
@@ -8045,49 +8045,49 @@
    {
     "symbol": "HDFCBANK",
     "pct": 0.55,
-    "weight": 11.1043,
-    "contribution": 0.061
+    "weight": 11.3612,
+    "contribution": 0.062
    },
    {
     "symbol": "SUNPHARMA",
     "pct": 2.04,
-    "weight": 1.7017,
-    "contribution": 0.035
+    "weight": 1.8589,
+    "contribution": 0.038
    },
    {
     "symbol": "LT",
     "pct": 0.68,
-    "weight": 4.0642,
-    "contribution": 0.028
+    "weight": 4.2293,
+    "contribution": 0.029
    },
    {
     "symbol": "NESTLEIND",
     "pct": 2.03,
-    "weight": 0.77,
+    "weight": 0.7942,
     "contribution": 0.016
    },
    {
     "symbol": "TATASTEEL",
     "pct": 1.41,
-    "weight": 1.1161,
+    "weight": 1.1339,
     "contribution": 0.016
    },
    {
     "symbol": "JSWSTEEL",
     "pct": 0.77,
-    "weight": 1.0495,
+    "weight": 1.0643,
     "contribution": 0.008
    },
    {
     "symbol": "MAXHEALTH",
     "pct": 0.92,
-    "weight": 0.6718,
+    "weight": 0.6939,
     "contribution": 0.006
    },
    {
     "symbol": "KOTAKBANK",
     "pct": 0.15,
-    "weight": 3.1969,
+    "weight": 3.2069,
     "contribution": 0.005
    }
   ],
@@ -8095,53 +8095,53 @@
    {
     "symbol": "ICICIBANK",
     "pct": -2.05,
-    "weight": 10.0185,
-    "contribution": -0.205
+    "weight": 9.8726,
+    "contribution": -0.202
    },
    {
     "symbol": "RELIANCE",
     "pct": -2.44,
-    "weight": 7.1638,
-    "contribution": -0.175
+    "weight": 6.9832,
+    "contribution": -0.17
    },
    {
     "symbol": "SBIN",
     "pct": -4.06,
-    "weight": 3.9326,
-    "contribution": -0.16
+    "weight": 3.7384,
+    "contribution": -0.152
    },
    {
     "symbol": "INFY",
     "pct": -3.12,
-    "weight": 3.5466,
-    "contribution": -0.111
-   },
-   {
-    "symbol": "HCLTECH",
-    "pct": -4.37,
-    "weight": 1.3497,
-    "contribution": -0.059
+    "weight": 3.3551,
+    "contribution": -0.105
    },
    {
     "symbol": "TCS",
     "pct": -2.58,
-    "weight": 2.2533,
-    "contribution": -0.058
+    "weight": 2.2031,
+    "contribution": -0.057
+   },
+   {
+    "symbol": "HCLTECH",
+    "pct": -4.37,
+    "weight": 1.2974,
+    "contribution": -0.057
    },
    {
     "symbol": "AXISBANK",
     "pct": -1.52,
-    "weight": 3.5207,
-    "contribution": -0.054
+    "weight": 3.4895,
+    "contribution": -0.053
    },
    {
     "symbol": "BAJFINANCE",
     "pct": -1.42,
-    "weight": 2.5417,
+    "weight": 2.5276,
     "contribution": -0.036
    }
   ],
-  "net_points": -0.915
+  "net_points": -0.882
  },
  "sectors": [
   {
@@ -8158,7 +8158,7 @@
    "advances": 2,
    "declines": 2,
    "avg_pct": 0.6,
-   "weighted_pct": 0.24
+   "weighted_pct": 0.25
   },
   {
    "sector": "NIFTY HEALTHCARE INDEX",
@@ -8174,7 +8174,7 @@
    "advances": 3,
    "declines": 1,
    "avg_pct": 0.36,
-   "weighted_pct": 0.48
+   "weighted_pct": 0.49
   },
   {
    "sector": "NIFTY INDIA TOURISM",
@@ -8190,7 +8190,7 @@
    "advances": 1,
    "declines": 2,
    "avg_pct": 0.06,
-   "weighted_pct": 0.7
+   "weighted_pct": 0.75
   },
   {
    "sector": "NIFTY INDIA DIGITAL",
@@ -8238,7 +8238,7 @@
    "advances": 2,
    "declines": 2,
    "avg_pct": -0.72,
-   "weighted_pct": -0.69
+   "weighted_pct": -0.67
   },
   {
    "sector": "NIFTY FINANCIAL SERVICES EX-BANK",
@@ -8246,7 +8246,7 @@
    "advances": 1,
    "declines": 6,
    "avg_pct": -0.75,
-   "weighted_pct": -0.95
+   "weighted_pct": -0.94
   },
   {
    "sector": "NIFTY INDIA DEFENCE",
@@ -8302,7 +8302,7 @@
    "advances": 0,
    "declines": 4,
    "avg_pct": -2.87,
-   "weighted_pct": -2.96
+   "weighted_pct": -2.95
   },
   {
    "sector": "NIFTY PSU BANK",

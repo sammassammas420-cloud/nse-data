@@ -1221,3 +1221,9 @@ time_ist,kind,url,status,bytes,note
 2026-12-17 08:22:52,index,https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getIndicesData&symbol=CONGLOMERATE%2050,200,11,
 2026-12-17 08:22:54,index,https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getIndicesData&symbol=NIFTY%20CONGLOMERATE%2050,200,11,
 2026-12-17 08:22:57,index,https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getIndicesData&symbol=NIFTYCONGLOMERATE,200,31793,
+2026-12-17 18:00:56,warmup,https://www.nseindia.com/,403,370,
+2026-12-17 18:00:58,holiday,https://www.nseindia.com/api/holiday-master?type=trading,200,35739,
+2026-12-17 18:01:01,n50list,https://nsearchives.nseindia.com/content/indices/ind_nifty50list.csv,200,3344,
+2026-12-17 18:01:03,eq,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_17122026.csv,200,147456,
+2026-12-17 18:01:03,eq,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_17122026.csv,REJECTED,147456,only 20 Nifty 50 stocks valid (need 45)
+2026-12-17 18:01:06,idx,https://nsearchives.nseindia.com/content/indices/ind_close_all_17122026.csv,200,16351,
