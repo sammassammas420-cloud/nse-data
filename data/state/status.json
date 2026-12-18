@@ -1,14 +1,14 @@
 {
  "D1": "2026-12-17",
  "D2": "2026-12-16",
- "backfill_complete": true,
- "blocked_by_nse": false,
+ "backfill_complete": false,
+ "blocked_by_nse": true,
  "downloads_this_run": 0,
  "eq_days_stored": 484,
  "eq_first_date": "2025-01-01",
  "holidays_known": 20,
  "index_days_stored": 94,
- "last_run_ist": "2026-12-18 17:08",
+ "last_run_ist": "2026-12-18 18:24",
  "pending": [],
  "rejected": {
   "eq:2025-10-22": "DATE1 '21-Oct-2025' does not match file date 2025-10-22",

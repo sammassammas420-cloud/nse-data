@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-18 17:08",
+ "generated_ist": "2026-12-18 18:24",
  "D1": "2026-12-17",
  "universe_count": 150,
  "groups": {
@@ -33,7 +33,7 @@
    "trading_days": 247
   }
  },
- "fo_note": "F&O bhavcopy of 2026-12-17",
+ "fo_note": "F&O bhavcopy not available (NSE refused or sent a non-zip file)",
  "final_list": [
   {
    "symbol": "SIEMENS",
@@ -43,13 +43,7 @@
    "monthly_high": 3752.9,
    "monthly_low": 3286.9,
    "d1_close": 3807.0,
-   "status": "OK",
-   "expiry": "2026-12-29",
-   "atm_strike": 3800.0,
-   "strike_gap": 50.0,
-   "strike_value": 250.0,
-   "calculated_value": 4002.9,
-   "target_strike": 4250.0
+   "status": "Calculation Pending: F&O bhavcopy not available (NSE refused or sent a non-zip file)"
   },
   {
    "symbol": "SWIGGY",
@@ -59,13 +53,7 @@
    "monthly_high": 201.3,
    "monthly_low": 174.52,
    "d1_close": 209.04,
-   "status": "OK",
-   "expiry": "2026-12-29",
-   "atm_strike": 210.0,
-   "strike_gap": 5.0,
-   "strike_value": 25.0,
-   "calculated_value": 226.3,
-   "target_strike": 250.0
+   "status": "Calculation Pending: F&O bhavcopy not available (NSE refused or sent a non-zip file)"
   },
   {
    "symbol": "VMM",
@@ -75,13 +63,7 @@
    "monthly_high": 100.0,
    "monthly_low": 84.16,
    "d1_close": 83.3,
-   "status": "OK",
-   "expiry": "2026-12-29",
-   "atm_strike": 83.0,
-   "strike_gap": 1.0,
-   "strike_value": 5.0,
-   "calculated_value": 79.16,
-   "target_strike": 75.0
+   "status": "Calculation Pending: F&O bhavcopy not available (NSE refused or sent a non-zip file)"
   }
  ],
  "rows": [
