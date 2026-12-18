@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-18 18:32",
+ "generated_ist": "2026-12-18 23:25",
  "D1": "2026-12-18",
  "universe_count": 150,
  "groups": {
@@ -33,7 +33,7 @@
    "trading_days": 247
   }
  },
- "fo_note": "F&O bhavcopy for D1 is not published yet",
+ "fo_note": "F&O bhavcopy of 2026-12-18",
  "final_list": [
   {
    "symbol": "BSE",
@@ -43,7 +43,13 @@
    "monthly_high": 4079.9,
    "monthly_low": 3471.7,
    "d1_close": 4317.1,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 4300.0,
+   "strike_gap": 50.0,
+   "strike_value": 250.0,
+   "calculated_value": 4329.9,
+   "target_strike": 4500.0
   },
   {
    "symbol": "SHRIRAMFIN",
@@ -53,7 +59,13 @@
    "monthly_high": 1024.8,
    "monthly_low": 829.6,
    "d1_close": 889.0,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 880.0,
+   "strike_gap": 20.0,
+   "strike_value": 100.0,
+   "calculated_value": 729.6,
+   "target_strike": 700.0
   },
   {
    "symbol": "SUNPHARMA",
@@ -63,7 +75,13 @@
    "monthly_high": 1970.0,
    "monthly_low": 1722.0,
    "d1_close": 2170.8,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 2180.0,
+   "strike_gap": 20.0,
+   "strike_value": 100.0,
+   "calculated_value": 2070.0,
+   "target_strike": 2100.0
   },
   {
    "symbol": "TRENT",
@@ -73,7 +91,13 @@
    "monthly_high": 3355.4,
    "monthly_low": 2990.0,
    "d1_close": 3195.9,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 3200.0,
+   "strike_gap": 50.0,
+   "strike_value": 250.0,
+   "calculated_value": 3605.4,
+   "target_strike": 3750.0
   },
   {
    "symbol": "TATACAP",
@@ -83,7 +107,7 @@
    "monthly_high": 362.0,
    "monthly_low": 317.4,
    "d1_close": 343.45,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "Calculation Pending: not in F&O"
   },
   {
    "symbol": "VAML",
@@ -93,7 +117,7 @@
    "monthly_high": 407.5,
    "monthly_low": 349.0,
    "d1_close": 349.15,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "Calculation Pending: not in F&O"
   },
   {
    "symbol": "GMRAIRPORT",
@@ -103,7 +127,13 @@
    "monthly_high": 107.25,
    "monthly_low": 86.86,
    "d1_close": 93.9,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 94.0,
+   "strike_gap": 1.0,
+   "strike_value": 5.0,
+   "calculated_value": 81.86,
+   "target_strike": 80.0
   },
   {
    "symbol": "VMM",
@@ -113,7 +143,13 @@
    "monthly_high": 100.0,
    "monthly_low": 84.16,
    "d1_close": 82.6,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 83.0,
+   "strike_gap": 1.0,
+   "strike_value": 5.0,
+   "calculated_value": 79.16,
+   "target_strike": 75.0
   },
   {
    "symbol": "WAAREEENER",
@@ -123,7 +159,13 @@
    "monthly_high": 2629.9,
    "monthly_low": 2296.1,
    "d1_close": 2119.0,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 2120.0,
+   "strike_gap": 20.0,
+   "strike_value": 100.0,
+   "calculated_value": 2196.1,
+   "target_strike": 2100.0
   }
  ],
  "rows": [
