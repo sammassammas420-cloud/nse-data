@@ -1414,3 +1414,8 @@ time_ist,kind,url,status,bytes,note
 2026-12-20 15:55:19,index,https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getIndicesData&symbol=CONGLOMERATE%2050,200,11,
 2026-12-20 15:55:22,index,https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getIndicesData&symbol=NIFTY%20CONGLOMERATE%2050,200,11,
 2026-12-20 15:55:24,index,https://www.nseindia.com/api/NextApi/apiClient/marketWatchApi?functionName=getIndicesData&symbol=NIFTYCONGLOMERATE,200,31776,
+2026-12-22 02:48:54,warmup,https://www.nseindia.com/,403,370,
+2026-12-22 02:48:57,holiday,https://www.nseindia.com/api/holiday-master?type=trading,200,35739,
+2026-12-22 02:48:59,n50list,https://nsearchives.nseindia.com/content/indices/ind_nifty50list.csv,200,3344,
+2026-12-22 02:49:02,eq,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_21122026.csv,200,406269,
+2026-12-22 02:49:04,idx,https://nsearchives.nseindia.com/content/indices/ind_close_all_21122026.csv,200,17980,
