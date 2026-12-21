@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-18 23:25",
+ "generated_ist": "2026-12-21 16:40",
  "D1": "2026-12-18",
  "config": {
   "nifty_index": "NIFTY 50",
@@ -359,8 +359,8 @@
      "SHRIRAMFIN",
      "SBIN"
     ],
-    "nifty_weight_pct": 39.39,
-    "weighted_pct": 0.2,
+    "nifty_weight_pct": 39.45,
+    "weighted_pct": 0.24,
     "direction": "BULLISH"
    },
    {
@@ -374,8 +374,8 @@
      "TCS",
      "TECHM"
     ],
-    "nifty_weight_pct": 7.87,
-    "weighted_pct": 1.2,
+    "nifty_weight_pct": 7.75,
+    "weighted_pct": 1.21,
     "direction": "BULLISH"
    },
    {
@@ -391,19 +391,19 @@
      "ONGC",
      "RELIANCE"
     ],
-    "nifty_weight_pct": 10.74,
+    "nifty_weight_pct": 10.79,
     "weighted_pct": 0.31,
     "direction": "BULLISH"
    }
   ],
-  "triad_weight_pct": 58.0,
+  "triad_weight_pct": 57.99,
   "nifty_default_direction": "BULLISH"
  },
  "stocks": [
   {
    "symbol": "BSE",
    "sector": "NIFTY FINANCIAL SERVICES EX-BANK",
-   "weight": 1.3897,
+   "weight": 1.4822,
    "sector_rank": 2,
    "sector_ratio": 1.74,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -426,7 +426,7 @@
   {
    "symbol": "SUNPHARMA",
    "sector": "NIFTY PHARMA",
-   "weight": 1.8589,
+   "weight": 1.9314,
    "sector_rank": 3,
    "sector_ratio": 1.4,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -449,7 +449,7 @@
   {
    "symbol": "CIPLA",
    "sector": "NIFTY PHARMA",
-   "weight": 0.715,
+   "weight": 0.7517,
    "sector_rank": 3,
    "sector_ratio": 1.4,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -472,7 +472,7 @@
   {
    "symbol": "TECHM",
    "sector": "NIFTY IT",
-   "weight": 1.0117,
+   "weight": 1.0261,
    "sector_rank": 5,
    "sector_ratio": 0.66,
    "sector_tag": "WEAK SECTOR (Distribution Active)",
@@ -495,7 +495,7 @@
   {
    "symbol": "SBIN",
    "sector": "NIFTY PSU BANK",
-   "weight": 3.7384,
+   "weight": 3.8614,
    "sector_rank": 1,
    "sector_ratio": 1.39,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -518,7 +518,7 @@
   {
    "symbol": "SHRIRAMFIN",
    "sector": "NIFTY FINANCIAL SERVICES EX-BANK",
-   "weight": 1.0476,
+   "weight": 1.0464,
    "sector_rank": 2,
    "sector_ratio": 1.74,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -541,7 +541,7 @@
   {
    "symbol": "TCS",
    "sector": "NIFTY IT",
-   "weight": 2.2031,
+   "weight": 2.1788,
    "sector_rank": 5,
    "sector_ratio": 0.66,
    "sector_tag": "WEAK SECTOR (Distribution Active)",
@@ -564,7 +564,7 @@
   {
    "symbol": "TATACONSUM",
    "sector": "NIFTY FMCG",
-   "weight": 0.6323,
+   "weight": 0.6381,
    "sector_rank": 14,
    "sector_ratio": 1.35,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -587,7 +587,7 @@
   {
    "symbol": "BAJFINANCE",
    "sector": "NIFTY FINANCIAL SERVICES EX-BANK",
-   "weight": 2.5276,
+   "weight": 2.5421,
    "sector_rank": 2,
    "sector_ratio": 1.74,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -610,7 +610,7 @@
   {
    "symbol": "NTPC",
    "sector": "NIFTY ENERGY",
-   "weight": 1.2752,
+   "weight": 1.2879,
    "sector_rank": null,
    "sector_ratio": 0.76,
    "sector_tag": "WEAK SECTOR (Distribution Active)",
@@ -633,7 +633,7 @@
   {
    "symbol": "MAXHEALTH",
    "sector": "NIFTY HEALTHCARE INDEX",
-   "weight": 0.6939,
+   "weight": 0.715,
    "sector_rank": 4,
    "sector_ratio": 1.61,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -656,7 +656,7 @@
   {
    "symbol": "HINDALCO",
    "sector": "NIFTY METAL",
-   "weight": 1.1279,
+   "weight": 1.126,
    "sector_rank": 15,
    "sector_ratio": 1.03,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -679,7 +679,7 @@
   {
    "symbol": "NESTLEIND",
    "sector": "NIFTY FMCG",
-   "weight": 0.7942,
+   "weight": 0.7941,
    "sector_rank": 14,
    "sector_ratio": 1.35,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -702,7 +702,7 @@
   {
    "symbol": "TMPV",
    "sector": "NIFTY AUTO",
-   "weight": 0.4537,
+   "weight": 0.452,
    "sector_rank": 18,
    "sector_ratio": 1.01,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -725,7 +725,7 @@
   {
    "symbol": "JSWSTEEL",
    "sector": "NIFTY METAL",
-   "weight": 1.0643,
+   "weight": 1.0721,
    "sector_rank": 15,
    "sector_ratio": 1.03,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -748,7 +748,7 @@
   {
    "symbol": "GRASIM",
    "sector": "NIFTY CEMENT",
-   "weight": 0.9971,
+   "weight": 0.9947,
    "sector_rank": 19,
    "sector_ratio": 0.73,
    "sector_tag": "WEAK SECTOR (Distribution Active)",
@@ -771,7 +771,7 @@
   {
    "symbol": "HCLTECH",
    "sector": "NIFTY IT",
-   "weight": 1.2974,
+   "weight": 1.2802,
    "sector_rank": 5,
    "sector_ratio": 0.66,
    "sector_tag": "WEAK SECTOR (Distribution Active)",
@@ -794,7 +794,7 @@
   {
    "symbol": "LT",
    "sector": "NIFTY INFRASTRUCTURE",
-   "weight": 4.2293,
+   "weight": 4.2533,
    "sector_rank": null,
    "sector_ratio": 1.62,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -817,7 +817,7 @@
   {
    "symbol": "ONGC",
    "sector": "NIFTY OIL & GAS",
-   "weight": 0.7018,
+   "weight": 0.7082,
    "sector_rank": 10,
    "sector_ratio": 0.61,
    "sector_tag": "WEAK SECTOR (Distribution Active)",
@@ -840,7 +840,7 @@
   {
    "symbol": "EICHERMOT",
    "sector": "NIFTY AUTO",
-   "weight": 0.9797,
+   "weight": 0.9751,
    "sector_rank": 18,
    "sector_ratio": 1.01,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -863,7 +863,7 @@
   {
    "symbol": "TATASTEEL",
    "sector": "NIFTY METAL",
-   "weight": 1.1339,
+   "weight": 1.1366,
    "sector_rank": 15,
    "sector_ratio": 1.03,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -886,7 +886,7 @@
   {
    "symbol": "ULTRACEMCO",
    "sector": "NIFTY CEMENT",
-   "weight": 1.1953,
+   "weight": 1.2053,
    "sector_rank": 19,
    "sector_ratio": 0.73,
    "sector_tag": "WEAK SECTOR (Distribution Active)",
@@ -909,7 +909,7 @@
   {
    "symbol": "APOLLOHOSP",
    "sector": "NIFTY HEALTHCARE INDEX",
-   "weight": 0.8292,
+   "weight": 0.8325,
    "sector_rank": 4,
    "sector_ratio": 1.61,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -932,7 +932,7 @@
   {
    "symbol": "MARUTI",
    "sector": "NIFTY AUTO",
-   "weight": 1.4896,
+   "weight": 1.4834,
    "sector_rank": 18,
    "sector_ratio": 1.01,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -955,7 +955,7 @@
   {
    "symbol": "HINDUNILVR",
    "sector": "NIFTY FMCG",
-   "weight": 1.6254,
+   "weight": 1.6234,
    "sector_rank": 14,
    "sector_ratio": 1.35,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -978,7 +978,7 @@
   {
    "symbol": "BAJAJ-AUTO",
    "sector": "NIFTY AUTO",
-   "weight": 0.9631,
+   "weight": 0.9489,
    "sector_rank": 18,
    "sector_ratio": 1.01,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -1001,7 +1001,7 @@
   {
    "symbol": "KOTAKBANK",
    "sector": "NIFTY PRIVATE BANK",
-   "weight": 3.2069,
+   "weight": 3.223,
    "sector_rank": 20,
    "sector_ratio": 0.92,
    "sector_tag": "NEUTRAL",
@@ -1024,7 +1024,7 @@
   {
    "symbol": "INFY",
    "sector": "NIFTY IT",
-   "weight": 3.3551,
+   "weight": 3.2613,
    "sector_rank": 5,
    "sector_ratio": 0.66,
    "sector_tag": "WEAK SECTOR (Distribution Active)",
@@ -1047,7 +1047,7 @@
   {
    "symbol": "BAJAJFINSV",
    "sector": "NIFTY FINANCIAL SERVICES EX-BANK",
-   "weight": 0.9167,
+   "weight": 0.9085,
    "sector_rank": 2,
    "sector_ratio": 1.74,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -1070,7 +1070,7 @@
   {
    "symbol": "COALINDIA",
    "sector": "NIFTY ENERGY",
-   "weight": 0.7712,
+   "weight": 0.7813,
    "sector_rank": null,
    "sector_ratio": 0.76,
    "sector_tag": "WEAK SECTOR (Distribution Active)",
@@ -1093,7 +1093,7 @@
   {
    "symbol": "ITC",
    "sector": "NIFTY FMCG",
-   "weight": 2.4259,
+   "weight": 2.4711,
    "sector_rank": 14,
    "sector_ratio": 1.35,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -1116,7 +1116,7 @@
   {
    "symbol": "RELIANCE",
    "sector": "NIFTY OIL & GAS",
-   "weight": 6.9832,
+   "weight": 7.0001,
    "sector_rank": 10,
    "sector_ratio": 0.61,
    "sector_tag": "WEAK SECTOR (Distribution Active)",
@@ -1139,7 +1139,7 @@
   {
    "symbol": "HDFCBANK",
    "sector": "NIFTY PRIVATE BANK",
-   "weight": 11.3612,
+   "weight": 11.301,
    "sector_rank": 20,
    "sector_ratio": 0.92,
    "sector_tag": "NEUTRAL",
@@ -1162,7 +1162,7 @@
   {
    "symbol": "SBILIFE",
    "sector": "NIFTY FINANCIAL SERVICES EX-BANK",
-   "weight": 0.683,
+   "weight": 0.6835,
    "sector_rank": 2,
    "sector_ratio": 1.74,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -1185,7 +1185,7 @@
   {
    "symbol": "POWERGRID",
    "sector": "NIFTY ENERGY",
-   "weight": 1.0074,
+   "weight": 1.0136,
    "sector_rank": null,
    "sector_ratio": 0.76,
    "sector_tag": "WEAK SECTOR (Distribution Active)",
@@ -1208,7 +1208,7 @@
   {
    "symbol": "ADANIPORTS",
    "sector": "NIFTY TRANSPORTATION & LOGISTICS",
-   "weight": 1.2127,
+   "weight": 1.202,
    "sector_rank": null,
    "sector_ratio": 0.8,
    "sector_tag": "NEUTRAL",
@@ -1231,7 +1231,7 @@
   {
    "symbol": "ETERNAL",
    "sector": "NIFTY INDIA INTERNET",
-   "weight": 2.4837,
+   "weight": 2.4978,
    "sector_rank": null,
    "sector_ratio": 0.83,
    "sector_tag": "NEUTRAL",
@@ -1254,7 +1254,7 @@
   {
    "symbol": "JIOFIN",
    "sector": "NIFTY FINANCIAL SERVICES EX-BANK",
-   "weight": 0.6041,
+   "weight": 0.6014,
    "sector_rank": 2,
    "sector_ratio": 1.74,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -1277,7 +1277,7 @@
   {
    "symbol": "ADANIENT",
    "sector": "NIFTY METAL",
-   "weight": 0.6922,
+   "weight": 0.6797,
    "sector_rank": 15,
    "sector_ratio": 1.03,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -1300,7 +1300,7 @@
   {
    "symbol": "DRREDDY",
    "sector": "NIFTY PHARMA",
-   "weight": 0.7048,
+   "weight": 0.7106,
    "sector_rank": 3,
    "sector_ratio": 1.4,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -1323,7 +1323,7 @@
   {
    "symbol": "TITAN",
    "sector": "NIFTY CONSUMER DURABLES",
-   "weight": 1.6478,
+   "weight": 1.6191,
    "sector_rank": 16,
    "sector_ratio": 0.65,
    "sector_tag": "WEAK SECTOR (Distribution Active)",
@@ -1346,7 +1346,7 @@
   {
    "symbol": "TRENT",
    "sector": "NIFTY SHARIAH 25",
-   "weight": 0.8841,
+   "weight": 0.8934,
    "sector_rank": null,
    "sector_ratio": 8.3,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -1369,7 +1369,7 @@
   {
    "symbol": "M&M",
    "sector": "NIFTY AUTO",
-   "weight": 2.6256,
+   "weight": 2.5989,
    "sector_rank": 18,
    "sector_ratio": 1.01,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -1392,7 +1392,7 @@
   {
    "symbol": "ASIANPAINT",
    "sector": "NIFTY CORE HOUSING",
-   "weight": 0.9834,
+   "weight": 0.9633,
    "sector_rank": null,
    "sector_ratio": 1.38,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -1415,7 +1415,7 @@
   {
    "symbol": "BEL",
    "sector": "NIFTY INDIA DEFENCE",
-   "weight": 1.2766,
+   "weight": 1.2615,
    "sector_rank": null,
    "sector_ratio": 0.76,
    "sector_tag": "WEAK SECTOR (Distribution Active)",
@@ -1438,7 +1438,7 @@
   {
    "symbol": "HDFCLIFE",
    "sector": "NIFTY FINANCIAL SERVICES EX-BANK",
-   "weight": 0.5552,
+   "weight": 0.5394,
    "sector_rank": 2,
    "sector_ratio": 1.74,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -1461,7 +1461,7 @@
   {
    "symbol": "ICICIBANK",
    "sector": "NIFTY PRIVATE BANK",
-   "weight": 9.8726,
+   "weight": 9.8669,
    "sector_rank": 20,
    "sector_ratio": 0.92,
    "sector_tag": "NEUTRAL",
@@ -1484,7 +1484,7 @@
   {
    "symbol": "AXISBANK",
    "sector": "NIFTY PRIVATE BANK",
-   "weight": 3.4895,
+   "weight": 3.3976,
    "sector_rank": 20,
    "sector_ratio": 0.92,
    "sector_tag": "NEUTRAL",
@@ -1507,7 +1507,7 @@
   {
    "symbol": "BHARTIARTL",
    "sector": "NIFTY INDIA DIGITAL",
-   "weight": 5.1762,
+   "weight": 5.1167,
    "sector_rank": null,
    "sector_ratio": 1.11,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
@@ -1530,7 +1530,7 @@
   {
    "symbol": "INDIGO",
    "sector": "NIFTY INDIA TOURISM",
-   "weight": 1.1058,
+   "weight": 1.0617,
    "sector_rank": null,
    "sector_ratio": 1.27,
    "sector_tag": "STRONG SECTOR (Accumulation Active)",
