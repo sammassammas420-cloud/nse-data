@@ -2,7 +2,8 @@ name: NSE EOD fetch
 
 on:
   schedule:
-    - cron: "45 12,14,16 * * 1-5"   # 18:15, 20:15, 22:15 IST, Monday-Friday
+    - cron: "0 12 * * 1-5"          # 17:30 IST (primary), Monday-Friday
+    - cron: "30 12,14,16 * * 1-5"   # 18:00, 20:00, 22:00 IST (retry backups)
   workflow_dispatch:
     inputs:
       start_date:
