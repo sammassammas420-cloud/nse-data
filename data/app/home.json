@@ -1,11 +1,11 @@
 {
- "generated_ist": "2026-12-23 23:59",
+ "generated_ist": "2026-12-24 00:43",
  "D1": "2026-12-23",
  "D2": "2026-12-22",
  "status": {
-  "last_run_ist": "2026-12-23 23:59",
-  "blocked_by_nse": false,
-  "backfill_complete": true,
+  "last_run_ist": "2026-12-24 00:43",
+  "blocked_by_nse": true,
+  "backfill_complete": false,
   "eq_days_stored": 488,
   "pending": []
  },
@@ -17,32 +17,32 @@
    "ok": true
   },
   "02": {
-   "generated_ist": "2026-12-23 23:59",
+   "generated_ist": "2026-12-24 00:43",
    "D1": null,
    "ok": true
   },
   "03": {
-   "generated_ist": "2026-12-23 23:59",
+   "generated_ist": "2026-12-24 00:43",
    "D1": "2026-12-23",
    "ok": true
   },
   "04": {
-   "generated_ist": "2026-12-23 23:59",
+   "generated_ist": "2026-12-24 00:43",
    "D1": "2026-12-23",
    "ok": true
   },
   "05": {
-   "generated_ist": "2026-12-23 23:59",
+   "generated_ist": "2026-12-24 00:43",
    "D1": "2026-12-23",
    "ok": true
   },
   "05b": {
-   "generated_ist": "2026-12-23 23:59",
+   "generated_ist": "2026-12-24 00:43",
    "D1": "2026-12-23",
    "ok": true
   },
   "08": {
-   "generated_ist": "2026-12-23 23:59",
+   "generated_ist": "2026-12-24 00:43",
    "D1": "2026-12-23",
    "ok": true
   },
@@ -52,7 +52,7 @@
    "ok": true
   },
   "12": {
-   "generated_ist": "2026-12-23 23:59",
+   "generated_ist": "2026-12-24 00:43",
    "D1": "2026-12-23",
    "ok": true
   }
@@ -288,26 +288,26 @@
    {
     "symbol": "INDIGO",
     "direction": "HIGH",
-    "target_strike": 6250.0,
-    "status": "OK"
+    "target_strike": null,
+    "status": "Calculation Pending: F&O bhavcopy not available (NSE refused or sent a non-zip file)"
    },
    {
     "symbol": "BOSCHLTD",
     "direction": "LOW",
-    "target_strike": 47125.0,
-    "status": "OK"
+    "target_strike": null,
+    "status": "Calculation Pending: F&O bhavcopy not available (NSE refused or sent a non-zip file)"
    },
    {
     "symbol": "VMM",
     "direction": "LOW",
-    "target_strike": 75.0,
-    "status": "OK"
+    "target_strike": null,
+    "status": "Calculation Pending: F&O bhavcopy not available (NSE refused or sent a non-zip file)"
    },
    {
     "symbol": "WAAREEENER",
     "direction": "LOW",
-    "target_strike": 2100.0,
-    "status": "OK"
+    "target_strike": null,
+    "status": "Calculation Pending: F&O bhavcopy not available (NSE refused or sent a non-zip file)"
    }
   ]
  }
