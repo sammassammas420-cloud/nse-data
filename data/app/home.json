@@ -1,9 +1,9 @@
 {
- "generated_ist": "2026-12-23 18:25",
+ "generated_ist": "2026-12-23 21:24",
  "D1": "2026-12-23",
  "D2": "2026-12-22",
  "status": {
-  "last_run_ist": "2026-12-23 18:25",
+  "last_run_ist": "2026-12-23 21:23",
   "blocked_by_nse": false,
   "backfill_complete": true,
   "eq_days_stored": 488,
@@ -17,42 +17,42 @@
    "ok": true
   },
   "02": {
-   "generated_ist": "2026-12-23 18:25",
+   "generated_ist": "2026-12-23 21:24",
    "D1": null,
    "ok": true
   },
   "03": {
-   "generated_ist": "2026-12-23 18:25",
+   "generated_ist": "2026-12-23 21:24",
    "D1": "2026-12-23",
    "ok": true
   },
   "04": {
-   "generated_ist": "2026-12-23 18:25",
+   "generated_ist": "2026-12-23 21:24",
    "D1": "2026-12-23",
    "ok": true
   },
   "05": {
-   "generated_ist": "2026-12-23 18:25",
+   "generated_ist": "2026-12-23 21:24",
    "D1": "2026-12-23",
    "ok": true
   },
   "05b": {
-   "generated_ist": "2026-12-23 18:25",
+   "generated_ist": "2026-12-23 21:24",
    "D1": "2026-12-23",
    "ok": true
   },
   "08": {
-   "generated_ist": "2026-12-23 18:25",
+   "generated_ist": "2026-12-23 21:24",
    "D1": "2026-12-23",
    "ok": true
   },
   "11": {
-   "generated_ist": "2026-12-23 18:25",
+   "generated_ist": "2026-12-23 21:24",
    "D1": "2026-12-23",
    "ok": true
   },
   "12": {
-   "generated_ist": "2026-12-23 18:25",
+   "generated_ist": "2026-12-23 21:24",
    "D1": "2026-12-23",
    "ok": true
   }
@@ -269,11 +269,11 @@
   "on_ntd": [],
   "upcoming": [
    {
-    "symbol": "HCLTECH",
+    "symbol": "TCS",
     "date": "2027-01-12"
    },
    {
-    "symbol": "TCS",
+    "symbol": "HCLTECH",
     "date": "2027-01-12"
    },
    {
@@ -288,26 +288,26 @@
    {
     "symbol": "INDIGO",
     "direction": "HIGH",
-    "target_strike": null,
-    "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+    "target_strike": 6250.0,
+    "status": "OK"
    },
    {
     "symbol": "BOSCHLTD",
     "direction": "LOW",
-    "target_strike": null,
-    "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+    "target_strike": 47125.0,
+    "status": "OK"
    },
    {
     "symbol": "VMM",
     "direction": "LOW",
-    "target_strike": null,
-    "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+    "target_strike": 75.0,
+    "status": "OK"
    },
    {
     "symbol": "WAAREEENER",
     "direction": "LOW",
-    "target_strike": null,
-    "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+    "target_strike": 2100.0,
+    "status": "OK"
    }
   ]
  }

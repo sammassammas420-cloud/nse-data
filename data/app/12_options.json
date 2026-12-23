@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-23 18:25",
+ "generated_ist": "2026-12-23 21:24",
  "D1": "2026-12-23",
  "universe_count": 150,
  "groups": {
@@ -33,7 +33,7 @@
    "trading_days": 247
   }
  },
- "fo_note": "F&O bhavcopy for D1 is not published yet",
+ "fo_note": "F&O bhavcopy of 2026-12-23",
  "final_list": [
   {
    "symbol": "INDIGO",
@@ -43,7 +43,13 @@
    "monthly_high": 5765.0,
    "monthly_low": 4870.0,
    "d1_close": 5412.5,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 5400.0,
+   "strike_gap": 50.0,
+   "strike_value": 250.0,
+   "calculated_value": 6015.0,
+   "target_strike": 6250.0
   },
   {
    "symbol": "BOSCHLTD",
@@ -53,7 +59,13 @@
    "monthly_high": 53600.0,
    "monthly_low": 47335.0,
    "d1_close": 3270.0,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 3275.0,
+   "strike_gap": 25.0,
+   "strike_value": 125.0,
+   "calculated_value": 47210.0,
+   "target_strike": 47125.0
   },
   {
    "symbol": "VMM",
@@ -63,7 +75,13 @@
    "monthly_high": 100.0,
    "monthly_low": 84.16,
    "d1_close": 85.81,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 86.0,
+   "strike_gap": 1.0,
+   "strike_value": 5.0,
+   "calculated_value": 79.16,
+   "target_strike": 75.0
   },
   {
    "symbol": "WAAREEENER",
@@ -73,7 +91,13 @@
    "monthly_high": 2629.9,
    "monthly_low": 2296.1,
    "d1_close": 1929.2,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 1920.0,
+   "strike_gap": 20.0,
+   "strike_value": 100.0,
+   "calculated_value": 2196.1,
+   "target_strike": 2100.0
   }
  ],
  "rows": [
