@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-24 17:33",
+ "generated_ist": "2026-12-24 23:38",
  "D1": "2026-12-24",
  "universe_count": 150,
  "groups": {
@@ -33,7 +33,7 @@
    "trading_days": 247
   }
  },
- "fo_note": "F&O bhavcopy for D1 is not published yet",
+ "fo_note": "F&O bhavcopy of 2026-12-24",
  "final_list": [
   {
    "symbol": "BOSCHLTD",
@@ -43,7 +43,13 @@
    "monthly_high": 53600.0,
    "monthly_low": 47335.0,
    "d1_close": 2900.0,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 2900.0,
+   "strike_gap": 10.0,
+   "strike_value": 50.0,
+   "calculated_value": 47285.0,
+   "target_strike": 47250.0
   },
   {
    "symbol": "VMM",
@@ -53,7 +59,13 @@
    "monthly_high": 100.0,
    "monthly_low": 84.16,
    "d1_close": 82.71,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 83.0,
+   "strike_gap": 1.0,
+   "strike_value": 5.0,
+   "calculated_value": 79.16,
+   "target_strike": 75.0
   }
  ],
  "rows": [
