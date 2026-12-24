@@ -1,9 +1,9 @@
 {
- "generated_ist": "2026-12-24 23:38",
+ "generated_ist": "2026-12-25 00:34",
  "D1": "2026-12-24",
  "D2": "2026-12-23",
  "status": {
-  "last_run_ist": "2026-12-24 23:37",
+  "last_run_ist": "2026-12-25 00:33",
   "blocked_by_nse": false,
   "backfill_complete": true,
   "eq_days_stored": 489,
@@ -17,42 +17,42 @@
    "ok": true
   },
   "02": {
-   "generated_ist": "2026-12-24 23:37",
+   "generated_ist": "2026-12-25 00:33",
    "D1": null,
    "ok": true
   },
   "03": {
-   "generated_ist": "2026-12-24 23:37",
+   "generated_ist": "2026-12-25 00:33",
    "D1": "2026-12-24",
    "ok": true
   },
   "04": {
-   "generated_ist": "2026-12-24 23:37",
+   "generated_ist": "2026-12-25 00:33",
    "D1": "2026-12-24",
    "ok": true
   },
   "05": {
-   "generated_ist": "2026-12-24 23:37",
+   "generated_ist": "2026-12-25 00:33",
    "D1": "2026-12-24",
    "ok": true
   },
   "05b": {
-   "generated_ist": "2026-12-24 23:37",
+   "generated_ist": "2026-12-25 00:33",
    "D1": "2026-12-24",
    "ok": true
   },
   "08": {
-   "generated_ist": "2026-12-24 23:38",
+   "generated_ist": "2026-12-25 00:33",
    "D1": "2026-12-24",
    "ok": true
   },
   "11": {
-   "generated_ist": "2026-12-24 23:38",
+   "generated_ist": "2026-12-25 00:33",
    "D1": "2026-12-24",
    "ok": true
   },
   "12": {
-   "generated_ist": "2026-12-24 23:38",
+   "generated_ist": "2026-12-25 00:33",
    "D1": "2026-12-24",
    "ok": true
   }
