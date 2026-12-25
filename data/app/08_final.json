@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-25 23:38",
+ "generated_ist": "2026-12-26 00:24",
  "D1": "2026-12-24",
  "NTD": "2026-12-28",
  "defaults": {
@@ -866,7 +866,7 @@
    "d1_deliv_pct": 64.09,
    "sector_d1_deliv": 21421241.0,
    "sector_d2_deliv": 31915332.0,
-   "board_meeting_date": null,
+   "board_meeting_date": "2027-01-16",
    "result_date": null,
    "conditions": {
     "1": false,
@@ -1058,7 +1058,7 @@
    "d1_deliv_pct": 54.89,
    "sector_d1_deliv": 21421241.0,
    "sector_d2_deliv": 31915332.0,
-   "board_meeting_date": null,
+   "board_meeting_date": "2027-01-16",
    "result_date": null,
    "conditions": {
     "1": false,
@@ -1090,7 +1090,7 @@
    "d1_deliv_pct": 62.82,
    "sector_d1_deliv": 21421241.0,
    "sector_d2_deliv": 31915332.0,
-   "board_meeting_date": null,
+   "board_meeting_date": "2027-01-16",
    "result_date": null,
    "conditions": {
     "1": false,
