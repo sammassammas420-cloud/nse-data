@@ -65,8 +65,8 @@ def main():
         w2_vol = 0.0
         members = []
         for s in sorted(syms):
-            m_w1 = sum((eq_cache.get(d, {}).get(s) or {}).get("TTL_TRD_QNTY") or 0 for d in w1)
-            m_w2 = sum((eq_cache.get(d, {}).get(s) or {}).get("TTL_TRD_QNTY") or 0 for d in w2)
+            m_w1 = sum((eq_cache.get(d, {}).get(s) or {}).get("vol") or 0 for d in w1)
+            m_w2 = sum((eq_cache.get(d, {}).get(s) or {}).get("vol") or 0 for d in w2)
             w1_vol += m_w1
             w2_vol += m_w2
             members.append({

@@ -61,8 +61,8 @@ def main():
         for s in sorted(syms):
             r1 = e1.get(s) or {}
             r2 = e2.get(s) or {}
-            q1 = r1.get("DELIV_QTY")
-            q2 = r2.get("DELIV_QTY")
+            q1 = r1.get("deliv")
+            q2 = r2.get("deliv")
             if q1 is not None:
                 d1_sum += q1
                 d1_cnt += 1
