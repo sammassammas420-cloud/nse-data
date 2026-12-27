@@ -1,0 +1,549 @@
+{
+ "generated_ist": "2026-12-27 15:29",
+ "group": "NIFTY NEXT 50",
+ "D1": "2026-12-24",
+ "D2": "2026-12-23",
+ "defaults": {
+  "minRatio": 1.0
+ },
+ "rows": [
+  {
+   "sector_index": "Automobile and Auto Components",
+   "sector_label": "Automobile and Auto Components",
+   "mapped_count": 4,
+   "d1_count": 0,
+   "d2_count": 0,
+   "d1_deliv": 0.0,
+   "d2_deliv": 0.0,
+   "ratio": null,
+   "breakout": false,
+   "members": [
+    {
+     "symbol": "BOSCHLTD",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "HYUNDAI",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "MOTHERSON",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "TVSMOTOR",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    }
+   ]
+  },
+  {
+   "sector_index": "Capital Goods",
+   "sector_label": "Capital Goods",
+   "mapped_count": 10,
+   "d1_count": 0,
+   "d2_count": 0,
+   "d1_deliv": 0.0,
+   "d2_deliv": 0.0,
+   "ratio": null,
+   "breakout": false,
+   "members": [
+    {
+     "symbol": "ABB",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "CGPOWER",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "CUMMINSIND",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "ENRIN",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "HAL",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "MAZDOCK",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "POLYCAB",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "POWERINDIA",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "SIEMENS",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "TMCV",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    }
+   ]
+  },
+  {
+   "sector_index": "Chemicals",
+   "sector_label": "Chemicals",
+   "mapped_count": 2,
+   "d1_count": 0,
+   "d2_count": 0,
+   "d1_deliv": 0.0,
+   "d2_deliv": 0.0,
+   "ratio": null,
+   "breakout": false,
+   "members": [
+    {
+     "symbol": "PIDILITIND",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "SOLARINDS",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    }
+   ]
+  },
+  {
+   "sector_index": "Construction Materials",
+   "sector_label": "Construction Materials",
+   "mapped_count": 1,
+   "d1_count": 0,
+   "d2_count": 0,
+   "d1_deliv": 0.0,
+   "d2_deliv": 0.0,
+   "ratio": null,
+   "breakout": false,
+   "members": [
+    {
+     "symbol": "AMBUJACEM",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    }
+   ]
+  },
+  {
+   "sector_index": "Consumer Services",
+   "sector_label": "Consumer Services",
+   "mapped_count": 1,
+   "d1_count": 0,
+   "d2_count": 0,
+   "d1_deliv": 0.0,
+   "d2_deliv": 0.0,
+   "ratio": null,
+   "breakout": false,
+   "members": [
+    {
+     "symbol": "DMART",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    }
+   ]
+  },
+  {
+   "sector_index": "Fast Moving Consumer Goods",
+   "sector_label": "Fast Moving Consumer Goods",
+   "mapped_count": 3,
+   "d1_count": 0,
+   "d2_count": 0,
+   "d1_deliv": 0.0,
+   "d2_deliv": 0.0,
+   "ratio": null,
+   "breakout": false,
+   "members": [
+    {
+     "symbol": "BRITANNIA",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "GODREJCP",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "VBL",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    }
+   ]
+  },
+  {
+   "sector_index": "Financial Services",
+   "sector_label": "Financial Services",
+   "mapped_count": 11,
+   "d1_count": 0,
+   "d2_count": 0,
+   "d1_deliv": 0.0,
+   "d2_deliv": 0.0,
+   "ratio": null,
+   "breakout": false,
+   "members": [
+    {
+     "symbol": "BAJAJHLDNG",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "BANKBARODA",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "CANBK",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "CHOLAFIN",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "HDFCAMC",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "IRFC",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "MUTHOOTFIN",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "PFC",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "PNB",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "TATACAP",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "UNIONBANK",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    }
+   ]
+  },
+  {
+   "sector_index": "Healthcare",
+   "sector_label": "Healthcare",
+   "mapped_count": 3,
+   "d1_count": 0,
+   "d2_count": 0,
+   "d1_deliv": 0.0,
+   "d2_deliv": 0.0,
+   "ratio": null,
+   "breakout": false,
+   "members": [
+    {
+     "symbol": "DIVISLAB",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "TORNTPHARM",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "ZYDUSLIFE",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    }
+   ]
+  },
+  {
+   "sector_index": "Information Technology",
+   "sector_label": "Information Technology",
+   "mapped_count": 2,
+   "d1_count": 0,
+   "d2_count": 0,
+   "d1_deliv": 0.0,
+   "d2_deliv": 0.0,
+   "ratio": null,
+   "breakout": false,
+   "members": [
+    {
+     "symbol": "LTM",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "WIPRO",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    }
+   ]
+  },
+  {
+   "sector_index": "Metals & Mining",
+   "sector_label": "Metals & Mining",
+   "mapped_count": 4,
+   "d1_count": 0,
+   "d2_count": 0,
+   "d1_deliv": 0.0,
+   "d2_deliv": 0.0,
+   "ratio": null,
+   "breakout": false,
+   "members": [
+    {
+     "symbol": "HINDZINC",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "JINDALSTEL",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "VAML",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "VEDL",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    }
+   ]
+  },
+  {
+   "sector_index": "Oil Gas & Consumable Fuels",
+   "sector_label": "Oil Gas & Consumable Fuels",
+   "mapped_count": 3,
+   "d1_count": 0,
+   "d2_count": 0,
+   "d1_deliv": 0.0,
+   "d2_deliv": 0.0,
+   "ratio": null,
+   "breakout": false,
+   "members": [
+    {
+     "symbol": "BPCL",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "GAIL",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "IOC",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    }
+   ]
+  },
+  {
+   "sector_index": "Power",
+   "sector_label": "Power",
+   "mapped_count": 4,
+   "d1_count": 0,
+   "d2_count": 0,
+   "d1_deliv": 0.0,
+   "d2_deliv": 0.0,
+   "ratio": null,
+   "breakout": false,
+   "members": [
+    {
+     "symbol": "ADANIENSOL",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "ADANIGREEN",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "ADANIPOWER",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    },
+    {
+     "symbol": "TATAPOWER",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    }
+   ]
+  },
+  {
+   "sector_index": "Realty",
+   "sector_label": "Realty",
+   "mapped_count": 1,
+   "d1_count": 0,
+   "d2_count": 0,
+   "d1_deliv": 0.0,
+   "d2_deliv": 0.0,
+   "ratio": null,
+   "breakout": false,
+   "members": [
+    {
+     "symbol": "DLF",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    }
+   ]
+  },
+  {
+   "sector_index": "Telecommunication",
+   "sector_label": "Telecommunication",
+   "mapped_count": 1,
+   "d1_count": 0,
+   "d2_count": 0,
+   "d1_deliv": 0.0,
+   "d2_deliv": 0.0,
+   "ratio": null,
+   "breakout": false,
+   "members": [
+    {
+     "symbol": "IDEA",
+     "d1_deliv": null,
+     "d2_deliv": null,
+     "ratio": null
+    }
+   ]
+  }
+ ],
+ "stock_sector": {
+  "ABB": "Capital Goods",
+  "ADANIENSOL": "Power",
+  "ADANIGREEN": "Power",
+  "ADANIPOWER": "Power",
+  "AMBUJACEM": "Construction Materials",
+  "DMART": "Consumer Services",
+  "BAJAJHLDNG": "Financial Services",
+  "BANKBARODA": "Financial Services",
+  "BPCL": "Oil Gas & Consumable Fuels",
+  "BOSCHLTD": "Automobile and Auto Components",
+  "BRITANNIA": "Fast Moving Consumer Goods",
+  "CGPOWER": "Capital Goods",
+  "CANBK": "Financial Services",
+  "CHOLAFIN": "Financial Services",
+  "CUMMINSIND": "Capital Goods",
+  "DLF": "Realty",
+  "DIVISLAB": "Healthcare",
+  "GAIL": "Oil Gas & Consumable Fuels",
+  "GODREJCP": "Fast Moving Consumer Goods",
+  "HDFCAMC": "Financial Services",
+  "HAL": "Capital Goods",
+  "HINDZINC": "Metals & Mining",
+  "POWERINDIA": "Capital Goods",
+  "HYUNDAI": "Automobile and Auto Components",
+  "IOC": "Oil Gas & Consumable Fuels",
+  "IRFC": "Financial Services",
+  "JINDALSTEL": "Metals & Mining",
+  "LTM": "Information Technology",
+  "MAZDOCK": "Capital Goods",
+  "MUTHOOTFIN": "Financial Services",
+  "PIDILITIND": "Chemicals",
+  "POLYCAB": "Capital Goods",
+  "PFC": "Financial Services",
+  "PNB": "Financial Services",
+  "MOTHERSON": "Automobile and Auto Components",
+  "ENRIN": "Capital Goods",
+  "SIEMENS": "Capital Goods",
+  "SOLARINDS": "Chemicals",
+  "TVSMOTOR": "Automobile and Auto Components",
+  "TATACAP": "Financial Services",
+  "TMCV": "Capital Goods",
+  "TATAPOWER": "Power",
+  "TORNTPHARM": "Healthcare",
+  "UNIONBANK": "Financial Services",
+  "VBL": "Fast Moving Consumer Goods",
+  "VAML": "Metals & Mining",
+  "VEDL": "Metals & Mining",
+  "IDEA": "Telecommunication",
+  "WIPRO": "Information Technology",
+  "ZYDUSLIFE": "Healthcare"
+ },
+ "notes": [
+  "Additive NIFTY NEXT 50 industry delivery sums; 04_sector_delivery.json unchanged."
+ ],
+ "error": null
+}
