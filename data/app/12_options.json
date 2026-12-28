@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-28 17:32",
+ "generated_ist": "2026-12-29 03:21",
  "D1": "2026-12-28",
  "universe_count": 150,
  "groups": {
@@ -33,7 +33,7 @@
    "trading_days": 247
   }
  },
- "fo_note": "F&O bhavcopy for D1 is not published yet",
+ "fo_note": "F&O bhavcopy of 2026-12-28",
  "final_list": [
   {
    "symbol": "DRREDDY",
@@ -43,7 +43,13 @@
    "monthly_high": 1408.3,
    "monthly_low": 1336.7,
    "d1_close": 1358.5,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 1360.0,
+   "strike_gap": 10.0,
+   "strike_value": 50.0,
+   "calculated_value": 1286.7,
+   "target_strike": 1250.0
   },
   {
    "symbol": "BOSCHLTD",
@@ -53,7 +59,13 @@
    "monthly_high": 53600.0,
    "monthly_low": 47335.0,
    "d1_close": 2765.0,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 2760.0,
+   "strike_gap": 5.0,
+   "strike_value": 25.0,
+   "calculated_value": 47310.0,
+   "target_strike": 47300.0
   },
   {
    "symbol": "YESBANK",
@@ -63,7 +75,13 @@
    "monthly_high": 18.25,
    "monthly_low": 15.14,
    "d1_close": 21.2,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2026-12-29",
+   "atm_strike": 21.0,
+   "strike_gap": 1.0,
+   "strike_value": 5.0,
+   "calculated_value": 23.25,
+   "target_strike": 25.0
   }
  ],
  "rows": [

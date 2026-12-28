@@ -1,15 +1,13 @@
 {
- "generated_ist": "2026-12-28 17:32",
+ "generated_ist": "2026-12-29 03:21",
  "D1": "2026-12-28",
  "D2": "2026-12-24",
  "status": {
-  "last_run_ist": "2026-12-28 17:31",
+  "last_run_ist": "2026-12-29 03:21",
   "blocked_by_nse": false,
   "backfill_complete": true,
   "eq_days_stored": 490,
-  "pending": [
-   "idx:2026-12-28"
-  ]
+  "pending": []
  },
  "rejected_count": 3,
  "freshness": {
@@ -19,42 +17,42 @@
    "ok": true
   },
   "02": {
-   "generated_ist": "2026-12-28 17:31",
+   "generated_ist": "2026-12-29 03:21",
    "D1": null,
    "ok": true
   },
   "03": {
-   "generated_ist": "2026-12-28 17:31",
+   "generated_ist": "2026-12-29 03:21",
    "D1": "2026-12-28",
    "ok": true
   },
   "04": {
-   "generated_ist": "2026-12-28 17:31",
+   "generated_ist": "2026-12-29 03:21",
    "D1": "2026-12-28",
    "ok": true
   },
   "05": {
-   "generated_ist": "2026-12-28 17:31",
+   "generated_ist": "2026-12-29 03:21",
    "D1": "2026-12-28",
    "ok": true
   },
   "05b": {
-   "generated_ist": "2026-12-28 17:31",
+   "generated_ist": "2026-12-29 03:21",
    "D1": "2026-12-28",
    "ok": true
   },
   "08": {
-   "generated_ist": "2026-12-28 17:32",
+   "generated_ist": "2026-12-29 03:21",
    "D1": "2026-12-28",
    "ok": true
   },
   "11": {
-   "generated_ist": "2026-12-28 17:32",
+   "generated_ist": "2026-12-29 03:21",
    "D1": "2026-12-28",
    "ok": true
   },
   "12": {
-   "generated_ist": "2026-12-28 17:32",
+   "generated_ist": "2026-12-29 03:21",
    "D1": "2026-12-28",
    "ok": true
   }
@@ -77,8 +75,50 @@
   }
  },
  "sectors": {
-  "top": [],
-  "bottom": []
+  "top": [
+   {
+    "index": "NIFTY REALTY",
+    "daily_pct": 0.9064,
+    "weekly_pct": -1.5005
+   },
+   {
+    "index": "NIFTY BANK",
+    "daily_pct": 0.6584,
+    "weekly_pct": -1.4591
+   },
+   {
+    "index": "NIFTY PRIVATE BANK",
+    "daily_pct": 0.6025,
+    "weekly_pct": -1.0824
+   },
+   {
+    "index": "NIFTY FINANCIAL SERVICES",
+    "daily_pct": 0.3986,
+    "weekly_pct": -1.5113
+   },
+   {
+    "index": "NIFTY FINANCIAL SERVICES 25/50",
+    "daily_pct": 0.3158,
+    "weekly_pct": -1.5164
+   }
+  ],
+  "bottom": [
+   {
+    "index": "NIFTY METAL",
+    "daily_pct": -0.2239,
+    "weekly_pct": -1.9526
+   },
+   {
+    "index": "NIFTY MEDIA",
+    "daily_pct": -1.3724,
+    "weekly_pct": -2.4802
+   },
+   {
+    "index": "NIFTY MIDSMALL IT & TELECOM",
+    "daily_pct": 0.0654,
+    "weekly_pct": -3.8857
+   }
+  ]
  },
  "stocks": {
   "status_counts": {
@@ -208,11 +248,11 @@
   "on_ntd": [],
   "upcoming": [
    {
-    "symbol": "TCS",
+    "symbol": "HCLTECH",
     "date": "2027-01-12"
    },
    {
-    "symbol": "HCLTECH",
+    "symbol": "TCS",
     "date": "2027-01-12"
    },
    {
@@ -224,7 +264,7 @@
     "date": "2027-01-16"
    },
    {
-    "symbol": "ICICIBANK",
+    "symbol": "AXISBANK",
     "date": "2027-01-16"
    }
   ]
@@ -235,20 +275,20 @@
    {
     "symbol": "DRREDDY",
     "direction": "LOW",
-    "target_strike": null,
-    "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+    "target_strike": 1250.0,
+    "status": "OK"
    },
    {
     "symbol": "BOSCHLTD",
     "direction": "LOW",
-    "target_strike": null,
-    "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+    "target_strike": 47300.0,
+    "status": "OK"
    },
    {
     "symbol": "YESBANK",
     "direction": "HIGH",
-    "target_strike": null,
-    "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+    "target_strike": 25.0,
+    "status": "OK"
    }
   ]
  }
