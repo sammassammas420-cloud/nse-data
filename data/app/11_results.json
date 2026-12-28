@@ -1,56 +1,96 @@
 {
- "generated_ist": "2026-12-29 03:21",
+ "generated_ist": "2026-12-29 04:20",
  "D1": "2026-12-28",
  "NTD": "2026-12-29",
  "results_available": true,
  "stocks": {
-  "NTPC": {
+  "TECHM": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
   },
-  "HDFCBANK": {
-   "board_meeting_date": "2027-01-16",
+  "SBILIFE": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "NESTLEIND": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "M&M": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "ADANIPORTS": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "RELIANCE": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "TATASTEEL": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "INFY": {
+   "board_meeting_date": "2027-01-13",
    "board_meeting_dates": [
-    "2027-01-16"
+    "2027-01-13"
    ],
    "result_date": null,
    "quarter_end": null
   },
-  "AXISBANK": {
-   "board_meeting_date": "2027-01-16",
-   "board_meeting_dates": [
-    "2027-01-16"
-   ],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "ASIANPAINT": {
+  "BAJAJFINSV": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
   },
-  "ADANIENT": {
+  "LT": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
   },
-  "ITC": {
+  "JIOFIN": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
-  },
-  "TMPV": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": "2026-11-13",
-   "quarter_end": "30-SEP-2026"
   },
   "BAJFINANCE": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "ONGC": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "SHRIRAMFIN": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "BAJAJ-AUTO": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
@@ -64,19 +104,41 @@
    "result_date": null,
    "quarter_end": null
   },
-  "MARUTI": {
+  "COALINDIA": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": "2026-12-10",
+   "quarter_end": "30-SEP-2026"
+  },
+  "TMPV": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": "2026-11-13",
+   "quarter_end": "30-SEP-2026"
+  },
+  "HDFCBANK": {
+   "board_meeting_date": "2027-01-16",
+   "board_meeting_dates": [
+    "2027-01-16"
+   ],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "ICICIBANK": {
+   "board_meeting_date": "2027-01-16",
+   "board_meeting_dates": [
+    "2027-01-16"
+   ],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "ETERNAL": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
   },
-  "TECHM": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "JIOFIN": {
+  "APOLLOHOSP": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
@@ -88,13 +150,75 @@
    "result_date": null,
    "quarter_end": null
   },
-  "NESTLEIND": {
+  "HDFCLIFE": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
   },
-  "TRENT": {
+  "TCS": {
+   "board_meeting_date": "2027-01-12",
+   "board_meeting_dates": [
+    "2027-01-12"
+   ],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "TATACONSUM": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "POWERGRID": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "SUNPHARMA": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "ASIANPAINT": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "BSE": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "HINDUNILVR": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "INDIGO": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "BHARTIARTL": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "MAXHEALTH": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "CIPLA": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
@@ -112,67 +236,31 @@
    "result_date": "2026-11-13",
    "quarter_end": "30-SEP-2026"
   },
-  "INDIGO": {
+  "NTPC": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
   },
-  "POWERGRID": {
+  "BEL": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
   },
-  "TATASTEEL": {
+  "MARUTI": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
   },
-  "BAJAJ-AUTO": {
+  "SBIN": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
   },
-  "SUNPHARMA": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "MAXHEALTH": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "SHRIRAMFIN": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "RELIANCE": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "KOTAKBANK": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "BAJAJFINSV": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "CIPLA": {
+  "ADANIENT": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
@@ -186,117 +274,29 @@
    "result_date": null,
    "quarter_end": null
   },
-  "COALINDIA": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": "2026-12-10",
-   "quarter_end": "30-SEP-2026"
-  },
-  "BEL": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "ADANIPORTS": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "INFY": {
-   "board_meeting_date": "2027-01-13",
-   "board_meeting_dates": [
-    "2027-01-13"
-   ],
-   "result_date": null,
-   "quarter_end": null
-  },
   "GRASIM": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
   },
-  "TITAN": {
+  "KOTAKBANK": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
   },
-  "ICICIBANK": {
+  "TRENT": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "AXISBANK": {
    "board_meeting_date": "2027-01-16",
    "board_meeting_dates": [
     "2027-01-16"
    ],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "TCS": {
-   "board_meeting_date": "2027-01-12",
-   "board_meeting_dates": [
-    "2027-01-12"
-   ],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "BHARTIARTL": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "BSE": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "HDFCLIFE": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "M&M": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "LT": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "HINDUNILVR": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "SBILIFE": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "ONGC": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "APOLLOHOSP": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "TATACONSUM": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
   },
@@ -306,13 +306,13 @@
    "result_date": null,
    "quarter_end": null
   },
-  "ETERNAL": {
+  "ITC": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
   },
-  "SBIN": {
+  "TITAN": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,

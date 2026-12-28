@@ -1,9 +1,9 @@
 {
- "generated_ist": "2026-12-29 03:21",
+ "generated_ist": "2026-12-29 04:20",
  "D1": "2026-12-28",
  "D2": "2026-12-24",
  "status": {
-  "last_run_ist": "2026-12-29 03:21",
+  "last_run_ist": "2026-12-29 04:20",
   "blocked_by_nse": false,
   "backfill_complete": true,
   "eq_days_stored": 490,
@@ -17,42 +17,42 @@
    "ok": true
   },
   "02": {
-   "generated_ist": "2026-12-29 03:21",
+   "generated_ist": "2026-12-29 04:20",
    "D1": null,
    "ok": true
   },
   "03": {
-   "generated_ist": "2026-12-29 03:21",
+   "generated_ist": "2026-12-29 04:20",
    "D1": "2026-12-28",
    "ok": true
   },
   "04": {
-   "generated_ist": "2026-12-29 03:21",
+   "generated_ist": "2026-12-29 04:20",
    "D1": "2026-12-28",
    "ok": true
   },
   "05": {
-   "generated_ist": "2026-12-29 03:21",
+   "generated_ist": "2026-12-29 04:20",
    "D1": "2026-12-28",
    "ok": true
   },
   "05b": {
-   "generated_ist": "2026-12-29 03:21",
+   "generated_ist": "2026-12-29 04:20",
    "D1": "2026-12-28",
    "ok": true
   },
   "08": {
-   "generated_ist": "2026-12-29 03:21",
+   "generated_ist": "2026-12-29 04:20",
    "D1": "2026-12-28",
    "ok": true
   },
   "11": {
-   "generated_ist": "2026-12-29 03:21",
+   "generated_ist": "2026-12-29 04:20",
    "D1": "2026-12-28",
    "ok": true
   },
   "12": {
-   "generated_ist": "2026-12-29 03:21",
+   "generated_ist": "2026-12-29 04:20",
    "D1": "2026-12-28",
    "ok": true
   }
@@ -248,11 +248,11 @@
   "on_ntd": [],
   "upcoming": [
    {
-    "symbol": "HCLTECH",
+    "symbol": "TCS",
     "date": "2027-01-12"
    },
    {
-    "symbol": "TCS",
+    "symbol": "HCLTECH",
     "date": "2027-01-12"
    },
    {
@@ -264,7 +264,7 @@
     "date": "2027-01-16"
    },
    {
-    "symbol": "AXISBANK",
+    "symbol": "ICICIBANK",
     "date": "2027-01-16"
    }
   ]
