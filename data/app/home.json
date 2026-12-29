@@ -1,12 +1,12 @@
 {
- "generated_ist": "2026-12-29 04:20",
- "D1": "2026-12-28",
- "D2": "2026-12-24",
+ "generated_ist": "2026-12-29 17:32",
+ "D1": "2026-12-29",
+ "D2": "2026-12-28",
  "status": {
-  "last_run_ist": "2026-12-29 04:20",
+  "last_run_ist": "2026-12-29 17:31",
   "blocked_by_nse": false,
   "backfill_complete": true,
-  "eq_days_stored": 490,
+  "eq_days_stored": 491,
   "pending": []
  },
  "rejected_count": 3,
@@ -17,56 +17,56 @@
    "ok": true
   },
   "02": {
-   "generated_ist": "2026-12-29 04:20",
+   "generated_ist": "2026-12-29 17:31",
    "D1": null,
    "ok": true
   },
   "03": {
-   "generated_ist": "2026-12-29 04:20",
-   "D1": "2026-12-28",
+   "generated_ist": "2026-12-29 17:31",
+   "D1": "2026-12-29",
    "ok": true
   },
   "04": {
-   "generated_ist": "2026-12-29 04:20",
-   "D1": "2026-12-28",
+   "generated_ist": "2026-12-29 17:31",
+   "D1": "2026-12-29",
    "ok": true
   },
   "05": {
-   "generated_ist": "2026-12-29 04:20",
-   "D1": "2026-12-28",
+   "generated_ist": "2026-12-29 17:31",
+   "D1": "2026-12-29",
    "ok": true
   },
   "05b": {
-   "generated_ist": "2026-12-29 04:20",
-   "D1": "2026-12-28",
+   "generated_ist": "2026-12-29 17:31",
+   "D1": "2026-12-29",
    "ok": true
   },
   "08": {
-   "generated_ist": "2026-12-29 04:20",
-   "D1": "2026-12-28",
+   "generated_ist": "2026-12-29 17:32",
+   "D1": "2026-12-29",
    "ok": true
   },
   "11": {
-   "generated_ist": "2026-12-29 04:20",
-   "D1": "2026-12-28",
+   "generated_ist": "2026-12-29 17:32",
+   "D1": "2026-12-29",
    "ok": true
   },
   "12": {
-   "generated_ist": "2026-12-29 04:20",
-   "D1": "2026-12-28",
+   "generated_ist": "2026-12-29 17:32",
+   "D1": "2026-12-29",
    "ok": true
   }
  },
  "market": {
   "volume": {
-   "d1_total": 197149882.0,
-   "d2_total": 201792784.0,
-   "ratio": 0.977,
-   "status": false
+   "d1_total": 226924206.0,
+   "d2_total": 197149882.0,
+   "ratio": 1.151,
+   "status": true
   },
   "dates": {
-   "D1": "2026-12-28",
-   "D2": "2026-12-24",
+   "D1": "2026-12-29",
+   "D2": "2026-12-28",
    "W1": "2026-12-24",
    "W2": "2026-12-18",
    "M1": "2026-11-30",
@@ -77,113 +77,129 @@
  "sectors": {
   "top": [
    {
-    "index": "NIFTY REALTY",
-    "daily_pct": 0.9064,
-    "weekly_pct": -1.5005
+    "index": "NIFTY PHARMA",
+    "daily_pct": 0.539,
+    "weekly_pct": -0.6853
    },
    {
-    "index": "NIFTY BANK",
-    "daily_pct": 0.6584,
-    "weekly_pct": -1.4591
+    "index": "NIFTY HEALTHCARE INDEX",
+    "daily_pct": 0.3753,
+    "weekly_pct": -1.0935
    },
    {
-    "index": "NIFTY PRIVATE BANK",
-    "daily_pct": 0.6025,
-    "weekly_pct": -1.0824
+    "index": "NIFTY MIDSMALL HEALTHCARE",
+    "daily_pct": 0.3064,
+    "weekly_pct": 0.2391
    },
    {
-    "index": "NIFTY FINANCIAL SERVICES",
-    "daily_pct": 0.3986,
-    "weekly_pct": -1.5113
+    "index": "NIFTY500 HEALTHCARE",
+    "daily_pct": 0.2931,
+    "weekly_pct": -0.8335
    },
    {
-    "index": "NIFTY FINANCIAL SERVICES 25/50",
-    "daily_pct": 0.3158,
-    "weekly_pct": -1.5164
+    "index": "NIFTY MIDSMALL FINANCIAL SERVICES",
+    "daily_pct": -0.0788,
+    "weekly_pct": -2.0089
    }
   ],
   "bottom": [
    {
-    "index": "NIFTY METAL",
-    "daily_pct": -0.2239,
-    "weekly_pct": -1.9526
+    "index": "NIFTY IT",
+    "daily_pct": -0.3748,
+    "weekly_pct": -3.3959
+   },
+   {
+    "index": "NIFTY CHEMICALS",
+    "daily_pct": -0.7186,
+    "weekly_pct": -2.8264
    },
    {
     "index": "NIFTY MEDIA",
-    "daily_pct": -1.3724,
+    "daily_pct": -1.1202,
     "weekly_pct": -2.4802
-   },
-   {
-    "index": "NIFTY MIDSMALL IT & TELECOM",
-    "daily_pct": 0.0654,
-    "weekly_pct": -3.8857
    }
   ]
  },
  "stocks": {
   "status_counts": {
-   "Primary Long Focus": 3,
    "Neutral / Range": 32,
-   "Momentum Watch": 8,
-   "Avoid / Weak": 7
+   "Primary Long Focus": 4,
+   "Momentum Watch": 6,
+   "Avoid / Weak": 8
   },
   "top": [
    {
-    "symbol": "ETERNAL",
+    "symbol": "M&M",
+    "avg_rank": 9.0,
+    "daily_pct": 0.1506,
+    "status": "Neutral / Range"
+   },
+   {
+    "symbol": "BSE",
     "avg_rank": 10.25,
-    "daily_pct": 1.228,
+    "daily_pct": 0.2416,
+    "status": "Primary Long Focus"
+   },
+   {
+    "symbol": "ETERNAL",
+    "avg_rank": 11.5,
+    "daily_pct": 0.0485,
+    "status": "Primary Long Focus"
+   },
+   {
+    "symbol": "AXISBANK",
+    "avg_rank": 11.5,
+    "daily_pct": 0.0646,
     "status": "Primary Long Focus"
    },
    {
     "symbol": "BAJFINANCE",
-    "avg_rank": 10.75,
-    "daily_pct": 1.3674,
+    "avg_rank": 12.0,
+    "daily_pct": 0.0551,
     "status": "Neutral / Range"
-   },
-   {
-    "symbol": "EICHERMOT",
-    "avg_rank": 11.0,
-    "daily_pct": 1.2537,
-    "status": "Primary Long Focus"
-   },
-   {
-    "symbol": "ICICIBANK",
-    "avg_rank": 12.75,
-    "daily_pct": 0.9816,
-    "status": "Neutral / Range"
-   },
-   {
-    "symbol": "MAXHEALTH",
-    "avg_rank": 13.75,
-    "daily_pct": 2.3009,
-    "status": "Primary Long Focus"
    }
   ]
  },
  "breakouts": {
   "delivery_true": [
-   "ADANIPORTS",
-   "BAJAJ-AUTO",
-   "BAJAJFINSV",
+   "APOLLOHOSP",
+   "ASIANPAINT",
+   "AXISBANK",
+   "BAJFINANCE",
+   "BEL",
+   "BHARTIARTL",
    "BSE",
+   "CIPLA",
    "COALINDIA",
-   "DRREDDY",
    "EICHERMOT",
    "ETERNAL",
-   "HDFCLIFE",
+   "HCLTECH",
+   "HDFCBANK",
+   "HINDALCO",
    "HINDUNILVR",
-   "ITC",
+   "ICICIBANK",
+   "INDIGO",
+   "INFY",
    "JIOFIN",
-   "LT",
+   "JSWSTEEL",
+   "KOTAKBANK",
+   "M&M",
    "MARUTI",
+   "NESTLEIND",
+   "NTPC",
    "ONGC",
+   "POWERGRID",
+   "RELIANCE",
+   "SBILIFE",
    "SBIN",
-   "SHRIRAMFIN",
    "SUNPHARMA",
    "TATACONSUM",
-   "TECHM",
+   "TATASTEEL",
+   "TCS",
    "TITAN",
-   "TRENT"
+   "TMPV",
+   "TRENT",
+   "ULTRACEMCO"
   ],
   "weekly_true": [
    "GRASIM",
@@ -192,15 +208,22 @@
    "MAXHEALTH"
   ],
   "sector_delivery_true": [
-   "NIFTY FMCG",
-   "NIFTY INFRASTRUCTURE",
-   "NIFTY CONSUMER DURABLES",
-   "NIFTY INDIA INTERNET",
+   "NIFTY INDIA TOURISM",
+   "NIFTY CORE HOUSING",
+   "NIFTY INDIA DEFENCE",
+   "NIFTY AUTO",
+   "NIFTY METAL",
+   "NIFTY PRIVATE BANK",
+   "NIFTY OIL & GAS",
    "NIFTY PHARMA",
-   "NIFTY FINANCIAL SERVICES EX-BANK",
-   "NIFTY TRANSPORTATION & LOGISTICS",
+   "NIFTY ENERGY",
+   "NIFTY IT",
+   "NIFTY INDIA INTERNET",
    "NIFTY SHARIAH 25",
-   "NIFTY PSU BANK"
+   "NIFTY CONSUMER DURABLES",
+   "NIFTY PSU BANK",
+   "NIFTY INDIA DIGITAL",
+   "NIFTY FINANCIAL SERVICES EX-BANK"
   ],
   "sector_weekly_true": [
    "NIFTY INDIA TOURISM",
@@ -210,41 +233,47 @@
   ]
  },
  "action": {
-  "NTD": "2026-12-29",
+  "NTD": "2026-12-30",
   "results_available": true,
-  "qualified": [],
+  "qualified": [
+   {
+    "symbol": "INDIGO",
+    "sector": "NIFTY INDIA TOURISM",
+    "passed": 7
+   }
+  ],
   "pending_result": [],
   "close_calls": [
    {
-    "symbol": "TITAN",
+    "symbol": "HINDALCO",
     "passed": 6
    },
    {
-    "symbol": "BAJAJFINSV",
-    "passed": 5
+    "symbol": "JSWSTEEL",
+    "passed": 6
    },
    {
-    "symbol": "ETERNAL",
-    "passed": 5
+    "symbol": "KOTAKBANK",
+    "passed": 6
    },
    {
-    "symbol": "ITC",
-    "passed": 5
+    "symbol": "TATASTEEL",
+    "passed": 6
    },
    {
-    "symbol": "LT",
-    "passed": 5
+    "symbol": "TITAN",
+    "passed": 6
    }
   ],
   "counts": {
-   "QUALIFIED": 0,
+   "QUALIFIED": 1,
    "PENDING RESULT CHECK": 0,
-   "NOT QUALIFIED": 50,
+   "NOT QUALIFIED": 49,
    "NO DATA": 0
   }
  },
  "results": {
-  "NTD": "2026-12-29",
+  "NTD": "2026-12-30",
   "on_ntd": [],
   "upcoming": [
    {
@@ -275,20 +304,26 @@
    {
     "symbol": "DRREDDY",
     "direction": "LOW",
-    "target_strike": 1250.0,
-    "status": "OK"
+    "target_strike": null,
+    "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   },
+   {
+    "symbol": "AMBUJACEM",
+    "direction": "LOW",
+    "target_strike": null,
+    "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
    },
    {
     "symbol": "BOSCHLTD",
     "direction": "LOW",
-    "target_strike": 47300.0,
-    "status": "OK"
+    "target_strike": null,
+    "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
    },
    {
-    "symbol": "YESBANK",
-    "direction": "HIGH",
-    "target_strike": 25.0,
-    "status": "OK"
+    "symbol": "VMM",
+    "direction": "LOW",
+    "target_strike": null,
+    "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
    }
   ]
  }
