@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-29 17:32",
+ "generated_ist": "2026-12-30 00:57",
  "D1": "2026-12-29",
  "universe_count": 150,
  "groups": {
@@ -33,7 +33,7 @@
    "trading_days": 247
   }
  },
- "fo_note": "F&O bhavcopy for D1 is not published yet",
+ "fo_note": "F&O bhavcopy of 2026-12-29",
  "final_list": [
   {
    "symbol": "DRREDDY",
@@ -43,7 +43,13 @@
    "monthly_high": 1408.3,
    "monthly_low": 1336.7,
    "d1_close": 1358.0,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 1360.0,
+   "strike_gap": 10.0,
+   "strike_value": 50.0,
+   "calculated_value": 1286.7,
+   "target_strike": 1250.0
   },
   {
    "symbol": "AMBUJACEM",
@@ -53,7 +59,13 @@
    "monthly_high": 405.0,
    "monthly_low": 351.05,
    "d1_close": 327.1,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 325.0,
+   "strike_gap": 5.0,
+   "strike_value": 25.0,
+   "calculated_value": 326.05,
+   "target_strike": 325.0
   },
   {
    "symbol": "BOSCHLTD",
@@ -63,7 +75,13 @@
    "monthly_high": 53600.0,
    "monthly_low": 47335.0,
    "d1_close": 2800.0,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 2800.0,
+   "strike_gap": 10.0,
+   "strike_value": 50.0,
+   "calculated_value": 47285.0,
+   "target_strike": 47250.0
   },
   {
    "symbol": "VMM",
@@ -73,7 +91,13 @@
    "monthly_high": 100.0,
    "monthly_low": 84.16,
    "d1_close": 85.5,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 85.0,
+   "strike_gap": 1.0,
+   "strike_value": 5.0,
+   "calculated_value": 79.16,
+   "target_strike": 75.0
   }
  ],
  "rows": [
