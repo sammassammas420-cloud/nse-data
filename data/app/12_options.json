@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-30 17:32",
+ "generated_ist": "2026-12-31 02:59",
  "D1": "2026-12-30",
  "universe_count": 150,
  "groups": {
@@ -33,7 +33,7 @@
    "trading_days": 247
   }
  },
- "fo_note": "F&O bhavcopy for D1 is not published yet",
+ "fo_note": "F&O bhavcopy of 2026-12-30",
  "final_list": [
   {
    "symbol": "TECHM",
@@ -43,7 +43,13 @@
    "monthly_high": 1869.4,
    "monthly_low": 897.9,
    "d1_close": 906.35,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 910.0,
+   "strike_gap": 10.0,
+   "strike_value": 50.0,
+   "calculated_value": 847.9,
+   "target_strike": 800.0
   },
   {
    "symbol": "ADANIPOWER",
@@ -53,7 +59,13 @@
    "monthly_high": 216.16,
    "monthly_low": 189.66,
    "d1_close": 181.1,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 180.0,
+   "strike_gap": 2.5,
+   "strike_value": 12.5,
+   "calculated_value": 177.16,
+   "target_strike": 175.0
   },
   {
    "symbol": "BOSCHLTD",
@@ -63,7 +75,13 @@
    "monthly_high": 53600.0,
    "monthly_low": 47335.0,
    "d1_close": 2805.0,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 2800.0,
+   "strike_gap": 10.0,
+   "strike_value": 50.0,
+   "calculated_value": 47285.0,
+   "target_strike": 47250.0
   },
   {
    "symbol": "POLYCAB",
@@ -73,7 +91,13 @@
    "monthly_high": 8277.0,
    "monthly_low": 7238.0,
    "d1_close": 6749.5,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 6700.0,
+   "strike_gap": 100.0,
+   "strike_value": 500.0,
+   "calculated_value": 6738.0,
+   "target_strike": 6500.0
   },
   {
    "symbol": "TVSMOTOR",
@@ -83,7 +107,13 @@
    "monthly_high": 4636.1,
    "monthly_low": 4171.3,
    "d1_close": 4349.0,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 4350.0,
+   "strike_gap": 50.0,
+   "strike_value": 250.0,
+   "calculated_value": 3921.3,
+   "target_strike": 3750.0
   },
   {
    "symbol": "IDEA",
@@ -93,7 +123,13 @@
    "monthly_high": 13.15,
    "monthly_low": 11.5,
    "d1_close": 9.97,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 10.0,
+   "strike_gap": 1.0,
+   "strike_value": 5.0,
+   "calculated_value": 6.5,
+   "target_strike": 5.0
   },
   {
    "symbol": "AUBANK",
@@ -103,7 +139,13 @@
    "monthly_high": 1021.95,
    "monthly_low": 867.9,
    "d1_close": 978.8,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 980.0,
+   "strike_gap": 10.0,
+   "strike_value": 50.0,
+   "calculated_value": 1071.95,
+   "target_strike": 1100.0
   },
   {
    "symbol": "AUROPHARMA",
@@ -113,7 +155,13 @@
    "monthly_high": 1859.9,
    "monthly_low": 1656.2,
    "d1_close": 1948.0,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 1940.0,
+   "strike_gap": 20.0,
+   "strike_value": 100.0,
+   "calculated_value": 1959.9,
+   "target_strike": 2000.0
   },
   {
    "symbol": "DIXON",
@@ -123,7 +171,13 @@
    "monthly_high": 13655.0,
    "monthly_low": 11057.0,
    "d1_close": 11400.0,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 11500.0,
+   "strike_gap": 250.0,
+   "strike_value": 1250.0,
+   "calculated_value": 9807.0,
+   "target_strike": 8750.0
   },
   {
    "symbol": "FORTIS",
@@ -133,7 +187,13 @@
    "monthly_high": 839.0,
    "monthly_low": 747.8,
    "d1_close": 908.55,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 910.0,
+   "strike_gap": 10.0,
+   "strike_value": 50.0,
+   "calculated_value": 889.0,
+   "target_strike": 900.0
   },
   {
    "symbol": "IDFCFIRSTB",
@@ -143,7 +203,13 @@
    "monthly_high": 88.99,
    "monthly_low": 71.9,
    "d1_close": 80.77,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 81.0,
+   "strike_gap": 1.0,
+   "strike_value": 5.0,
+   "calculated_value": 93.99,
+   "target_strike": 95.0
   },
   {
    "symbol": "INDHOTEL",
@@ -153,7 +219,13 @@
    "monthly_high": 925.75,
    "monthly_low": 817.0,
    "d1_close": 907.0,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 910.0,
+   "strike_gap": 10.0,
+   "strike_value": 50.0,
+   "calculated_value": 975.75,
+   "target_strike": 1000.0
   },
   {
    "symbol": "JSWENERGY",
@@ -163,7 +235,13 @@
    "monthly_high": 527.7,
    "monthly_low": 478.2,
    "d1_close": 477.8,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 480.0,
+   "strike_gap": 5.0,
+   "strike_value": 25.0,
+   "calculated_value": 453.2,
+   "target_strike": 450.0
   },
   {
    "symbol": "LAURUSLABS",
@@ -173,7 +251,13 @@
    "monthly_high": 2573.7,
    "monthly_low": 2190.0,
    "d1_close": 2631.3,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 2640.0,
+   "strike_gap": 20.0,
+   "strike_value": 100.0,
+   "calculated_value": 2673.7,
+   "target_strike": 2700.0
   },
   {
    "symbol": "NMDC",
@@ -183,7 +267,13 @@
    "monthly_high": 73.07,
    "monthly_low": 66.28,
    "d1_close": 62.56,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 63.0,
+   "strike_gap": 1.0,
+   "strike_value": 5.0,
+   "calculated_value": 61.28,
+   "target_strike": 60.0
   },
   {
    "symbol": "NATIONALUM",
@@ -193,7 +283,13 @@
    "monthly_high": 334.75,
    "monthly_low": 285.2,
    "d1_close": 271.45,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 270.0,
+   "strike_gap": 5.0,
+   "strike_value": 25.0,
+   "calculated_value": 260.2,
+   "target_strike": 250.0
   },
   {
    "symbol": "PHOENIXLTD",
@@ -203,7 +299,13 @@
    "monthly_high": 2331.6,
    "monthly_low": 1899.7,
    "d1_close": 2402.3,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 2400.0,
+   "strike_gap": 20.0,
+   "strike_value": 100.0,
+   "calculated_value": 2431.6,
+   "target_strike": 2500.0
   },
   {
    "symbol": "VMM",
@@ -213,7 +315,13 @@
    "monthly_high": 100.0,
    "monthly_low": 84.16,
    "d1_close": 84.1,
-   "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+   "status": "OK",
+   "expiry": "2027-01-25",
+   "atm_strike": 84.0,
+   "strike_gap": 1.0,
+   "strike_value": 5.0,
+   "calculated_value": 79.16,
+   "target_strike": 75.0
   }
  ],
  "rows": [

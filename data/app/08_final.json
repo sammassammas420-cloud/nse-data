@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-30 17:32",
+ "generated_ist": "2026-12-31 02:59",
  "D1": "2026-12-30",
  "NTD": "2026-12-31",
  "defaults": {
@@ -1506,7 +1506,7 @@
    "d1_deliv_pct": 56.19,
    "sector_d1_deliv": 5200322.0,
    "sector_d2_deliv": 5355414.0,
-   "board_meeting_date": null,
+   "board_meeting_date": "2027-01-21",
    "result_date": null,
    "conditions": {
     "1": false,

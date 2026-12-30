@@ -3,15 +3,13 @@
  "D2": "2026-12-29",
  "backfill_complete": true,
  "blocked_by_nse": false,
- "downloads_this_run": 2,
+ "downloads_this_run": 1,
  "eq_days_stored": 492,
  "eq_first_date": "2025-01-01",
  "holidays_known": 20,
- "index_days_stored": 101,
- "last_run_ist": "2026-12-30 17:31",
- "pending": [
-  "idx:2026-12-30"
- ],
+ "index_days_stored": 102,
+ "last_run_ist": "2026-12-31 02:58",
+ "pending": [],
  "rejected": {
   "eq:2025-10-22": "DATE1 '21-Oct-2025' does not match file date 2025-10-22",
   "eq:2025-11-05": "DATE1 '04-Nov-2025' does not match file date 2025-11-05",
