@@ -1,9 +1,9 @@
 {
- "generated_ist": "2026-12-31 17:32",
+ "generated_ist": "2027-01-01 00:48",
  "D1": "2026-12-31",
  "D2": "2026-12-30",
  "status": {
-  "last_run_ist": "2026-12-31 17:31",
+  "last_run_ist": "2027-01-01 00:47",
   "blocked_by_nse": false,
   "backfill_complete": true,
   "eq_days_stored": 493,
@@ -17,42 +17,42 @@
    "ok": true
   },
   "02": {
-   "generated_ist": "2026-12-31 17:31",
+   "generated_ist": "2027-01-01 00:48",
    "D1": null,
    "ok": true
   },
   "03": {
-   "generated_ist": "2026-12-31 17:31",
+   "generated_ist": "2027-01-01 00:48",
    "D1": "2026-12-31",
    "ok": true
   },
   "04": {
-   "generated_ist": "2026-12-31 17:31",
+   "generated_ist": "2027-01-01 00:48",
    "D1": "2026-12-31",
    "ok": true
   },
   "05": {
-   "generated_ist": "2026-12-31 17:31",
+   "generated_ist": "2027-01-01 00:48",
    "D1": "2026-12-31",
    "ok": true
   },
   "05b": {
-   "generated_ist": "2026-12-31 17:31",
+   "generated_ist": "2027-01-01 00:48",
    "D1": "2026-12-31",
    "ok": true
   },
   "08": {
-   "generated_ist": "2026-12-31 17:32",
+   "generated_ist": "2027-01-01 00:48",
    "D1": "2026-12-31",
    "ok": true
   },
   "11": {
-   "generated_ist": "2026-12-31 17:32",
+   "generated_ist": "2027-01-01 00:48",
    "D1": "2026-12-31",
    "ok": true
   },
   "12": {
-   "generated_ist": "2026-12-31 17:32",
+   "generated_ist": "2027-01-01 00:48",
    "D1": "2026-12-31",
    "ok": true
   }
@@ -205,11 +205,11 @@
   "on_ntd": [],
   "upcoming": [
    {
-    "symbol": "TCS",
+    "symbol": "HCLTECH",
     "date": "2027-01-12"
    },
    {
-    "symbol": "HCLTECH",
+    "symbol": "TCS",
     "date": "2027-01-12"
    },
    {
@@ -221,8 +221,8 @@
     "date": "2027-01-14"
    },
    {
-    "symbol": "ICICIBANK",
-    "date": "2027-01-16"
+    "symbol": "HDFCLIFE",
+    "date": "2027-01-15"
    }
   ]
  },
@@ -232,20 +232,20 @@
    {
     "symbol": "BOSCHLTD",
     "direction": "LOW",
-    "target_strike": null,
-    "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+    "target_strike": 47200.0,
+    "status": "OK"
    },
    {
     "symbol": "POLYCAB",
     "direction": "LOW",
-    "target_strike": null,
-    "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+    "target_strike": 6500.0,
+    "status": "OK"
    },
    {
     "symbol": "YESBANK",
     "direction": "HIGH",
-    "target_strike": null,
-    "status": "Calculation Pending: F&O bhavcopy for D1 is not published yet"
+    "target_strike": 25.0,
+    "status": "OK"
    }
   ]
  }

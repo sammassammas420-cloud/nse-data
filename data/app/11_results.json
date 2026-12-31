@@ -1,209 +1,9 @@
 {
- "generated_ist": "2026-12-31 17:32",
+ "generated_ist": "2027-01-01 00:48",
  "D1": "2026-12-31",
  "NTD": "2027-01-01",
  "results_available": true,
  "stocks": {
-  "JIOFIN": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "JSWSTEEL": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "INFY": {
-   "board_meeting_date": "2027-01-13",
-   "board_meeting_dates": [
-    "2027-01-13"
-   ],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "ICICIBANK": {
-   "board_meeting_date": "2027-01-16",
-   "board_meeting_dates": [
-    "2027-01-16"
-   ],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "TATACONSUM": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "DRREDDY": {
-   "board_meeting_date": "2027-01-21",
-   "board_meeting_dates": [
-    "2027-01-21"
-   ],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "HINDUNILVR": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "KOTAKBANK": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "MAXHEALTH": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "NTPC": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "TCS": {
-   "board_meeting_date": "2027-01-12",
-   "board_meeting_dates": [
-    "2027-01-12"
-   ],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "BHARTIARTL": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "BAJAJ-AUTO": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "ONGC": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "RELIANCE": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "HDFCBANK": {
-   "board_meeting_date": "2027-01-16",
-   "board_meeting_dates": [
-    "2027-01-16"
-   ],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "BAJAJFINSV": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "SBIN": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "ITC": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "GRASIM": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "AXISBANK": {
-   "board_meeting_date": "2027-01-16",
-   "board_meeting_dates": [
-    "2027-01-16"
-   ],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "COALINDIA": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": "2026-12-10",
-   "quarter_end": "30-SEP-2026"
-  },
-  "HINDALCO": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "M&M": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "ADANIPORTS": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "BSE": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "HDFCLIFE": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "ASIANPAINT": {
-   "board_meeting_date": "2027-01-19",
-   "board_meeting_dates": [
-    "2027-01-19"
-   ],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "LT": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "SBILIFE": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "ETERNAL": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": null,
-   "quarter_end": null
-  },
   "HCLTECH": {
    "board_meeting_date": "2027-01-12",
    "board_meeting_dates": [
@@ -220,13 +20,129 @@
    "result_date": null,
    "quarter_end": null
   },
-  "POWERGRID": {
+  "EICHERMOT": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": "2026-11-13",
+   "quarter_end": "30-SEP-2026"
+  },
+  "ETERNAL": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
   },
-  "SUNPHARMA": {
+  "ONGC": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "ITC": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "LT": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "HINDUNILVR": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "BAJAJ-AUTO": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "TATASTEEL": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "COALINDIA": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": "2026-12-10",
+   "quarter_end": "30-SEP-2026"
+  },
+  "SBILIFE": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "JIOFIN": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "TECHM": {
+   "board_meeting_date": "2027-01-14",
+   "board_meeting_dates": [
+    "2027-01-14"
+   ],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "ADANIPORTS": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "BEL": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "DRREDDY": {
+   "board_meeting_date": "2027-01-21",
+   "board_meeting_dates": [
+    "2027-01-21"
+   ],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "ASIANPAINT": {
+   "board_meeting_date": "2027-01-19",
+   "board_meeting_dates": [
+    "2027-01-19"
+   ],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "GRASIM": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "TCS": {
+   "board_meeting_date": "2027-01-12",
+   "board_meeting_dates": [
+    "2027-01-12"
+   ],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "APOLLOHOSP": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "BAJFINANCE": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
@@ -238,33 +154,19 @@
    "result_date": null,
    "quarter_end": null
   },
-  "MARUTI": {
+  "SBIN": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
   },
-  "ADANIENT": {
+  "TATACONSUM": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
   },
-  "TMPV": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": "2026-11-13",
-   "quarter_end": "30-SEP-2026"
-  },
-  "TECHM": {
-   "board_meeting_date": "2027-01-14",
-   "board_meeting_dates": [
-    "2027-01-14"
-   ],
-   "result_date": null,
-   "quarter_end": null
-  },
-  "BEL": {
+  "BHARTIARTL": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
@@ -276,33 +178,35 @@
    "result_date": null,
    "quarter_end": null
   },
-  "APOLLOHOSP": {
+  "MAXHEALTH": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
   },
-  "CIPLA": {
+  "ADANIENT": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
   },
-  "EICHERMOT": {
-   "board_meeting_date": null,
-   "board_meeting_dates": [],
-   "result_date": "2026-11-13",
-   "quarter_end": "30-SEP-2026"
-  },
-  "TATASTEEL": {
+  "M&M": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
    "result_date": null,
    "quarter_end": null
   },
-  "INDIGO": {
+  "BAJAJFINSV": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "HDFCLIFE": {
+   "board_meeting_date": "2027-01-15",
+   "board_meeting_dates": [
+    "2027-01-15"
+   ],
    "result_date": null,
    "quarter_end": null
   },
@@ -318,9 +222,109 @@
    "result_date": null,
    "quarter_end": null
   },
-  "BAJFINANCE": {
+  "RELIANCE": {
    "board_meeting_date": null,
    "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "KOTAKBANK": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "SUNPHARMA": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "POWERGRID": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "NTPC": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "HDFCBANK": {
+   "board_meeting_date": "2027-01-16",
+   "board_meeting_dates": [
+    "2027-01-16"
+   ],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "AXISBANK": {
+   "board_meeting_date": "2027-01-16",
+   "board_meeting_dates": [
+    "2027-01-16"
+   ],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "BSE": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "INFY": {
+   "board_meeting_date": "2027-01-13",
+   "board_meeting_dates": [
+    "2027-01-13"
+   ],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "JSWSTEEL": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "MARUTI": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "HINDALCO": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "ICICIBANK": {
+   "board_meeting_date": "2027-01-16",
+   "board_meeting_dates": [
+    "2027-01-16"
+   ],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "TMPV": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": "2026-11-13",
+   "quarter_end": "30-SEP-2026"
+  },
+  "INDIGO": {
+   "board_meeting_date": null,
+   "board_meeting_dates": [],
+   "result_date": null,
+   "quarter_end": null
+  },
+  "CIPLA": {
+   "board_meeting_date": "2027-01-22",
+   "board_meeting_dates": [
+    "2027-01-22"
+   ],
    "result_date": null,
    "quarter_end": null
   }
@@ -431,6 +435,51 @@
    "date": "2027-01-14",
    "purpose": "Financial Results/Other business matters",
    "detail": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
+   "is_results": true,
+   "source": "event_calendar"
+  },
+  {
+   "symbol": "HDFCLIFE",
+   "company": "HDFC Life Insurance Company Limited",
+   "date": "2027-01-15",
+   "purpose": "Board Meeting Intimation",
+   "detail": "HDFC Life Insurance Company Limited has informed the Exchange about Board Meeting to be held on 15-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+   "is_results": true,
+   "source": "board_meetings"
+  },
+  {
+   "symbol": "HDFCLIFE",
+   "company": "HDFC Life Insurance Company Limited",
+   "date": "2027-01-15",
+   "purpose": "Financial Results",
+   "detail": "To consider and approve the financial results for the period ended December 31, 2026",
+   "is_results": true,
+   "source": "board_meetings"
+  },
+  {
+   "symbol": "HDFCLIFE",
+   "company": "HDFC Life Insurance Company Limited",
+   "date": "2027-01-15",
+   "purpose": "Board Meeting Intimation",
+   "detail": "HDFC Life Insurance Company Limited has informed the Exchange about Board Meeting to be held on 15-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+   "is_results": true,
+   "source": "board_meetings"
+  },
+  {
+   "symbol": "HDFCLIFE",
+   "company": "HDFC Life Insurance Company Limited",
+   "date": "2027-01-15",
+   "purpose": "Board Meeting Intimation",
+   "detail": "HDFC Life Insurance Company Limited has informed the Exchange about Board Meeting to be held on 15-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+   "is_results": true,
+   "source": "board_meetings"
+  },
+  {
+   "symbol": "HDFCLIFE",
+   "company": "HDFC Life Insurance Company Limited",
+   "date": "2027-01-15",
+   "purpose": "Financial Results",
+   "detail": "To consider and approve the financial results for the period ended December 31, 2026",
    "is_results": true,
    "source": "event_calendar"
   },
@@ -602,6 +651,33 @@
    "date": "2027-01-21",
    "purpose": "Financial Results",
    "detail": "To consider and approve the Unaudited Standalone andConsolidated Financial Results of the Company for the quarter ending on December 31, 2026.",
+   "is_results": true,
+   "source": "event_calendar"
+  },
+  {
+   "symbol": "CIPLA",
+   "company": "Cipla Limited",
+   "date": "2027-01-22",
+   "purpose": "Board Meeting Intimation",
+   "detail": "CIPLA LIMITED has informed the Exchange about Board Meeting to be held on 22-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+   "is_results": true,
+   "source": "board_meetings"
+  },
+  {
+   "symbol": "CIPLA",
+   "company": "Cipla Limited",
+   "date": "2027-01-22",
+   "purpose": "Financial Results",
+   "detail": "To consider and approve the financial results for the period ended December 31, 2026",
+   "is_results": true,
+   "source": "board_meetings"
+  },
+  {
+   "symbol": "CIPLA",
+   "company": "Cipla Limited",
+   "date": "2027-01-22",
+   "purpose": "Financial Results",
+   "detail": "To consider and approve the financial results for the period ended December 31, 2026",
    "is_results": true,
    "source": "event_calendar"
   }
