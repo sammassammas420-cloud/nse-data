@@ -8,7 +8,7 @@
  "eq_first_date": "2025-01-01",
  "holidays_known": 39,
  "index_days_stored": 103,
- "last_run_ist": "2027-01-01 00:47",
+ "last_run_ist": "2027-01-01 01:33",
  "pending": [],
  "rejected": {
   "eq:2025-10-22": "DATE1 '21-Oct-2025' does not match file date 2025-10-22",

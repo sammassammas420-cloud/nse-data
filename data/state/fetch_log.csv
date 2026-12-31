@@ -1664,3 +1664,6 @@ time_ist,kind,url,status,bytes,note
 2027-01-01 00:47:57,warmup,https://www.nseindia.com/,403,368,
 2027-01-01 00:48:00,holiday,https://www.nseindia.com/api/holiday-master?type=trading,200,35569,
 2027-01-01 00:48:03,n50list,https://nsearchives.nseindia.com/content/indices/ind_nifty50list.csv,200,3344,
+2027-01-01 01:33:33,warmup,https://www.nseindia.com/,403,370,
+2027-01-01 01:33:36,holiday,https://www.nseindia.com/api/holiday-master?type=trading,200,35569,
+2027-01-01 01:33:38,n50list,https://nsearchives.nseindia.com/content/indices/ind_nifty50list.csv,200,3344,
