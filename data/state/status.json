@@ -1,19 +1,19 @@
 {
- "D1": "2026-12-30",
- "D2": "2026-12-29",
+ "D1": "2026-12-31",
+ "D2": "2026-12-30",
  "backfill_complete": true,
  "blocked_by_nse": false,
- "downloads_this_run": 1,
- "eq_days_stored": 492,
+ "downloads_this_run": 2,
+ "eq_days_stored": 493,
  "eq_first_date": "2025-01-01",
  "holidays_known": 20,
- "index_days_stored": 102,
- "last_run_ist": "2026-12-31 02:58",
+ "index_days_stored": 103,
+ "last_run_ist": "2026-12-31 17:31",
  "pending": [],
  "rejected": {
   "eq:2025-10-22": "DATE1 '21-Oct-2025' does not match file date 2025-10-22",
   "eq:2025-11-05": "DATE1 '04-Nov-2025' does not match file date 2025-11-05",
   "eq:2025-12-25": "DATE1 '24-Dec-2025' does not match file date 2025-12-25"
  },
- "saved_this_run": 1
+ "saved_this_run": 2
 }
