@@ -1,11 +1,11 @@
 {
- "generated_ist": "2027-01-01 01:34",
+ "generated_ist": "2027-01-01 17:32",
  "D1": "2026-12-31",
  "D2": "2026-12-30",
  "status": {
-  "last_run_ist": "2027-01-01 01:33",
-  "blocked_by_nse": false,
-  "backfill_complete": true,
+  "last_run_ist": "2027-01-01 17:31",
+  "blocked_by_nse": true,
+  "backfill_complete": false,
   "eq_days_stored": 493,
   "pending": []
  },
@@ -17,42 +17,42 @@
    "ok": true
   },
   "02": {
-   "generated_ist": "2027-01-01 01:33",
+   "generated_ist": "2027-01-01 17:31",
    "D1": null,
    "ok": true
   },
   "03": {
-   "generated_ist": "2027-01-01 01:33",
+   "generated_ist": "2027-01-01 17:31",
    "D1": "2026-12-31",
    "ok": true
   },
   "04": {
-   "generated_ist": "2027-01-01 01:33",
+   "generated_ist": "2027-01-01 17:31",
    "D1": "2026-12-31",
    "ok": true
   },
   "05": {
-   "generated_ist": "2027-01-01 01:33",
+   "generated_ist": "2027-01-01 17:31",
    "D1": "2026-12-31",
    "ok": true
   },
   "05b": {
-   "generated_ist": "2027-01-01 01:33",
+   "generated_ist": "2027-01-01 17:31",
    "D1": "2026-12-31",
    "ok": true
   },
   "08": {
-   "generated_ist": "2027-01-01 01:33",
+   "generated_ist": "2027-01-01 17:31",
    "D1": "2026-12-31",
    "ok": true
   },
   "11": {
-   "generated_ist": "2027-01-01 01:33",
+   "generated_ist": "2027-01-01 16:27",
    "D1": "2026-12-31",
    "ok": true
   },
   "12": {
-   "generated_ist": "2027-01-01 01:34",
+   "generated_ist": "2027-01-01 17:32",
    "D1": "2026-12-31",
    "ok": true
   }
@@ -232,20 +232,20 @@
    {
     "symbol": "BOSCHLTD",
     "direction": "LOW",
-    "target_strike": 47200.0,
-    "status": "OK"
+    "target_strike": null,
+    "status": "Calculation Pending: F&O bhavcopy not available (NSE refused or sent a non-zip file)"
    },
    {
     "symbol": "POLYCAB",
     "direction": "LOW",
-    "target_strike": 6500.0,
-    "status": "OK"
+    "target_strike": null,
+    "status": "Calculation Pending: F&O bhavcopy not available (NSE refused or sent a non-zip file)"
    },
    {
     "symbol": "YESBANK",
     "direction": "HIGH",
-    "target_strike": 25.0,
-    "status": "OK"
+    "target_strike": null,
+    "status": "Calculation Pending: F&O bhavcopy not available (NSE refused or sent a non-zip file)"
    }
   ]
  }
