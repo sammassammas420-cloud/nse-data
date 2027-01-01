@@ -1,8 +1,19 @@
 {
- "generated_ist": "2027-01-01 17:31",
- "D1": "2026-12-31",
+ "generated_ist": "2027-01-01 18:27",
+ "D1": "2027-01-01",
  "weeks": {
   "W1": {
+   "days": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "start": "2026-12-28",
+   "end": "2027-01-01"
+  },
+  "W2": {
    "days": [
     "2026-12-21",
     "2026-12-22",
@@ -11,17 +22,6 @@
    ],
    "start": "2026-12-21",
    "end": "2026-12-24"
-  },
-  "W2": {
-   "days": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18"
-   ],
-   "start": "2026-12-14",
-   "end": "2026-12-18"
   }
  },
  "rows": [
@@ -29,6 +29,19 @@
    "symbol": "ADANIENT",
    "company": "Adani Enterprises Ltd.",
    "w1": {
+    "peak_vol": 1365929.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 585089.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 2290.7,
+    "week_low": 2205.0,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": false,
+    "excluded": false
+   },
+   "w2": {
     "peak_vol": 77923503.0,
     "peak_vol_date": "2026-12-21",
     "peak_deliv": 45792826.0,
@@ -41,26 +54,26 @@
     "deliv_day_low_touch": true,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 1859403.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 833000.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 2518.7,
-    "week_low": 2385.8,
+   "breakout": false,
+   "reason": "NO BREAKOUT"
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "company": "Adani Ports and Special Economic Zone Ltd.",
+   "w1": {
+    "peak_vol": 2702365.0,
+    "peak_vol_date": "2026-12-28",
+    "peak_deliv": 1281654.0,
+    "peak_deliv_date": "2026-12-28",
+    "week_high": 1858.0,
+    "week_low": 1800.0,
     "vol_day_high_touch": false,
     "vol_day_low_touch": true,
     "deliv_day_high_touch": false,
     "deliv_day_low_touch": true,
     "excluded": true
    },
-   "breakout": false,
-   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
-  },
-  {
-   "symbol": "ADANIPORTS",
-   "company": "Adani Ports and Special Economic Zone Ltd.",
-   "w1": {
+   "w2": {
     "peak_vol": 2273381.0,
     "peak_vol_date": "2026-12-24",
     "peak_deliv": 1134269.0,
@@ -73,26 +86,26 @@
     "deliv_day_low_touch": true,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 3965667.0,
-    "peak_vol_date": "2026-12-14",
-    "peak_deliv": 3173521.0,
-    "peak_deliv_date": "2026-12-14",
-    "week_high": 1895.4,
-    "week_low": 1810.5,
-    "vol_day_high_touch": true,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": true,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT"
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
   {
    "symbol": "APOLLOHOSP",
    "company": "Apollo Hospitals Enterprise Ltd.",
    "w1": {
+    "peak_vol": 247040.0,
+    "peak_vol_date": "2026-12-29",
+    "peak_deliv": 122848.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 9629.0,
+    "week_low": 9373.5,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": true,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 520214.0,
     "peak_vol_date": "2026-12-21",
     "peak_deliv": 316461.0,
@@ -105,26 +118,26 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 509191.0,
-    "peak_vol_date": "2026-12-15",
-    "peak_deliv": 197688.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 9720.0,
-    "week_low": 9352.5,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": true,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
+   "reason": "NO BREAKOUT"
   },
   {
    "symbol": "ASIANPAINT",
    "company": "Asian Paints Ltd.",
    "w1": {
+    "peak_vol": 1409264.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 977589.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 2491.2,
+    "week_low": 2402.0,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": false,
+    "excluded": false
+   },
+   "w2": {
     "peak_vol": 1355622.0,
     "peak_vol_date": "2026-12-23",
     "peak_deliv": 692711.0,
@@ -137,26 +150,26 @@
     "deliv_day_low_touch": true,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 913726.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 559126.0,
-    "peak_deliv_date": "2026-12-14",
-    "week_high": 2655.0,
-    "week_low": 2512.7,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": true,
-    "deliv_day_high_touch": true,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
-   "breakout": false,
-   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
+   "breakout": true,
+   "reason": "BREAKOUT"
   },
   {
    "symbol": "AXISBANK",
    "company": "Axis Bank Ltd.",
    "w1": {
+    "peak_vol": 4546953.0,
+    "peak_vol_date": "2026-12-29",
+    "peak_deliv": 2379370.0,
+    "peak_deliv_date": "2026-12-29",
+    "week_high": 1426.8,
+    "week_low": 1374.0,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": false,
+    "excluded": false
+   },
+   "w2": {
     "peak_vol": 5184802.0,
     "peak_vol_date": "2026-12-23",
     "peak_deliv": 2826154.0,
@@ -169,19 +182,6 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 7846008.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 6070608.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 1481.0,
-    "week_low": 1405.4,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": true,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": true,
-    "excluded": true
-   },
    "breakout": false,
    "reason": "NO BREAKOUT"
   },
@@ -189,6 +189,19 @@
    "symbol": "BAJAJ-AUTO",
    "company": "Bajaj Auto Ltd.",
    "w1": {
+    "peak_vol": 569798.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 397980.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 11032.0,
+    "week_low": 10309.0,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": false,
+    "excluded": false
+   },
+   "w2": {
     "peak_vol": 259014.0,
     "peak_vol_date": "2026-12-23",
     "peak_deliv": 157580.0,
@@ -201,26 +214,26 @@
     "deliv_day_low_touch": false,
     "excluded": false
    },
-   "w2": {
-    "peak_vol": 583475.0,
-    "peak_vol_date": "2026-12-14",
-    "peak_deliv": 315189.0,
-    "peak_deliv_date": "2026-12-14",
-    "week_high": 10911.0,
-    "week_low": 10218.0,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": true,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": true,
-    "excluded": true
-   },
-   "breakout": false,
-   "reason": "NO BREAKOUT"
+   "breakout": true,
+   "reason": "BREAKOUT"
   },
   {
    "symbol": "BAJAJFINSV",
    "company": "Bajaj Finserv Ltd.",
    "w1": {
+    "peak_vol": 1480809.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 691182.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 1871.2,
+    "week_low": 1744.3,
+    "vol_day_high_touch": true,
+    "vol_day_low_touch": true,
+    "deliv_day_high_touch": true,
+    "deliv_day_low_touch": true,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 669645.0,
     "peak_vol_date": "2026-12-21",
     "peak_deliv": 349850.0,
@@ -233,26 +246,26 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 1577875.0,
-    "peak_vol_date": "2026-12-14",
-    "peak_deliv": 755362.0,
-    "peak_deliv_date": "2026-12-14",
-    "week_high": 1909.5,
-    "week_low": 1842.1,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": false,
-    "excluded": false
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT"
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
   {
    "symbol": "BAJFINANCE",
    "company": "Bajaj Finance Ltd.",
    "w1": {
+    "peak_vol": 13394283.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 9504610.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 1115.4,
+    "week_low": 1064.1,
+    "vol_day_high_touch": true,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": true,
+    "deliv_day_low_touch": false,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 4212801.0,
     "peak_vol_date": "2026-12-21",
     "peak_deliv": 2593370.0,
@@ -265,26 +278,26 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 9315018.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 6958846.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 1110.9,
-    "week_low": 1043.6,
+   "breakout": false,
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
+  },
+  {
+   "symbol": "BEL",
+   "company": "Bharat Electronics Ltd.",
+   "w1": {
+    "peak_vol": 21130986.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 14901351.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 414.0,
+    "week_low": 394.2,
     "vol_day_high_touch": false,
     "vol_day_low_touch": false,
     "deliv_day_high_touch": false,
     "deliv_day_low_touch": false,
     "excluded": false
    },
-   "breakout": false,
-   "reason": "NO BREAKOUT"
-  },
-  {
-   "symbol": "BEL",
-   "company": "Bharat Electronics Ltd.",
-   "w1": {
+   "w2": {
     "peak_vol": 18519719.0,
     "peak_vol_date": "2026-12-24",
     "peak_deliv": 8337723.0,
@@ -297,26 +310,26 @@
     "deliv_day_low_touch": true,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 11382823.0,
-    "peak_vol_date": "2026-12-14",
-    "peak_deliv": 6017675.0,
-    "peak_deliv_date": "2026-12-14",
-    "week_high": 429.6,
-    "week_low": 418.7,
-    "vol_day_high_touch": true,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": true,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
-   "breakout": false,
-   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
+   "breakout": true,
+   "reason": "BREAKOUT"
   },
   {
    "symbol": "BHARTIARTL",
    "company": "Bharti Airtel Ltd.",
    "w1": {
+    "peak_vol": 4330532.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 2799805.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 1985.9,
+    "week_low": 1929.0,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": false,
+    "excluded": false
+   },
+   "w2": {
     "peak_vol": 7227082.0,
     "peak_vol_date": "2026-12-22",
     "peak_deliv": 4711218.0,
@@ -329,19 +342,6 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 16147158.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 10991251.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 2044.5,
-    "week_low": 1984.0,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": true,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": true,
-    "excluded": true
-   },
    "breakout": false,
    "reason": "NO BREAKOUT"
   },
@@ -349,6 +349,19 @@
    "symbol": "BSE",
    "company": "BSE Ltd.",
    "w1": {
+    "peak_vol": 5953954.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 3422586.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 4262.7,
+    "week_low": 3966.0,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": true,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": true,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 4297043.0,
     "peak_vol_date": "2026-12-21",
     "peak_deliv": 1291996.0,
@@ -361,26 +374,26 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 15313332.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 5743235.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 4328.0,
-    "week_low": 3923.0,
-    "vol_day_high_touch": true,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": true,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT"
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
   {
    "symbol": "CIPLA",
    "company": "Cipla Ltd.",
    "w1": {
+    "peak_vol": 2127813.0,
+    "peak_vol_date": "2026-12-29",
+    "peak_deliv": 1303859.0,
+    "peak_deliv_date": "2026-12-29",
+    "week_high": 1547.5,
+    "week_low": 1481.9,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": false,
+    "excluded": false
+   },
+   "w2": {
     "peak_vol": 2414800.0,
     "peak_vol_date": "2026-12-23",
     "peak_deliv": 1126866.0,
@@ -393,19 +406,6 @@
     "deliv_day_low_touch": false,
     "excluded": false
    },
-   "w2": {
-    "peak_vol": 4638622.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 2555111.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 1594.9,
-    "week_low": 1498.9,
-    "vol_day_high_touch": true,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": true,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
    "breakout": false,
    "reason": "NO BREAKOUT"
   },
@@ -413,6 +413,19 @@
    "symbol": "COALINDIA",
    "company": "Coal India Ltd.",
    "w1": {
+    "peak_vol": 10760476.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 7046478.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 393.4,
+    "week_low": 376.0,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": true,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": true,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 8979537.0,
     "peak_vol_date": "2026-12-23",
     "peak_deliv": 5196145.0,
@@ -425,19 +438,6 @@
     "deliv_day_low_touch": true,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 6582288.0,
-    "peak_vol_date": "2026-12-15",
-    "peak_deliv": 3892326.0,
-    "peak_deliv_date": "2026-12-16",
-    "week_high": 391.2,
-    "week_low": 381.85,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": false,
-    "excluded": false
-   },
    "breakout": false,
    "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
@@ -445,6 +445,19 @@
    "symbol": "DRREDDY",
    "company": "Dr. Reddy's Laboratories Ltd.",
    "w1": {
+    "peak_vol": 6264059.0,
+    "peak_vol_date": "2026-12-28",
+    "peak_deliv": 3046755.0,
+    "peak_deliv_date": "2026-12-28",
+    "week_high": 1366.0,
+    "week_low": 1300.2,
+    "vol_day_high_touch": true,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": true,
+    "deliv_day_low_touch": false,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 7212540.0,
     "peak_vol_date": "2026-12-21",
     "peak_deliv": 3631956.0,
@@ -457,26 +470,26 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 2821753.0,
-    "peak_vol_date": "2026-12-14",
-    "peak_deliv": 1521789.0,
-    "peak_deliv_date": "2026-12-14",
-    "week_high": 1398.5,
-    "week_low": 1353.4,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": false,
-    "excluded": false
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
+   "reason": "NO BREAKOUT"
   },
   {
    "symbol": "EICHERMOT",
    "company": "Eicher Motors Ltd.",
    "w1": {
+    "peak_vol": 1198388.0,
+    "peak_vol_date": "2027-01-01",
+    "peak_deliv": 370339.0,
+    "peak_deliv_date": "2027-01-01",
+    "week_high": 8914.0,
+    "week_low": 8247.0,
+    "vol_day_high_touch": true,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": true,
+    "deliv_day_low_touch": false,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 454548.0,
     "peak_vol_date": "2026-12-21",
     "peak_deliv": 279316.0,
@@ -489,26 +502,26 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 535301.0,
-    "peak_vol_date": "2026-12-15",
-    "peak_deliv": 295781.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 8525.0,
-    "week_low": 8198.0,
-    "vol_day_high_touch": true,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT"
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
   {
    "symbol": "ETERNAL",
    "company": "Eternal Ltd.",
    "w1": {
+    "peak_vol": 30276079.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 19399868.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 419.5,
+    "week_low": 405.3,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": false,
+    "excluded": false
+   },
+   "w2": {
     "peak_vol": 30002480.0,
     "peak_vol_date": "2026-12-22",
     "peak_deliv": 21651965.0,
@@ -521,26 +534,26 @@
     "deliv_day_low_touch": true,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 28751484.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 19666070.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 414.0,
-    "week_low": 401.5,
-    "vol_day_high_touch": true,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": true,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
+   "reason": "NO BREAKOUT"
   },
   {
    "symbol": "GRASIM",
    "company": "Grasim Industries Ltd.",
    "w1": {
+    "peak_vol": 1510039.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 1131851.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 3176.0,
+    "week_low": 3074.4,
+    "vol_day_high_touch": true,
+    "vol_day_low_touch": true,
+    "deliv_day_high_touch": true,
+    "deliv_day_low_touch": true,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 781161.0,
     "peak_vol_date": "2026-12-23",
     "peak_deliv": 456657.0,
@@ -553,26 +566,26 @@
     "deliv_day_low_touch": false,
     "excluded": false
    },
-   "w2": {
-    "peak_vol": 736185.0,
-    "peak_vol_date": "2026-12-14",
-    "peak_deliv": 451147.0,
-    "peak_deliv_date": "2026-12-14",
-    "week_high": 3187.0,
-    "week_low": 3078.0,
-    "vol_day_high_touch": true,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": true,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
-   "breakout": true,
-   "reason": "BREAKOUT"
+   "breakout": false,
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
   {
    "symbol": "HCLTECH",
    "company": "HCL Technologies Ltd.",
    "w1": {
+    "peak_vol": 1977567.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 1143303.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 1434.5,
+    "week_low": 1384.6,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": false,
+    "excluded": false
+   },
+   "w2": {
     "peak_vol": 2083969.0,
     "peak_vol_date": "2026-12-22",
     "peak_deliv": 997427.0,
@@ -585,19 +598,6 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 3841684.0,
-    "peak_vol_date": "2026-12-16",
-    "peak_deliv": 1763318.0,
-    "peak_deliv_date": "2026-12-16",
-    "week_high": 1562.0,
-    "week_low": 1412.1,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": false,
-    "excluded": false
-   },
    "breakout": false,
    "reason": "NO BREAKOUT"
   },
@@ -605,6 +605,19 @@
    "symbol": "HDFCBANK",
    "company": "HDFC Bank Ltd.",
    "w1": {
+    "peak_vol": 23825125.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 15851589.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 862.8,
+    "week_low": 830.9,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": true,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": true,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 21189048.0,
     "peak_vol_date": "2026-12-22",
     "peak_deliv": 12620983.0,
@@ -617,26 +630,26 @@
     "deliv_day_low_touch": false,
     "excluded": false
    },
-   "w2": {
-    "peak_vol": 32269342.0,
-    "peak_vol_date": "2026-12-15",
-    "peak_deliv": 15291456.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 886.3,
-    "week_low": 858.0,
-    "vol_day_high_touch": true,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT"
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
   {
    "symbol": "HDFCLIFE",
    "company": "HDFC Life Insurance Company Ltd.",
    "w1": {
+    "peak_vol": 1804738.0,
+    "peak_vol_date": "2026-12-31",
+    "peak_deliv": 1001204.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 596.0,
+    "week_low": 568.8,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": true,
+    "deliv_day_low_touch": false,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 1540546.0,
     "peak_vol_date": "2026-12-21",
     "peak_deliv": 752163.0,
@@ -649,26 +662,26 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 4465701.0,
-    "peak_vol_date": "2026-12-15",
-    "peak_deliv": 2144987.0,
-    "peak_deliv_date": "2026-12-15",
-    "week_high": 616.7,
-    "week_low": 591.35,
-    "vol_day_high_touch": true,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": true,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT"
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
   {
    "symbol": "HINDALCO",
    "company": "Hindalco Industries Ltd.",
    "w1": {
+    "peak_vol": 10277233.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 7515523.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 920.9,
+    "week_low": 873.35,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": true,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": true,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 4244792.0,
     "peak_vol_date": "2026-12-21",
     "peak_deliv": 2392738.0,
@@ -681,26 +694,26 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 9269925.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 6031158.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 939.95,
-    "week_low": 909.0,
-    "vol_day_high_touch": true,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": true,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT"
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
   {
    "symbol": "HINDUNILVR",
    "company": "Hindustan Unilever Ltd.",
    "w1": {
+    "peak_vol": 1475036.0,
+    "peak_vol_date": "2026-12-29",
+    "peak_deliv": 903796.0,
+    "peak_deliv_date": "2026-12-29",
+    "week_high": 2166.6,
+    "week_low": 2101.1,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": false,
+    "excluded": false
+   },
+   "w2": {
     "peak_vol": 1073395.0,
     "peak_vol_date": "2026-12-24",
     "peak_deliv": 615749.0,
@@ -713,26 +726,26 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 1456741.0,
-    "peak_vol_date": "2026-12-15",
-    "peak_deliv": 884143.0,
-    "peak_deliv_date": "2026-12-15",
-    "week_high": 2227.6,
-    "week_low": 2133.0,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": false,
-    "excluded": false
-   },
-   "breakout": false,
-   "reason": "NO BREAKOUT"
+   "breakout": true,
+   "reason": "BREAKOUT"
   },
   {
    "symbol": "ICICIBANK",
    "company": "ICICI Bank Ltd.",
    "w1": {
+    "peak_vol": 10380805.0,
+    "peak_vol_date": "2026-12-31",
+    "peak_deliv": 6668389.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 1659.0,
+    "week_low": 1612.0,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": true,
+    "deliv_day_low_touch": true,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 9565469.0,
     "peak_vol_date": "2026-12-22",
     "peak_deliv": 6384831.0,
@@ -745,26 +758,26 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 13580607.0,
-    "peak_vol_date": "2026-12-15",
-    "peak_deliv": 6239121.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 1683.0,
-    "week_low": 1630.1,
-    "vol_day_high_touch": true,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT"
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
   {
    "symbol": "INDIGO",
    "company": "InterGlobe Aviation Ltd.",
    "w1": {
+    "peak_vol": 1135573.0,
+    "peak_vol_date": "2026-12-29",
+    "peak_deliv": 601468.0,
+    "peak_deliv_date": "2026-12-29",
+    "week_high": 5444.5,
+    "week_low": 5257.0,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": false,
+    "excluded": false
+   },
+   "w2": {
     "peak_vol": 2299615.0,
     "peak_vol_date": "2026-12-23",
     "peak_deliv": 1430344.0,
@@ -777,45 +790,32 @@
     "deliv_day_low_touch": false,
     "excluded": false
    },
-   "w2": {
-    "peak_vol": 1900210.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 771132.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 5822.0,
-    "week_low": 5454.0,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": true,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": true,
-    "excluded": true
-   },
-   "breakout": true,
-   "reason": "BREAKOUT"
+   "breakout": false,
+   "reason": "NO BREAKOUT"
   },
   {
    "symbol": "INFY",
    "company": "Infosys Ltd.",
    "w1": {
+    "peak_vol": 6842095.0,
+    "peak_vol_date": "2026-12-31",
+    "peak_deliv": 4413227.0,
+    "peak_deliv_date": "2026-12-31",
+    "week_high": 1104.0,
+    "week_low": 1072.5,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": false,
+    "excluded": false
+   },
+   "w2": {
     "peak_vol": 7179112.0,
     "peak_vol_date": "2026-12-22",
     "peak_deliv": 3539843.0,
     "peak_deliv_date": "2026-12-22",
     "week_high": 1132.9,
     "week_low": 1079.0,
-    "vol_day_high_touch": true,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": true,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
-   "w2": {
-    "peak_vol": 13591758.0,
-    "peak_vol_date": "2026-12-14",
-    "peak_deliv": 8346366.0,
-    "peak_deliv_date": "2026-12-14",
-    "week_high": 1205.7,
-    "week_low": 1087.8,
     "vol_day_high_touch": true,
     "vol_day_low_touch": false,
     "deliv_day_high_touch": true,
@@ -829,6 +829,19 @@
    "symbol": "ITC",
    "company": "ITC Ltd.",
    "w1": {
+    "peak_vol": 30423744.0,
+    "peak_vol_date": "2026-12-28",
+    "peak_deliv": 23186304.0,
+    "peak_deliv_date": "2026-12-28",
+    "week_high": 301.6,
+    "week_low": 293.1,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": false,
+    "excluded": false
+   },
+   "w2": {
     "peak_vol": 13117553.0,
     "peak_vol_date": "2026-12-24",
     "peak_deliv": 7108272.0,
@@ -841,26 +854,26 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 22828162.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 16110662.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 306.6,
-    "week_low": 292.2,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": false,
-    "excluded": false
-   },
-   "breakout": false,
-   "reason": "NO BREAKOUT"
+   "breakout": true,
+   "reason": "BREAKOUT"
   },
   {
    "symbol": "JIOFIN",
    "company": "Jio Financial Services Ltd.",
    "w1": {
+    "peak_vol": 25530900.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 12382882.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 204.85,
+    "week_low": 194.3,
+    "vol_day_high_touch": true,
+    "vol_day_low_touch": true,
+    "deliv_day_high_touch": true,
+    "deliv_day_low_touch": true,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 20590515.0,
     "peak_vol_date": "2026-12-22",
     "peak_deliv": 9592252.0,
@@ -873,19 +886,6 @@
     "deliv_day_low_touch": true,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 14487062.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 9467624.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 215.24,
-    "week_low": 208.5,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": false,
-    "excluded": false
-   },
    "breakout": false,
    "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
@@ -893,6 +893,19 @@
    "symbol": "JSWSTEEL",
    "company": "JSW Steel Ltd.",
    "w1": {
+    "peak_vol": 1404814.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 808532.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 1326.9,
+    "week_low": 1286.8,
+    "vol_day_high_touch": true,
+    "vol_day_low_touch": true,
+    "deliv_day_high_touch": true,
+    "deliv_day_low_touch": true,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 994828.0,
     "peak_vol_date": "2026-12-22",
     "peak_deliv": 458609.0,
@@ -905,26 +918,26 @@
     "deliv_day_low_touch": true,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 2112607.0,
-    "peak_vol_date": "2026-12-16",
-    "peak_deliv": 1036649.0,
-    "peak_deliv_date": "2026-12-16",
-    "week_high": 1328.0,
-    "week_low": 1295.1,
-    "vol_day_high_touch": true,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": true,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT"
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
   {
    "symbol": "KOTAKBANK",
    "company": "Kotak Mahindra Bank Ltd.",
    "w1": {
+    "peak_vol": 24344069.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 17528626.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 525.2,
+    "week_low": 506.3,
+    "vol_day_high_touch": true,
+    "vol_day_low_touch": true,
+    "deliv_day_high_touch": true,
+    "deliv_day_low_touch": true,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 18125635.0,
     "peak_vol_date": "2026-12-23",
     "peak_deliv": 13431567.0,
@@ -937,45 +950,32 @@
     "deliv_day_low_touch": false,
     "excluded": false
    },
-   "w2": {
-    "peak_vol": 14747300.0,
-    "peak_vol_date": "2026-12-16",
-    "peak_deliv": 8733048.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 527.5,
-    "week_low": 512.9,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": true,
-    "deliv_day_high_touch": true,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
-   "breakout": true,
-   "reason": "BREAKOUT"
+   "breakout": false,
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
   {
    "symbol": "LT",
    "company": "Larsen & Toubro Ltd.",
    "w1": {
+    "peak_vol": 1467861.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 844466.0,
+    "peak_deliv_date": "2026-12-28",
+    "week_high": 4252.9,
+    "week_low": 4136.0,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": true,
+    "deliv_day_low_touch": false,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 1555377.0,
     "peak_vol_date": "2026-12-22",
     "peak_deliv": 992091.0,
     "peak_deliv_date": "2026-12-22",
     "week_high": 4363.7,
     "week_low": 4207.5,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": false,
-    "excluded": false
-   },
-   "w2": {
-    "peak_vol": 3856181.0,
-    "peak_vol_date": "2026-12-16",
-    "peak_deliv": 2152474.0,
-    "peak_deliv_date": "2026-12-16",
-    "week_high": 4358.5,
-    "week_low": 4151.4,
     "vol_day_high_touch": false,
     "vol_day_low_touch": false,
     "deliv_day_high_touch": false,
@@ -989,6 +989,19 @@
    "symbol": "M&M",
    "company": "Mahindra & Mahindra Ltd.",
    "w1": {
+    "peak_vol": 1749806.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 1104449.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 3531.1,
+    "week_low": 3350.0,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": false,
+    "excluded": false
+   },
+   "w2": {
     "peak_vol": 1581139.0,
     "peak_vol_date": "2026-12-24",
     "peak_deliv": 834925.0,
@@ -1001,26 +1014,26 @@
     "deliv_day_low_touch": false,
     "excluded": false
    },
-   "w2": {
-    "peak_vol": 2482065.0,
-    "peak_vol_date": "2026-12-15",
-    "peak_deliv": 1449776.0,
-    "peak_deliv_date": "2026-12-15",
-    "week_high": 3542.0,
-    "week_low": 3405.0,
+   "breakout": true,
+   "reason": "BREAKOUT"
+  },
+  {
+   "symbol": "MARUTI",
+   "company": "Maruti Suzuki India Ltd.",
+   "w1": {
+    "peak_vol": 438777.0,
+    "peak_vol_date": "2027-01-01",
+    "peak_deliv": 256699.0,
+    "peak_deliv_date": "2026-12-29",
+    "week_high": 13313.0,
+    "week_low": 12699.0,
     "vol_day_high_touch": false,
     "vol_day_low_touch": false,
     "deliv_day_high_touch": false,
     "deliv_day_low_touch": false,
     "excluded": false
    },
-   "breakout": false,
-   "reason": "NO BREAKOUT"
-  },
-  {
-   "symbol": "MARUTI",
-   "company": "Maruti Suzuki India Ltd.",
-   "w1": {
+   "w2": {
     "peak_vol": 506527.0,
     "peak_vol_date": "2026-12-23",
     "peak_deliv": 265986.0,
@@ -1033,19 +1046,6 @@
     "deliv_day_low_touch": false,
     "excluded": false
    },
-   "w2": {
-    "peak_vol": 505528.0,
-    "peak_vol_date": "2026-12-15",
-    "peak_deliv": 273568.0,
-    "peak_deliv_date": "2026-12-15",
-    "week_high": 13848.0,
-    "week_low": 13271.0,
-    "vol_day_high_touch": true,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": true,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
    "breakout": false,
    "reason": "NO BREAKOUT"
   },
@@ -1053,6 +1053,19 @@
    "symbol": "MAXHEALTH",
    "company": "Max Healthcare Institute Ltd.",
    "w1": {
+    "peak_vol": 2825076.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 1615018.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 1120.4,
+    "week_low": 1085.2,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": false,
+    "excluded": false
+   },
+   "w2": {
     "peak_vol": 3035480.0,
     "peak_vol_date": "2026-12-23",
     "peak_deliv": 1880558.0,
@@ -1065,26 +1078,26 @@
     "deliv_day_low_touch": false,
     "excluded": false
    },
-   "w2": {
-    "peak_vol": 2462528.0,
-    "peak_vol_date": "2026-12-16",
-    "peak_deliv": 1216567.0,
-    "peak_deliv_date": "2026-12-17",
-    "week_high": 1142.9,
-    "week_low": 1081.6,
+   "breakout": false,
+   "reason": "NO BREAKOUT"
+  },
+  {
+   "symbol": "NESTLEIND",
+   "company": "Nestle India Ltd.",
+   "w1": {
+    "peak_vol": 1273694.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 809161.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 1311.0,
+    "week_low": 1274.0,
     "vol_day_high_touch": false,
     "vol_day_low_touch": false,
     "deliv_day_high_touch": false,
     "deliv_day_low_touch": false,
     "excluded": false
    },
-   "breakout": true,
-   "reason": "BREAKOUT"
-  },
-  {
-   "symbol": "NESTLEIND",
-   "company": "Nestle India Ltd.",
-   "w1": {
+   "w2": {
     "peak_vol": 1133670.0,
     "peak_vol_date": "2026-12-24",
     "peak_deliv": 569541.0,
@@ -1097,26 +1110,26 @@
     "deliv_day_low_touch": true,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 1744475.0,
-    "peak_vol_date": "2026-12-16",
-    "peak_deliv": 939658.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 1331.0,
-    "week_low": 1275.5,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": true,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
-   "breakout": false,
-   "reason": "NO BREAKOUT"
+   "breakout": true,
+   "reason": "BREAKOUT"
   },
   {
    "symbol": "NTPC",
    "company": "NTPC Ltd.",
    "w1": {
+    "peak_vol": 15901200.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 12023334.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 320.6,
+    "week_low": 310.0,
+    "vol_day_high_touch": true,
+    "vol_day_low_touch": true,
+    "deliv_day_high_touch": true,
+    "deliv_day_low_touch": true,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 10355374.0,
     "peak_vol_date": "2026-12-22",
     "peak_deliv": 6289594.0,
@@ -1129,26 +1142,26 @@
     "deliv_day_low_touch": true,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 9380425.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 6399700.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 322.7,
-    "week_low": 315.55,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": false,
-    "excluded": false
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT"
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
   {
    "symbol": "ONGC",
    "company": "Oil & Natural Gas Corporation Ltd.",
    "w1": {
+    "peak_vol": 9272268.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 6898668.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 219.55,
+    "week_low": 212.9,
+    "vol_day_high_touch": true,
+    "vol_day_low_touch": true,
+    "deliv_day_high_touch": true,
+    "deliv_day_low_touch": true,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 6747412.0,
     "peak_vol_date": "2026-12-21",
     "peak_deliv": 4282948.0,
@@ -1161,26 +1174,26 @@
     "deliv_day_low_touch": false,
     "excluded": false
    },
-   "w2": {
-    "peak_vol": 9283921.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 5720835.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 220.42,
-    "week_low": 214.18,
+   "breakout": false,
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
+  },
+  {
+   "symbol": "POWERGRID",
+   "company": "Power Grid Corporation of India Ltd.",
+   "w1": {
+    "peak_vol": 14077268.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 9297339.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 275.25,
+    "week_low": 263.55,
     "vol_day_high_touch": false,
     "vol_day_low_touch": false,
     "deliv_day_high_touch": false,
     "deliv_day_low_touch": false,
     "excluded": false
    },
-   "breakout": false,
-   "reason": "NO BREAKOUT"
-  },
-  {
-   "symbol": "POWERGRID",
-   "company": "Power Grid Corporation of India Ltd.",
-   "w1": {
+   "w2": {
     "peak_vol": 6568326.0,
     "peak_vol_date": "2026-12-23",
     "peak_deliv": 3569367.0,
@@ -1193,26 +1206,26 @@
     "deliv_day_low_touch": false,
     "excluded": false
    },
-   "w2": {
-    "peak_vol": 14447467.0,
-    "peak_vol_date": "2026-12-15",
-    "peak_deliv": 9384766.0,
-    "peak_deliv_date": "2026-12-15",
-    "week_high": 269.05,
-    "week_low": 261.4,
+   "breakout": true,
+   "reason": "BREAKOUT"
+  },
+  {
+   "symbol": "RELIANCE",
+   "company": "Reliance Industries Ltd.",
+   "w1": {
+    "peak_vol": 20770317.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 13144859.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 1237.7,
+    "week_low": 1201.0,
     "vol_day_high_touch": false,
     "vol_day_low_touch": true,
     "deliv_day_high_touch": false,
     "deliv_day_low_touch": true,
     "excluded": true
    },
-   "breakout": false,
-   "reason": "NO BREAKOUT"
-  },
-  {
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Ltd.",
-   "w1": {
+   "w2": {
     "peak_vol": 11049162.0,
     "peak_vol_date": "2026-12-21",
     "peak_deliv": 7144896.0,
@@ -1225,26 +1238,26 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 18112153.0,
-    "peak_vol_date": "2026-12-17",
-    "peak_deliv": 8375506.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 1294.1,
-    "week_low": 1227.3,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": true,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT"
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
   {
    "symbol": "SBILIFE",
    "company": "SBI Life Insurance Company Ltd.",
    "w1": {
+    "peak_vol": 829197.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 396380.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 1764.4,
+    "week_low": 1669.2,
+    "vol_day_high_touch": true,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": true,
+    "deliv_day_low_touch": false,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 857224.0,
     "peak_vol_date": "2026-12-22",
     "peak_deliv": 415338.0,
@@ -1257,19 +1270,6 @@
     "deliv_day_low_touch": false,
     "excluded": false
    },
-   "w2": {
-    "peak_vol": 1122992.0,
-    "peak_vol_date": "2026-12-17",
-    "peak_deliv": 575784.0,
-    "peak_deliv_date": "2026-12-17",
-    "week_high": 1839.5,
-    "week_low": 1768.2,
-    "vol_day_high_touch": true,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": true,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
    "breakout": false,
    "reason": "NO BREAKOUT"
   },
@@ -1277,6 +1277,19 @@
    "symbol": "SBIN",
    "company": "State Bank of India",
    "w1": {
+    "peak_vol": 6920159.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 4059914.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 1102.4,
+    "week_low": 1066.3,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": false,
+    "excluded": false
+   },
+   "w2": {
     "peak_vol": 11574852.0,
     "peak_vol_date": "2026-12-22",
     "peak_deliv": 6434532.0,
@@ -1289,19 +1302,6 @@
     "deliv_day_low_touch": true,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 21721125.0,
-    "peak_vol_date": "2026-12-16",
-    "peak_deliv": 13302301.0,
-    "peak_deliv_date": "2026-12-16",
-    "week_high": 1137.7,
-    "week_low": 1070.7,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": false,
-    "excluded": false
-   },
    "breakout": false,
    "reason": "NO BREAKOUT"
   },
@@ -1309,6 +1309,19 @@
    "symbol": "SHRIRAMFIN",
    "company": "Shriram Finance Ltd.",
    "w1": {
+    "peak_vol": 10262354.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 7225861.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 876.1,
+    "week_low": 818.0,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": true,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": true,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 9569190.0,
     "peak_vol_date": "2026-12-21",
     "peak_deliv": 5631837.0,
@@ -1321,26 +1334,26 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 56655764.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 43860898.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 914.45,
-    "week_low": 858.0,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": true,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": true,
-    "excluded": true
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT"
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
   {
    "symbol": "SUNPHARMA",
    "company": "Sun Pharmaceutical Industries Ltd.",
    "w1": {
+    "peak_vol": 4270122.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 3177321.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 2206.2,
+    "week_low": 2109.0,
+    "vol_day_high_touch": true,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": true,
+    "deliv_day_low_touch": false,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 3357118.0,
     "peak_vol_date": "2026-12-21",
     "peak_deliv": 2047461.0,
@@ -1353,26 +1366,26 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 8564430.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 5042611.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 2176.0,
-    "week_low": 1949.0,
-    "vol_day_high_touch": true,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": true,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT"
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
   {
    "symbol": "TATACONSUM",
    "company": "Tata Consumer Products Ltd.",
    "w1": {
+    "peak_vol": 4258752.0,
+    "peak_vol_date": "2026-12-29",
+    "peak_deliv": 2388813.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 1140.0,
+    "week_low": 1057.2,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": true,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 1089933.0,
     "peak_vol_date": "2026-12-23",
     "peak_deliv": 640230.0,
@@ -1385,26 +1398,26 @@
     "deliv_day_low_touch": false,
     "excluded": false
    },
-   "w2": {
-    "peak_vol": 1292819.0,
-    "peak_vol_date": "2026-12-15",
-    "peak_deliv": 854968.0,
-    "peak_deliv_date": "2026-12-15",
-    "week_high": 1169.7,
-    "week_low": 1139.2,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": false,
-    "excluded": false
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT"
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
   {
    "symbol": "TATASTEEL",
    "company": "Tata Steel Ltd.",
    "w1": {
+    "peak_vol": 37506533.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 22214480.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 159.98,
+    "week_low": 152.22,
+    "vol_day_high_touch": true,
+    "vol_day_low_touch": true,
+    "deliv_day_high_touch": true,
+    "deliv_day_low_touch": true,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 14462965.0,
     "peak_vol_date": "2026-12-21",
     "peak_deliv": 7453838.0,
@@ -1417,26 +1430,26 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 27354668.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 18446493.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 163.39,
-    "week_low": 159.75,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": false,
-    "excluded": false
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT"
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
   {
    "symbol": "TCS",
    "company": "Tata Consultancy Services Ltd.",
    "w1": {
+    "peak_vol": 2253976.0,
+    "peak_vol_date": "2026-12-29",
+    "peak_deliv": 1274861.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 2519.9,
+    "week_low": 2432.4,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": true,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 3171974.0,
     "peak_vol_date": "2026-12-21",
     "peak_deliv": 1457747.0,
@@ -1449,19 +1462,6 @@
     "deliv_day_low_touch": false,
     "excluded": false
    },
-   "w2": {
-    "peak_vol": 4418554.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 2589623.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 2671.8,
-    "week_low": 2468.3,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": true,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": true,
-    "excluded": true
-   },
    "breakout": false,
    "reason": "NO BREAKOUT"
   },
@@ -1469,6 +1469,19 @@
    "symbol": "TECHM",
    "company": "Tech Mahindra Ltd.",
    "w1": {
+    "peak_vol": 9210503.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 5951065.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 921.9,
+    "week_low": 884.2,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": false,
+    "excluded": false
+   },
+   "w2": {
     "peak_vol": 4369800.0,
     "peak_vol_date": "2026-12-24",
     "peak_deliv": 1817868.0,
@@ -1481,26 +1494,26 @@
     "deliv_day_low_touch": true,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 8358841.0,
-    "peak_vol_date": "2026-12-15",
-    "peak_deliv": 3828580.0,
-    "peak_deliv_date": "2026-12-15",
-    "week_high": 978.9,
-    "week_low": 917.0,
+   "breakout": true,
+   "reason": "BREAKOUT"
+  },
+  {
+   "symbol": "TITAN",
+   "company": "Titan Company Ltd.",
+   "w1": {
+    "peak_vol": 805286.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 472826.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 4819.0,
+    "week_low": 4641.2,
     "vol_day_high_touch": true,
     "vol_day_low_touch": false,
     "deliv_day_high_touch": true,
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "breakout": false,
-   "reason": "NO BREAKOUT"
-  },
-  {
-   "symbol": "TITAN",
-   "company": "Titan Company Ltd.",
-   "w1": {
+   "w2": {
     "peak_vol": 1329565.0,
     "peak_vol_date": "2026-12-22",
     "peak_deliv": 721046.0,
@@ -1513,19 +1526,6 @@
     "deliv_day_low_touch": false,
     "excluded": false
    },
-   "w2": {
-    "peak_vol": 1025539.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 733071.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 4841.8,
-    "week_low": 4662.6,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": true,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": true,
-    "excluded": true
-   },
    "breakout": false,
    "reason": "NO BREAKOUT"
   },
@@ -1533,6 +1533,19 @@
    "symbol": "TMPV",
    "company": "Tata Motors Passenger Vehicles Ltd.",
    "w1": {
+    "peak_vol": 10365380.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 5517067.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 250.65,
+    "week_low": 240.95,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": true,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": true,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 9137004.0,
     "peak_vol_date": "2026-12-21",
     "peak_deliv": 4792302.0,
@@ -1545,26 +1558,26 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 13094310.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 7708562.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 268.5,
-    "week_low": 252.1,
-    "vol_day_high_touch": false,
-    "vol_day_low_touch": true,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": true,
-    "excluded": true
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT"
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   },
   {
    "symbol": "TRENT",
    "company": "Trent Ltd.",
    "w1": {
+    "peak_vol": 1840497.0,
+    "peak_vol_date": "2026-12-30",
+    "peak_deliv": 790562.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 3451.1,
+    "week_low": 3183.2,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": false,
+    "deliv_day_high_touch": false,
+    "deliv_day_low_touch": false,
+    "excluded": false
+   },
+   "w2": {
     "peak_vol": 1405555.0,
     "peak_vol_date": "2026-12-21",
     "peak_deliv": 650441.0,
@@ -1577,26 +1590,26 @@
     "deliv_day_low_touch": true,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 11116751.0,
-    "peak_vol_date": "2026-12-18",
-    "peak_deliv": 9941092.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 3286.3,
-    "week_low": 3104.5,
-    "vol_day_high_touch": true,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": true,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
-   "breakout": false,
-   "reason": "NO BREAKOUT"
+   "breakout": true,
+   "reason": "BREAKOUT"
   },
   {
    "symbol": "ULTRACEMCO",
    "company": "UltraTech Cement Ltd.",
    "w1": {
+    "peak_vol": 391159.0,
+    "peak_vol_date": "2026-12-31",
+    "peak_deliv": 232363.0,
+    "peak_deliv_date": "2026-12-30",
+    "week_high": 11995.0,
+    "week_low": 11411.0,
+    "vol_day_high_touch": false,
+    "vol_day_low_touch": true,
+    "deliv_day_high_touch": true,
+    "deliv_day_low_touch": false,
+    "excluded": true
+   },
+   "w2": {
     "peak_vol": 278991.0,
     "peak_vol_date": "2026-12-21",
     "peak_deliv": 151128.0,
@@ -1609,21 +1622,8 @@
     "deliv_day_low_touch": false,
     "excluded": true
    },
-   "w2": {
-    "peak_vol": 314660.0,
-    "peak_vol_date": "2026-12-15",
-    "peak_deliv": 190754.0,
-    "peak_deliv_date": "2026-12-18",
-    "week_high": 12409.0,
-    "week_low": 11900.0,
-    "vol_day_high_touch": true,
-    "vol_day_low_touch": false,
-    "deliv_day_high_touch": false,
-    "deliv_day_low_touch": false,
-    "excluded": true
-   },
    "breakout": false,
-   "reason": "NO BREAKOUT"
+   "reason": "NO BREAKOUT – WEEKLY HIGH/LOW EXCLUSION"
   }
  ]
 }

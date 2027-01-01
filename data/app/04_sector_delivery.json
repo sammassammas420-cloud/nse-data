@@ -1,248 +1,28 @@
 {
- "generated_ist": "2027-01-01 17:31",
- "D1": "2026-12-31",
- "D2": "2026-12-30",
+ "generated_ist": "2027-01-01 18:27",
+ "D1": "2027-01-01",
+ "D2": "2026-12-31",
  "defaults": {
   "minRatio": 1.0
  },
  "rows": [
   {
-   "sector_index": "NIFTY TRANSPORTATION & LOGISTICS",
+   "sector_index": "NIFTY SHARIAH 25",
    "sector_group": "THEMATIC",
    "n_stocks": 1,
    "n_used": 1,
-   "d1_deliv": 830547.0,
-   "d2_deliv": 475120.0,
-   "ratio": 1.7481,
+   "d1_deliv": 669836.0,
+   "d2_deliv": 504715.0,
+   "ratio": 1.3272,
    "breakout": true,
    "single_stock": true,
    "partial": false,
    "missing": [],
    "members": [
     {
-     "symbol": "ADANIPORTS",
-     "d1_deliv": 830547.0,
-     "d2_deliv": 475120.0
-    }
-   ]
-  },
-  {
-   "sector_index": "NIFTY PHARMA",
-   "sector_group": "SECTORAL",
-   "n_stocks": 3,
-   "n_used": 3,
-   "d1_deliv": 3986618.0,
-   "d2_deliv": 5200322.0,
-   "ratio": 0.7666,
-   "breakout": false,
-   "single_stock": false,
-   "partial": false,
-   "missing": [],
-   "members": [
-    {
-     "symbol": "CIPLA",
-     "d1_deliv": 693735.0,
-     "d2_deliv": 1125847.0
-    },
-    {
-     "symbol": "DRREDDY",
-     "d1_deliv": 1837366.0,
-     "d2_deliv": 897154.0
-    },
-    {
-     "symbol": "SUNPHARMA",
-     "d1_deliv": 1455517.0,
-     "d2_deliv": 3177321.0
-    }
-   ]
-  },
-  {
-   "sector_index": "NIFTY PSU BANK",
-   "sector_group": "SECTORAL",
-   "n_stocks": 1,
-   "n_used": 1,
-   "d1_deliv": 3026262.0,
-   "d2_deliv": 4059914.0,
-   "ratio": 0.7454,
-   "breakout": false,
-   "single_stock": true,
-   "partial": false,
-   "missing": [],
-   "members": [
-    {
-     "symbol": "SBIN",
-     "d1_deliv": 3026262.0,
-     "d2_deliv": 4059914.0
-    }
-   ]
-  },
-  {
-   "sector_index": "NIFTY INDIA TOURISM",
-   "sector_group": "THEMATIC",
-   "n_stocks": 1,
-   "n_used": 1,
-   "d1_deliv": 276998.0,
-   "d2_deliv": 395751.0,
-   "ratio": 0.6999,
-   "breakout": false,
-   "single_stock": true,
-   "partial": false,
-   "missing": [],
-   "members": [
-    {
-     "symbol": "INDIGO",
-     "d1_deliv": 276998.0,
-     "d2_deliv": 395751.0
-    }
-   ]
-  },
-  {
-   "sector_index": "NIFTY IT",
-   "sector_group": "SECTORAL",
-   "n_stocks": 4,
-   "n_used": 4,
-   "d1_deliv": 7449603.0,
-   "d2_deliv": 10863272.0,
-   "ratio": 0.6858,
-   "breakout": false,
-   "single_stock": false,
-   "partial": false,
-   "missing": [],
-   "members": [
-    {
-     "symbol": "HCLTECH",
-     "d1_deliv": 1072885.0,
-     "d2_deliv": 1143303.0
-    },
-    {
-     "symbol": "INFY",
-     "d1_deliv": 4413227.0,
-     "d2_deliv": 2494043.0
-    },
-    {
-     "symbol": "TCS",
-     "d1_deliv": 749202.0,
-     "d2_deliv": 1274861.0
-    },
-    {
-     "symbol": "TECHM",
-     "d1_deliv": 1214289.0,
-     "d2_deliv": 5951065.0
-    }
-   ]
-  },
-  {
-   "sector_index": "NIFTY AUTO",
-   "sector_group": "SECTORAL",
-   "n_stocks": 5,
-   "n_used": 5,
-   "d1_deliv": 4889550.0,
-   "d2_deliv": 7357922.0,
-   "ratio": 0.6645,
-   "breakout": false,
-   "single_stock": false,
-   "partial": false,
-   "missing": [],
-   "members": [
-    {
-     "symbol": "BAJAJ-AUTO",
-     "d1_deliv": 326675.0,
-     "d2_deliv": 397980.0
-    },
-    {
-     "symbol": "EICHERMOT",
-     "d1_deliv": 200532.0,
-     "d2_deliv": 179647.0
-    },
-    {
-     "symbol": "M&M",
-     "d1_deliv": 678522.0,
-     "d2_deliv": 1104449.0
-    },
-    {
-     "symbol": "MARUTI",
-     "d1_deliv": 62565.0,
-     "d2_deliv": 158779.0
-    },
-    {
-     "symbol": "TMPV",
-     "d1_deliv": 3621256.0,
-     "d2_deliv": 5517067.0
-    }
-   ]
-  },
-  {
-   "sector_index": "NIFTY INDIA DIGITAL",
-   "sector_group": "THEMATIC",
-   "n_stocks": 1,
-   "n_used": 1,
-   "d1_deliv": 1855612.0,
-   "d2_deliv": 2799805.0,
-   "ratio": 0.6628,
-   "breakout": false,
-   "single_stock": true,
-   "partial": false,
-   "missing": [],
-   "members": [
-    {
-     "symbol": "BHARTIARTL",
-     "d1_deliv": 1855612.0,
-     "d2_deliv": 2799805.0
-    }
-   ]
-  },
-  {
-   "sector_index": "NIFTY SHARIAH 25",
-   "sector_group": "THEMATIC",
-   "n_stocks": 1,
-   "n_used": 1,
-   "d1_deliv": 504715.0,
-   "d2_deliv": 790562.0,
-   "ratio": 0.6384,
-   "breakout": false,
-   "single_stock": true,
-   "partial": false,
-   "missing": [],
-   "members": [
-    {
      "symbol": "TRENT",
-     "d1_deliv": 504715.0,
-     "d2_deliv": 790562.0
-    }
-   ]
-  },
-  {
-   "sector_index": "NIFTY PRIVATE BANK",
-   "sector_group": "SECTORAL",
-   "n_stocks": 4,
-   "n_used": 4,
-   "d1_deliv": 26180081.0,
-   "d2_deliv": 41985106.0,
-   "ratio": 0.6236,
-   "breakout": false,
-   "single_stock": false,
-   "partial": false,
-   "missing": [],
-   "members": [
-    {
-     "symbol": "AXISBANK",
-     "d1_deliv": 1608259.0,
-     "d2_deliv": 1936502.0
-    },
-    {
-     "symbol": "HDFCBANK",
-     "d1_deliv": 8548693.0,
-     "d2_deliv": 15851589.0
-    },
-    {
-     "symbol": "ICICIBANK",
-     "d1_deliv": 6361675.0,
-     "d2_deliv": 6668389.0
-    },
-    {
-     "symbol": "KOTAKBANK",
-     "d1_deliv": 9661454.0,
-     "d2_deliv": 17528626.0
+     "d1_deliv": 669836.0,
+     "d2_deliv": 504715.0
     }
    ]
   },
@@ -251,163 +31,33 @@
    "sector_group": "SECTORAL",
    "n_stocks": 4,
    "n_used": 4,
-   "d1_deliv": 4639669.0,
-   "d2_deliv": 10230664.0,
-   "ratio": 0.4535,
-   "breakout": false,
+   "d1_deliv": 4787824.0,
+   "d2_deliv": 4639669.0,
+   "ratio": 1.0319,
+   "breakout": true,
    "single_stock": false,
    "partial": false,
    "missing": [],
    "members": [
     {
      "symbol": "HINDUNILVR",
-     "d1_deliv": 289727.0,
-     "d2_deliv": 670105.0
+     "d1_deliv": 601651.0,
+     "d2_deliv": 289727.0
     },
     {
      "symbol": "ITC",
-     "d1_deliv": 3374699.0,
-     "d2_deliv": 6362585.0
+     "d1_deliv": 3151638.0,
+     "d2_deliv": 3374699.0
     },
     {
      "symbol": "NESTLEIND",
-     "d1_deliv": 352822.0,
-     "d2_deliv": 809161.0
+     "d1_deliv": 469185.0,
+     "d2_deliv": 352822.0
     },
     {
      "symbol": "TATACONSUM",
-     "d1_deliv": 622421.0,
-     "d2_deliv": 2388813.0
-    }
-   ]
-  },
-  {
-   "sector_index": "NIFTY INFRASTRUCTURE",
-   "sector_group": "THEMATIC",
-   "n_stocks": 1,
-   "n_used": 1,
-   "d1_deliv": 372102.0,
-   "d2_deliv": 822969.0,
-   "ratio": 0.4521,
-   "breakout": false,
-   "single_stock": true,
-   "partial": false,
-   "missing": [],
-   "members": [
-    {
-     "symbol": "LT",
-     "d1_deliv": 372102.0,
-     "d2_deliv": 822969.0
-    }
-   ]
-  },
-  {
-   "sector_index": "NIFTY CONSUMER DURABLES",
-   "sector_group": "SECTORAL",
-   "n_stocks": 1,
-   "n_used": 1,
-   "d1_deliv": 197394.0,
-   "d2_deliv": 472826.0,
-   "ratio": 0.4175,
-   "breakout": false,
-   "single_stock": true,
-   "partial": false,
-   "missing": [],
-   "members": [
-    {
-     "symbol": "TITAN",
-     "d1_deliv": 197394.0,
-     "d2_deliv": 472826.0
-    }
-   ]
-  },
-  {
-   "sector_index": "NIFTY ENERGY",
-   "sector_group": "THEMATIC",
-   "n_stocks": 3,
-   "n_used": 3,
-   "d1_deliv": 10483288.0,
-   "d2_deliv": 28367151.0,
-   "ratio": 0.3696,
-   "breakout": false,
-   "single_stock": false,
-   "partial": false,
-   "missing": [],
-   "members": [
-    {
-     "symbol": "COALINDIA",
-     "d1_deliv": 2496246.0,
-     "d2_deliv": 7046478.0
-    },
-    {
-     "symbol": "NTPC",
-     "d1_deliv": 2942280.0,
-     "d2_deliv": 12023334.0
-    },
-    {
-     "symbol": "POWERGRID",
-     "d1_deliv": 5044762.0,
-     "d2_deliv": 9297339.0
-    }
-   ]
-  },
-  {
-   "sector_index": "NIFTY CEMENT",
-   "sector_group": "SECTORAL",
-   "n_stocks": 2,
-   "n_used": 2,
-   "d1_deliv": 499549.0,
-   "d2_deliv": 1364214.0,
-   "ratio": 0.3662,
-   "breakout": false,
-   "single_stock": false,
-   "partial": false,
-   "missing": [],
-   "members": [
-    {
-     "symbol": "GRASIM",
-     "d1_deliv": 304261.0,
-     "d2_deliv": 1131851.0
-    },
-    {
-     "symbol": "ULTRACEMCO",
-     "d1_deliv": 195288.0,
-     "d2_deliv": 232363.0
-    }
-   ]
-  },
-  {
-   "sector_index": "NIFTY METAL",
-   "sector_group": "SECTORAL",
-   "n_stocks": 4,
-   "n_used": 4,
-   "d1_deliv": 11179784.0,
-   "d2_deliv": 31123624.0,
-   "ratio": 0.3592,
-   "breakout": false,
-   "single_stock": false,
-   "partial": false,
-   "missing": [],
-   "members": [
-    {
-     "symbol": "ADANIENT",
-     "d1_deliv": 472183.0,
-     "d2_deliv": 585089.0
-    },
-    {
-     "symbol": "HINDALCO",
-     "d1_deliv": 2456075.0,
-     "d2_deliv": 7515523.0
-    },
-    {
-     "symbol": "JSWSTEEL",
-     "d1_deliv": 492492.0,
-     "d2_deliv": 808532.0
-    },
-    {
-     "symbol": "TATASTEEL",
-     "d1_deliv": 7759034.0,
-     "d2_deliv": 22214480.0
+     "d1_deliv": 565350.0,
+     "d2_deliv": 622421.0
     }
    ]
   },
@@ -416,43 +66,98 @@
    "sector_group": "THEMATIC",
    "n_stocks": 1,
    "n_used": 1,
-   "d1_deliv": 6920134.0,
-   "d2_deliv": 19399868.0,
-   "ratio": 0.3567,
-   "breakout": false,
+   "d1_deliv": 6927035.0,
+   "d2_deliv": 6920134.0,
+   "ratio": 1.001,
+   "breakout": true,
    "single_stock": true,
    "partial": false,
    "missing": [],
    "members": [
     {
      "symbol": "ETERNAL",
-     "d1_deliv": 6920134.0,
-     "d2_deliv": 19399868.0
+     "d1_deliv": 6927035.0,
+     "d2_deliv": 6920134.0
     }
    ]
   },
   {
-   "sector_index": "NIFTY HEALTHCARE INDEX",
+   "sector_index": "NIFTY PSU BANK",
    "sector_group": "SECTORAL",
-   "n_stocks": 2,
-   "n_used": 2,
-   "d1_deliv": 582028.0,
-   "d2_deliv": 1737866.0,
-   "ratio": 0.3349,
+   "n_stocks": 1,
+   "n_used": 1,
+   "d1_deliv": 2931781.0,
+   "d2_deliv": 3026262.0,
+   "ratio": 0.9688,
    "breakout": false,
-   "single_stock": false,
+   "single_stock": true,
    "partial": false,
    "missing": [],
    "members": [
     {
-     "symbol": "APOLLOHOSP",
-     "d1_deliv": 92071.0,
-     "d2_deliv": 122848.0
-    },
+     "symbol": "SBIN",
+     "d1_deliv": 2931781.0,
+     "d2_deliv": 3026262.0
+    }
+   ]
+  },
+  {
+   "sector_index": "NIFTY INDIA TOURISM",
+   "sector_group": "THEMATIC",
+   "n_stocks": 1,
+   "n_used": 1,
+   "d1_deliv": 232168.0,
+   "d2_deliv": 276998.0,
+   "ratio": 0.8382,
+   "breakout": false,
+   "single_stock": true,
+   "partial": false,
+   "missing": [],
+   "members": [
     {
-     "symbol": "MAXHEALTH",
-     "d1_deliv": 489957.0,
-     "d2_deliv": 1615018.0
+     "symbol": "INDIGO",
+     "d1_deliv": 232168.0,
+     "d2_deliv": 276998.0
+    }
+   ]
+  },
+  {
+   "sector_index": "NIFTY INFRASTRUCTURE",
+   "sector_group": "THEMATIC",
+   "n_stocks": 1,
+   "n_used": 1,
+   "d1_deliv": 307941.0,
+   "d2_deliv": 372102.0,
+   "ratio": 0.8276,
+   "breakout": false,
+   "single_stock": true,
+   "partial": false,
+   "missing": [],
+   "members": [
+    {
+     "symbol": "LT",
+     "d1_deliv": 307941.0,
+     "d2_deliv": 372102.0
+    }
+   ]
+  },
+  {
+   "sector_index": "NIFTY TRANSPORTATION & LOGISTICS",
+   "sector_group": "THEMATIC",
+   "n_stocks": 1,
+   "n_used": 1,
+   "d1_deliv": 544895.0,
+   "d2_deliv": 830547.0,
+   "ratio": 0.6561,
+   "breakout": false,
+   "single_stock": true,
+   "partial": false,
+   "missing": [],
+   "members": [
+    {
+     "symbol": "ADANIPORTS",
+     "d1_deliv": 544895.0,
+     "d2_deliv": 830547.0
     }
    ]
   },
@@ -461,9 +166,9 @@
    "sector_group": "SECTORAL",
    "n_stocks": 2,
    "n_used": 2,
-   "d1_deliv": 6104031.0,
-   "d2_deliv": 20043527.0,
-   "ratio": 0.3045,
+   "d1_deliv": 3960228.0,
+   "d2_deliv": 6104031.0,
+   "ratio": 0.6488,
    "breakout": false,
    "single_stock": false,
    "partial": false,
@@ -471,13 +176,68 @@
    "members": [
     {
      "symbol": "ONGC",
-     "d1_deliv": 2401218.0,
-     "d2_deliv": 6898668.0
+     "d1_deliv": 998754.0,
+     "d2_deliv": 2401218.0
     },
     {
      "symbol": "RELIANCE",
-     "d1_deliv": 3702813.0,
-     "d2_deliv": 13144859.0
+     "d1_deliv": 2961474.0,
+     "d2_deliv": 3702813.0
+    }
+   ]
+  },
+  {
+   "sector_index": "NIFTY IT",
+   "sector_group": "SECTORAL",
+   "n_stocks": 4,
+   "n_used": 4,
+   "d1_deliv": 4563159.0,
+   "d2_deliv": 7449603.0,
+   "ratio": 0.6125,
+   "breakout": false,
+   "single_stock": false,
+   "partial": false,
+   "missing": [],
+   "members": [
+    {
+     "symbol": "HCLTECH",
+     "d1_deliv": 602265.0,
+     "d2_deliv": 1072885.0
+    },
+    {
+     "symbol": "INFY",
+     "d1_deliv": 2034102.0,
+     "d2_deliv": 4413227.0
+    },
+    {
+     "symbol": "TCS",
+     "d1_deliv": 668611.0,
+     "d2_deliv": 749202.0
+    },
+    {
+     "symbol": "TECHM",
+     "d1_deliv": 1258181.0,
+     "d2_deliv": 1214289.0
+    }
+   ]
+  },
+  {
+   "sector_index": "NIFTY CONSUMER DURABLES",
+   "sector_group": "SECTORAL",
+   "n_stocks": 1,
+   "n_used": 1,
+   "d1_deliv": 118200.0,
+   "d2_deliv": 197394.0,
+   "ratio": 0.5988,
+   "breakout": false,
+   "single_stock": true,
+   "partial": false,
+   "missing": [],
+   "members": [
+    {
+     "symbol": "TITAN",
+     "d1_deliv": 118200.0,
+     "d2_deliv": 197394.0
     }
    ]
   },
@@ -486,9 +246,9 @@
    "sector_group": "SECTORAL",
    "n_stocks": 7,
    "n_used": 7,
-   "d1_deliv": 9936663.0,
-   "d2_deliv": 34624705.0,
-   "ratio": 0.287,
+   "d1_deliv": 5666171.0,
+   "d2_deliv": 9936663.0,
+   "ratio": 0.5702,
    "breakout": false,
    "single_stock": false,
    "partial": false,
@@ -496,58 +256,153 @@
    "members": [
     {
      "symbol": "BAJAJFINSV",
-     "d1_deliv": 350133.0,
-     "d2_deliv": 691182.0
+     "d1_deliv": 91046.0,
+     "d2_deliv": 350133.0
     },
     {
      "symbol": "BAJFINANCE",
-     "d1_deliv": 2151850.0,
-     "d2_deliv": 9504610.0
+     "d1_deliv": 1001015.0,
+     "d2_deliv": 2151850.0
     },
     {
      "symbol": "BSE",
-     "d1_deliv": 707212.0,
-     "d2_deliv": 3422586.0
+     "d1_deliv": 574249.0,
+     "d2_deliv": 707212.0
     },
     {
      "symbol": "HDFCLIFE",
-     "d1_deliv": 809114.0,
-     "d2_deliv": 1001204.0
+     "d1_deliv": 392093.0,
+     "d2_deliv": 809114.0
     },
     {
      "symbol": "JIOFIN",
-     "d1_deliv": 3270022.0,
-     "d2_deliv": 12382882.0
+     "d1_deliv": 2675604.0,
+     "d2_deliv": 3270022.0
     },
     {
      "symbol": "SBILIFE",
-     "d1_deliv": 192383.0,
-     "d2_deliv": 396380.0
+     "d1_deliv": 266902.0,
+     "d2_deliv": 192383.0
     },
     {
      "symbol": "SHRIRAMFIN",
-     "d1_deliv": 2455949.0,
-     "d2_deliv": 7225861.0
+     "d1_deliv": 665262.0,
+     "d2_deliv": 2455949.0
     }
    ]
   },
   {
-   "sector_index": "NIFTY CORE HOUSING",
+   "sector_index": "NIFTY AUTO",
+   "sector_group": "SECTORAL",
+   "n_stocks": 5,
+   "n_used": 5,
+   "d1_deliv": 2742773.0,
+   "d2_deliv": 4889550.0,
+   "ratio": 0.5609,
+   "breakout": false,
+   "single_stock": false,
+   "partial": false,
+   "missing": [],
+   "members": [
+    {
+     "symbol": "BAJAJ-AUTO",
+     "d1_deliv": 88606.0,
+     "d2_deliv": 326675.0
+    },
+    {
+     "symbol": "EICHERMOT",
+     "d1_deliv": 370339.0,
+     "d2_deliv": 200532.0
+    },
+    {
+     "symbol": "M&M",
+     "d1_deliv": 476742.0,
+     "d2_deliv": 678522.0
+    },
+    {
+     "symbol": "MARUTI",
+     "d1_deliv": 131634.0,
+     "d2_deliv": 62565.0
+    },
+    {
+     "symbol": "TMPV",
+     "d1_deliv": 1675452.0,
+     "d2_deliv": 3621256.0
+    }
+   ]
+  },
+  {
+   "sector_index": "NIFTY ENERGY",
+   "sector_group": "THEMATIC",
+   "n_stocks": 3,
+   "n_used": 3,
+   "d1_deliv": 5743711.0,
+   "d2_deliv": 10483288.0,
+   "ratio": 0.5479,
+   "breakout": false,
+   "single_stock": false,
+   "partial": false,
+   "missing": [],
+   "members": [
+    {
+     "symbol": "COALINDIA",
+     "d1_deliv": 2559796.0,
+     "d2_deliv": 2496246.0
+    },
+    {
+     "symbol": "NTPC",
+     "d1_deliv": 1522511.0,
+     "d2_deliv": 2942280.0
+    },
+    {
+     "symbol": "POWERGRID",
+     "d1_deliv": 1661404.0,
+     "d2_deliv": 5044762.0
+    }
+   ]
+  },
+  {
+   "sector_index": "NIFTY INDIA DIGITAL",
    "sector_group": "THEMATIC",
    "n_stocks": 1,
    "n_used": 1,
-   "d1_deliv": 278670.0,
-   "d2_deliv": 977589.0,
-   "ratio": 0.2851,
+   "d1_deliv": 968184.0,
+   "d2_deliv": 1855612.0,
+   "ratio": 0.5218,
    "breakout": false,
    "single_stock": true,
    "partial": false,
    "missing": [],
    "members": [
     {
-     "symbol": "ASIANPAINT",
-     "d1_deliv": 278670.0,
-     "d2_deliv": 977589.0
+     "symbol": "BHARTIARTL",
+     "d1_deliv": 968184.0,
+     "d2_deliv": 1855612.0
+    }
+   ]
+  },
+  {
+   "sector_index": "NIFTY CEMENT",
+   "sector_group": "SECTORAL",
+   "n_stocks": 2,
+   "n_used": 2,
+   "d1_deliv": 238527.0,
+   "d2_deliv": 499549.0,
+   "ratio": 0.4775,
+   "breakout": false,
+   "single_stock": false,
+   "partial": false,
+   "missing": [],
+   "members": [
+    {
+     "symbol": "GRASIM",
+     "d1_deliv": 161665.0,
+     "d2_deliv": 304261.0
+    },
+    {
+     "symbol": "ULTRACEMCO",
+     "d1_deliv": 76862.0,
+     "d2_deliv": 195288.0
     }
    ]
   },
@@ -556,9 +411,9 @@
    "sector_group": "THEMATIC",
    "n_stocks": 1,
    "n_used": 1,
-   "d1_deliv": 3965194.0,
-   "d2_deliv": 14901351.0,
-   "ratio": 0.2661,
+   "d1_deliv": 1818036.0,
+   "d2_deliv": 3965194.0,
+   "ratio": 0.4585,
    "breakout": false,
    "single_stock": true,
    "partial": false,
@@ -566,8 +421,153 @@
    "members": [
     {
      "symbol": "BEL",
-     "d1_deliv": 3965194.0,
-     "d2_deliv": 14901351.0
+     "d1_deliv": 1818036.0,
+     "d2_deliv": 3965194.0
+    }
+   ]
+  },
+  {
+   "sector_index": "NIFTY METAL",
+   "sector_group": "SECTORAL",
+   "n_stocks": 4,
+   "n_used": 4,
+   "d1_deliv": 4971090.0,
+   "d2_deliv": 11179784.0,
+   "ratio": 0.4446,
+   "breakout": false,
+   "single_stock": false,
+   "partial": false,
+   "missing": [],
+   "members": [
+    {
+     "symbol": "ADANIENT",
+     "d1_deliv": 272852.0,
+     "d2_deliv": 472183.0
+    },
+    {
+     "symbol": "HINDALCO",
+     "d1_deliv": 999655.0,
+     "d2_deliv": 2456075.0
+    },
+    {
+     "symbol": "JSWSTEEL",
+     "d1_deliv": 212773.0,
+     "d2_deliv": 492492.0
+    },
+    {
+     "symbol": "TATASTEEL",
+     "d1_deliv": 3485810.0,
+     "d2_deliv": 7759034.0
+    }
+   ]
+  },
+  {
+   "sector_index": "NIFTY PRIVATE BANK",
+   "sector_group": "SECTORAL",
+   "n_stocks": 4,
+   "n_used": 4,
+   "d1_deliv": 11521386.0,
+   "d2_deliv": 26180081.0,
+   "ratio": 0.4401,
+   "breakout": false,
+   "single_stock": false,
+   "partial": false,
+   "missing": [],
+   "members": [
+    {
+     "symbol": "AXISBANK",
+     "d1_deliv": 1533691.0,
+     "d2_deliv": 1608259.0
+    },
+    {
+     "symbol": "HDFCBANK",
+     "d1_deliv": 2951136.0,
+     "d2_deliv": 8548693.0
+    },
+    {
+     "symbol": "ICICIBANK",
+     "d1_deliv": 2641662.0,
+     "d2_deliv": 6361675.0
+    },
+    {
+     "symbol": "KOTAKBANK",
+     "d1_deliv": 4394897.0,
+     "d2_deliv": 9661454.0
+    }
+   ]
+  },
+  {
+   "sector_index": "NIFTY PHARMA",
+   "sector_group": "SECTORAL",
+   "n_stocks": 3,
+   "n_used": 3,
+   "d1_deliv": 1566513.0,
+   "d2_deliv": 3986618.0,
+   "ratio": 0.3929,
+   "breakout": false,
+   "single_stock": false,
+   "partial": false,
+   "missing": [],
+   "members": [
+    {
+     "symbol": "CIPLA",
+     "d1_deliv": 359321.0,
+     "d2_deliv": 693735.0
+    },
+    {
+     "symbol": "DRREDDY",
+     "d1_deliv": 499009.0,
+     "d2_deliv": 1837366.0
+    },
+    {
+     "symbol": "SUNPHARMA",
+     "d1_deliv": 708183.0,
+     "d2_deliv": 1455517.0
+    }
+   ]
+  },
+  {
+   "sector_index": "NIFTY HEALTHCARE INDEX",
+   "sector_group": "SECTORAL",
+   "n_stocks": 2,
+   "n_used": 2,
+   "d1_deliv": 192840.0,
+   "d2_deliv": 582028.0,
+   "ratio": 0.3313,
+   "breakout": false,
+   "single_stock": false,
+   "partial": false,
+   "missing": [],
+   "members": [
+    {
+     "symbol": "APOLLOHOSP",
+     "d1_deliv": 21762.0,
+     "d2_deliv": 92071.0
+    },
+    {
+     "symbol": "MAXHEALTH",
+     "d1_deliv": 171078.0,
+     "d2_deliv": 489957.0
+    }
+   ]
+  },
+  {
+   "sector_index": "NIFTY CORE HOUSING",
+   "sector_group": "THEMATIC",
+   "n_stocks": 1,
+   "n_used": 1,
+   "d1_deliv": 80636.0,
+   "d2_deliv": 278670.0,
+   "ratio": 0.2894,
+   "breakout": false,
+   "single_stock": true,
+   "partial": false,
+   "missing": [],
+   "members": [
+    {
+     "symbol": "ASIANPAINT",
+     "d1_deliv": 80636.0,
+     "d2_deliv": 278670.0
     }
    ]
   }

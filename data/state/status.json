@@ -1,19 +1,19 @@
 {
- "D1": "2026-12-31",
- "D2": "2026-12-30",
- "backfill_complete": false,
- "blocked_by_nse": true,
- "downloads_this_run": 0,
- "eq_days_stored": 493,
- "eq_first_date": "2025-01-01",
- "holidays_known": 39,
- "index_days_stored": 103,
- "last_run_ist": "2027-01-01 17:31",
- "pending": [],
- "rejected": {
-  "eq:2025-10-22": "DATE1 '21-Oct-2025' does not match file date 2025-10-22",
-  "eq:2025-11-05": "DATE1 '04-Nov-2025' does not match file date 2025-11-05",
-  "eq:2025-12-25": "DATE1 '24-Dec-2025' does not match file date 2025-12-25"
- },
- "saved_this_run": 0
+  "D1": "2027-01-01",
+  "D2": "2026-12-31",
+  "backfill_complete": false,
+  "blocked_by_nse": false,
+  "downloads_this_run": 0,
+  "eq_days_stored": 493,
+  "eq_first_date": "2025-01-01",
+  "holidays_known": 39,
+  "index_days_stored": 103,
+  "last_run_ist": "2027-01-01 17:31",
+  "pending": [],
+  "rejected": {
+    "eq:2025-10-22": "DATE1 '21-Oct-2025' does not match file date 2025-10-22",
+    "eq:2025-11-05": "DATE1 '04-Nov-2025' does not match file date 2025-11-05",
+    "eq:2025-12-25": "DATE1 '24-Dec-2025' does not match file date 2025-12-25"
+  },
+  "saved_this_run": 0
 }

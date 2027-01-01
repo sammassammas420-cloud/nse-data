@@ -1,10 +1,10 @@
 {
- "generated_ist": "2027-01-01 17:32",
- "D1": "2026-12-31",
- "D2": "2026-12-30",
+ "generated_ist": "2027-01-01 18:28",
+ "D1": "2027-01-01",
+ "D2": "2026-12-31",
  "status": {
   "last_run_ist": "2027-01-01 17:31",
-  "blocked_by_nse": true,
+  "blocked_by_nse": false,
   "backfill_complete": false,
   "eq_days_stored": 493,
   "pending": []
@@ -17,191 +17,240 @@
    "ok": true
   },
   "02": {
-   "generated_ist": "2027-01-01 17:31",
+   "generated_ist": "2027-01-01 18:27",
    "D1": null,
    "ok": true
   },
   "03": {
-   "generated_ist": "2027-01-01 17:31",
-   "D1": "2026-12-31",
+   "generated_ist": "2027-01-01 18:27",
+   "D1": "2027-01-01",
    "ok": true
   },
   "04": {
-   "generated_ist": "2027-01-01 17:31",
-   "D1": "2026-12-31",
+   "generated_ist": "2027-01-01 18:27",
+   "D1": "2027-01-01",
    "ok": true
   },
   "05": {
-   "generated_ist": "2027-01-01 17:31",
-   "D1": "2026-12-31",
+   "generated_ist": "2027-01-01 18:27",
+   "D1": "2027-01-01",
    "ok": true
   },
   "05b": {
-   "generated_ist": "2027-01-01 17:31",
-   "D1": "2026-12-31",
+   "generated_ist": "2027-01-01 18:27",
+   "D1": "2027-01-01",
    "ok": true
   },
   "08": {
-   "generated_ist": "2027-01-01 17:31",
-   "D1": "2026-12-31",
+   "generated_ist": "2027-01-01 18:27",
+   "D1": "2027-01-01",
    "ok": true
   },
   "11": {
-   "generated_ist": "2027-01-01 16:27",
-   "D1": "2026-12-31",
+   "generated_ist": "2027-01-01 18:27",
+   "D1": "2027-01-01",
    "ok": true
   },
   "12": {
-   "generated_ist": "2027-01-01 17:32",
-   "D1": "2026-12-31",
+   "generated_ist": "2027-01-01 18:27",
+   "D1": "2027-01-01",
    "ok": true
   }
  },
  "market": {
   "volume": {
-   "d1_total": 202000653.0,
-   "d2_total": 371363332.0,
-   "ratio": 0.5439,
+   "d1_total": 128269060.0,
+   "d2_total": 202000653.0,
+   "ratio": 0.635,
    "status": false
   },
   "dates": {
-   "D1": "2026-12-31",
-   "D2": "2026-12-30",
-   "W1": "2026-12-24",
-   "W2": "2026-12-18",
+   "D1": "2027-01-01",
+   "D2": "2026-12-31",
+   "W1": "2027-01-01",
+   "W2": "2026-12-24",
    "M1": "2026-12-31",
    "M2": "2026-11-30",
-   "MTD_BASE": "2026-11-30"
+   "MTD_BASE": "2026-12-31"
   }
  },
  "sectors": {
   "top": [
    {
-    "index": "NIFTY MIDSMALL HEALTHCARE",
-    "daily_pct": 0.2095,
-    "weekly_pct": 0.2391
+    "index": "NIFTY AUTO",
+    "daily_pct": 0.5105,
+    "weekly_pct": 1.2611
    },
    {
-    "index": "NIFTY REITS & REALTY",
-    "daily_pct": 0.7371,
-    "weekly_pct": -0.2255
+    "index": "NIFTY MIDSMALL FINANCIAL SERVICES",
+    "daily_pct": 0.5325,
+    "weekly_pct": 1.1818
+   },
+   {
+    "index": "NIFTY MIDSMALL IT & TELECOM",
+    "daily_pct": 0.3509,
+    "weekly_pct": 0.5088
    },
    {
     "index": "NIFTY PRIVATE BANK",
-    "daily_pct": 1.0229,
-    "weekly_pct": -1.0824
+    "daily_pct": 0.1352,
+    "weekly_pct": 0.3656
    },
    {
-    "index": "NIFTY AUTO",
-    "daily_pct": 1.4584,
-    "weekly_pct": -1.6741
-   },
-   {
-    "index": "NIFTY FINANCIAL SERVICES",
-    "daily_pct": 1.2942,
-    "weekly_pct": -1.5113
+    "index": "NIFTY REITS & REALTY",
+    "daily_pct": -0.1366,
+    "weekly_pct": 0.7041
    }
   ],
   "bottom": [
    {
+    "index": "NIFTY METAL",
+    "daily_pct": -0.8006,
+    "weekly_pct": -1.7807
+   },
+   {
     "index": "NIFTY MEDIA",
-    "daily_pct": 0.234,
-    "weekly_pct": -2.4802
+    "daily_pct": -0.3275,
+    "weekly_pct": -3.2452
    },
    {
     "index": "NIFTY PSU BANK",
-    "daily_pct": 0.0647,
-    "weekly_pct": -3.6266
-   },
-   {
-    "index": "NIFTY CEMENT",
-    "daily_pct": -0.8026,
-    "weekly_pct": -2.8075
+    "daily_pct": -0.9585,
+    "weekly_pct": -2.0758
    }
   ]
  },
  "stocks": {
   "status_counts": {
-   "Primary Long Focus": 7,
-   "Avoid / Weak": 35,
-   "Momentum Watch": 8
+   "Primary Long Focus": 8,
+   "Momentum Watch": 12,
+   "Neutral / Range": 6,
+   "Avoid / Weak": 24
   },
   "top": [
    {
-    "symbol": "BAJAJ-AUTO",
-    "avg_rank": 5.0,
-    "daily_pct": 4.2308,
+    "symbol": "EICHERMOT",
+    "avg_rank": 2.25,
+    "daily_pct": 4.2484,
     "status": "Primary Long Focus"
    },
    {
     "symbol": "TRENT",
-    "avg_rank": 8.0,
-    "daily_pct": 2.0698,
+    "avg_rank": 4.5,
+    "daily_pct": 1.3321,
     "status": "Primary Long Focus"
    },
    {
-    "symbol": "APOLLOHOSP",
-    "avg_rank": 8.75,
-    "daily_pct": 2.6084,
+    "symbol": "AXISBANK",
+    "avg_rank": 6.25,
+    "daily_pct": 1.5339,
     "status": "Primary Long Focus"
    },
    {
-    "symbol": "BSE",
-    "avg_rank": 8.75,
-    "daily_pct": 4.6369,
+    "symbol": "ETERNAL",
+    "avg_rank": 9.5,
+    "daily_pct": 0.2278,
     "status": "Primary Long Focus"
    },
    {
-    "symbol": "EICHERMOT",
-    "avg_rank": 9.0,
-    "daily_pct": 1.4709,
-    "status": "Primary Long Focus"
+    "symbol": "NESTLEIND",
+    "avg_rank": 9.75,
+    "daily_pct": 2.0408,
+    "status": "Momentum Watch"
    }
   ]
  },
  "breakouts": {
   "delivery_true": [
-   "ADANIPORTS",
-   "DRREDDY",
+   "COALINDIA",
    "EICHERMOT",
-   "INFY"
+   "ETERNAL",
+   "HINDUNILVR",
+   "MARUTI",
+   "NESTLEIND",
+   "SBILIFE",
+   "TECHM",
+   "TRENT"
   ],
   "weekly_true": [
-   "GRASIM",
-   "INDIGO",
-   "KOTAKBANK",
-   "MAXHEALTH"
+   "ASIANPAINT",
+   "BAJAJ-AUTO",
+   "BEL",
+   "HINDUNILVR",
+   "ITC",
+   "M&M",
+   "NESTLEIND",
+   "POWERGRID",
+   "TECHM",
+   "TRENT"
   ],
   "sector_delivery_true": [
-   "NIFTY TRANSPORTATION & LOGISTICS"
+   "NIFTY SHARIAH 25",
+   "NIFTY FMCG",
+   "NIFTY INDIA INTERNET"
   ],
   "sector_weekly_true": [
-   "NIFTY INDIA TOURISM",
+   "NIFTY FMCG",
+   "NIFTY SHARIAH 25",
+   "NIFTY CEMENT",
+   "NIFTY ENERGY",
+   "NIFTY AUTO",
+   "NIFTY OIL & GAS",
+   "NIFTY PHARMA",
+   "NIFTY FINANCIAL SERVICES EX-BANK",
+   "NIFTY IT",
+   "NIFTY TRANSPORTATION & LOGISTICS",
    "NIFTY INDIA DEFENCE",
-   "NIFTY CONSUMER DURABLES",
-   "NIFTY METAL"
+   "NIFTY PRIVATE BANK",
+   "NIFTY CORE HOUSING",
+   "NIFTY INFRASTRUCTURE",
+   "NIFTY INDIA INTERNET"
   ]
  },
  "action": {
-  "NTD": "2027-01-01",
+  "NTD": "2027-01-04",
   "results_available": true,
-  "qualified": [],
+  "qualified": [
+   {
+    "symbol": "HINDUNILVR",
+    "sector": "NIFTY FMCG",
+    "passed": 7
+   },
+   {
+    "symbol": "NESTLEIND",
+    "sector": "NIFTY FMCG",
+    "passed": 7
+   },
+   {
+    "symbol": "TRENT",
+    "sector": "NIFTY SHARIAH 25",
+    "passed": 7
+   }
+  ],
   "pending_result": [],
   "close_calls": [
    {
-    "symbol": "ADANIPORTS",
+    "symbol": "ETERNAL",
+    "passed": 6
+   },
+   {
+    "symbol": "TECHM",
+    "passed": 6
+   },
+   {
+    "symbol": "ITC",
     "passed": 5
    }
   ],
   "counts": {
-   "QUALIFIED": 0,
+   "QUALIFIED": 3,
    "PENDING RESULT CHECK": 0,
-   "NOT QUALIFIED": 50,
+   "NOT QUALIFIED": 47,
    "NO DATA": 0
   }
  },
  "results": {
-  "NTD": "2027-01-01",
+  "NTD": "2027-01-04",
   "on_ntd": [],
   "upcoming": [
    {
@@ -228,25 +277,6 @@
  },
  "options": {
   "universe_count": 150,
-  "final": [
-   {
-    "symbol": "BOSCHLTD",
-    "direction": "LOW",
-    "target_strike": null,
-    "status": "Calculation Pending: F&O bhavcopy not available (NSE refused or sent a non-zip file)"
-   },
-   {
-    "symbol": "POLYCAB",
-    "direction": "LOW",
-    "target_strike": null,
-    "status": "Calculation Pending: F&O bhavcopy not available (NSE refused or sent a non-zip file)"
-   },
-   {
-    "symbol": "YESBANK",
-    "direction": "HIGH",
-    "target_strike": null,
-    "status": "Calculation Pending: F&O bhavcopy not available (NSE refused or sent a non-zip file)"
-   }
-  ]
+  "final": []
  }
 }

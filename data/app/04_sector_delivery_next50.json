@@ -1,268 +1,28 @@
 {
- "generated_ist": "2027-01-01 17:31",
+ "generated_ist": "2027-01-01 18:27",
  "group": "NIFTY NEXT 50",
- "D1": "2026-12-31",
- "D2": "2026-12-30",
+ "D1": "2027-01-01",
+ "D2": "2026-12-31",
  "defaults": {
   "minRatio": 1.0
  },
  "rows": [
   {
-   "sector_index": "Fast Moving Consumer Goods",
-   "sector_label": "Fast Moving Consumer Goods",
-   "mapped_count": 3,
-   "d1_count": 3,
-   "d2_count": 3,
-   "d1_deliv": 1837587.0,
-   "d2_deliv": 1958023.0,
-   "ratio": 0.9385,
-   "breakout": false,
+   "sector_index": "Consumer Services",
+   "sector_label": "Consumer Services",
+   "mapped_count": 1,
+   "d1_count": 1,
+   "d2_count": 1,
+   "d1_deliv": 324024.0,
+   "d2_deliv": 84124.0,
+   "ratio": 3.8517,
+   "breakout": true,
    "members": [
     {
-     "symbol": "BRITANNIA",
-     "d1_deliv": 137131.0,
-     "d2_deliv": 275767.0,
-     "ratio": 0.4973
-    },
-    {
-     "symbol": "GODREJCP",
-     "d1_deliv": 282949.0,
-     "d2_deliv": 364167.0,
-     "ratio": 0.777
-    },
-    {
-     "symbol": "VBL",
-     "d1_deliv": 1417507.0,
-     "d2_deliv": 1318089.0,
-     "ratio": 1.0754
-    }
-   ]
-  },
-  {
-   "sector_index": "Metals & Mining",
-   "sector_label": "Metals & Mining",
-   "mapped_count": 4,
-   "d1_count": 4,
-   "d2_count": 4,
-   "d1_deliv": 11968582.0,
-   "d2_deliv": 14334704.0,
-   "ratio": 0.8349,
-   "breakout": false,
-   "members": [
-    {
-     "symbol": "HINDZINC",
-     "d1_deliv": 923877.0,
-     "d2_deliv": 791708.0,
-     "ratio": 1.1669
-    },
-    {
-     "symbol": "JINDALSTEL",
-     "d1_deliv": 136738.0,
-     "d2_deliv": 278197.0,
-     "ratio": 0.4915
-    },
-    {
-     "symbol": "VAML",
-     "d1_deliv": 3381439.0,
-     "d2_deliv": 2122466.0,
-     "ratio": 1.5932
-    },
-    {
-     "symbol": "VEDL",
-     "d1_deliv": 7526528.0,
-     "d2_deliv": 11142333.0,
-     "ratio": 0.6755
-    }
-   ]
-  },
-  {
-   "sector_index": "Oil Gas & Consumable Fuels",
-   "sector_label": "Oil Gas & Consumable Fuels",
-   "mapped_count": 3,
-   "d1_count": 3,
-   "d2_count": 3,
-   "d1_deliv": 8086393.0,
-   "d2_deliv": 13559889.0,
-   "ratio": 0.5963,
-   "breakout": false,
-   "members": [
-    {
-     "symbol": "BPCL",
-     "d1_deliv": 1392891.0,
-     "d2_deliv": 1669881.0,
-     "ratio": 0.8341
-    },
-    {
-     "symbol": "GAIL",
-     "d1_deliv": 2051389.0,
-     "d2_deliv": 5172853.0,
-     "ratio": 0.3966
-    },
-    {
-     "symbol": "IOC",
-     "d1_deliv": 4642113.0,
-     "d2_deliv": 6717155.0,
-     "ratio": 0.6911
-    }
-   ]
-  },
-  {
-   "sector_index": "Power",
-   "sector_label": "Power",
-   "mapped_count": 4,
-   "d1_count": 4,
-   "d2_count": 4,
-   "d1_deliv": 17452882.0,
-   "d2_deliv": 30725337.0,
-   "ratio": 0.568,
-   "breakout": false,
-   "members": [
-    {
-     "symbol": "ADANIENSOL",
-     "d1_deliv": 729326.0,
-     "d2_deliv": 2407796.0,
-     "ratio": 0.3029
-    },
-    {
-     "symbol": "ADANIGREEN",
-     "d1_deliv": 512487.0,
-     "d2_deliv": 1124304.0,
-     "ratio": 0.4558
-    },
-    {
-     "symbol": "ADANIPOWER",
-     "d1_deliv": 14661957.0,
-     "d2_deliv": 24495492.0,
-     "ratio": 0.5986
-    },
-    {
-     "symbol": "TATAPOWER",
-     "d1_deliv": 1549112.0,
-     "d2_deliv": 2697745.0,
-     "ratio": 0.5742
-    }
-   ]
-  },
-  {
-   "sector_index": "Information Technology",
-   "sector_label": "Information Technology",
-   "mapped_count": 2,
-   "d1_count": 2,
-   "d2_count": 2,
-   "d1_deliv": 2304285.0,
-   "d2_deliv": 4330488.0,
-   "ratio": 0.5321,
-   "breakout": false,
-   "members": [
-    {
-     "symbol": "LTM",
-     "d1_deliv": 40310.0,
-     "d2_deliv": 84820.0,
-     "ratio": 0.4752
-    },
-    {
-     "symbol": "WIPRO",
-     "d1_deliv": 2263975.0,
-     "d2_deliv": 4245668.0,
-     "ratio": 0.5332
-    }
-   ]
-  },
-  {
-   "sector_index": "Capital Goods",
-   "sector_label": "Capital Goods",
-   "mapped_count": 10,
-   "d1_count": 10,
-   "d2_count": 10,
-   "d1_deliv": 6147727.0,
-   "d2_deliv": 12518718.0,
-   "ratio": 0.4911,
-   "breakout": false,
-   "members": [
-    {
-     "symbol": "ABB",
-     "d1_deliv": 41278.0,
-     "d2_deliv": 215925.0,
-     "ratio": 0.1912
-    },
-    {
-     "symbol": "CGPOWER",
-     "d1_deliv": 1204661.0,
-     "d2_deliv": 4740980.0,
-     "ratio": 0.2541
-    },
-    {
-     "symbol": "CUMMINSIND",
-     "d1_deliv": 206704.0,
-     "d2_deliv": 1361451.0,
-     "ratio": 0.1518
-    },
-    {
-     "symbol": "ENRIN",
-     "d1_deliv": 90709.0,
-     "d2_deliv": 105877.0,
-     "ratio": 0.8567
-    },
-    {
-     "symbol": "HAL",
-     "d1_deliv": 468440.0,
-     "d2_deliv": 821039.0,
-     "ratio": 0.5705
-    },
-    {
-     "symbol": "MAZDOCK",
-     "d1_deliv": 162253.0,
-     "d2_deliv": 262145.0,
-     "ratio": 0.6189
-    },
-    {
-     "symbol": "POLYCAB",
-     "d1_deliv": 849012.0,
-     "d2_deliv": 893760.0,
-     "ratio": 0.9499
-    },
-    {
-     "symbol": "POWERINDIA",
-     "d1_deliv": 50309.0,
-     "d2_deliv": 220305.0,
-     "ratio": 0.2284
-    },
-    {
-     "symbol": "SIEMENS",
-     "d1_deliv": 36701.0,
-     "d2_deliv": 37539.0,
-     "ratio": 0.9777
-    },
-    {
-     "symbol": "TMCV",
-     "d1_deliv": 3037660.0,
-     "d2_deliv": 3859697.0,
-     "ratio": 0.787
-    }
-   ]
-  },
-  {
-   "sector_index": "Chemicals",
-   "sector_label": "Chemicals",
-   "mapped_count": 2,
-   "d1_count": 2,
-   "d2_count": 2,
-   "d1_deliv": 140466.0,
-   "d2_deliv": 314741.0,
-   "ratio": 0.4463,
-   "breakout": false,
-   "members": [
-    {
-     "symbol": "PIDILITIND",
-     "d1_deliv": 101072.0,
-     "d2_deliv": 217723.0,
-     "ratio": 0.4642
-    },
-    {
-     "symbol": "SOLARINDS",
-     "d1_deliv": 39394.0,
-     "d2_deliv": 97018.0,
-     "ratio": 0.406
+     "symbol": "DMART",
+     "d1_deliv": 324024.0,
+     "d2_deliv": 84124.0,
+     "ratio": 3.8517
     }
    ]
   },
@@ -272,34 +32,96 @@
    "mapped_count": 4,
    "d1_count": 4,
    "d2_count": 4,
-   "d1_deliv": 3209146.0,
-   "d2_deliv": 7397947.0,
-   "ratio": 0.4338,
-   "breakout": false,
+   "d1_deliv": 3806029.0,
+   "d2_deliv": 3209146.0,
+   "ratio": 1.186,
+   "breakout": true,
    "members": [
     {
      "symbol": "BOSCHLTD",
-     "d1_deliv": 259177.0,
-     "d2_deliv": 1610662.0,
-     "ratio": 0.1609
+     "d1_deliv": 280612.0,
+     "d2_deliv": 259177.0,
+     "ratio": 1.0827
     },
     {
      "symbol": "HYUNDAI",
-     "d1_deliv": 275588.0,
-     "d2_deliv": 163076.0,
-     "ratio": 1.6899
+     "d1_deliv": 458707.0,
+     "d2_deliv": 275588.0,
+     "ratio": 1.6645
     },
     {
      "symbol": "MOTHERSON",
-     "d1_deliv": 2348501.0,
-     "d2_deliv": 4287765.0,
-     "ratio": 0.5477
+     "d1_deliv": 2880525.0,
+     "d2_deliv": 2348501.0,
+     "ratio": 1.2265
     },
     {
      "symbol": "TVSMOTOR",
-     "d1_deliv": 325880.0,
-     "d2_deliv": 1336444.0,
-     "ratio": 0.2438
+     "d1_deliv": 186185.0,
+     "d2_deliv": 325880.0,
+     "ratio": 0.5713
+    }
+   ]
+  },
+  {
+   "sector_index": "Fast Moving Consumer Goods",
+   "sector_label": "Fast Moving Consumer Goods",
+   "mapped_count": 3,
+   "d1_count": 3,
+   "d2_count": 3,
+   "d1_deliv": 2159402.0,
+   "d2_deliv": 1837587.0,
+   "ratio": 1.1751,
+   "breakout": true,
+   "members": [
+    {
+     "symbol": "BRITANNIA",
+     "d1_deliv": 42896.0,
+     "d2_deliv": 137131.0,
+     "ratio": 0.3128
+    },
+    {
+     "symbol": "GODREJCP",
+     "d1_deliv": 360197.0,
+     "d2_deliv": 282949.0,
+     "ratio": 1.273
+    },
+    {
+     "symbol": "VBL",
+     "d1_deliv": 1756309.0,
+     "d2_deliv": 1417507.0,
+     "ratio": 1.239
+    }
+   ]
+  },
+  {
+   "sector_index": "Oil Gas & Consumable Fuels",
+   "sector_label": "Oil Gas & Consumable Fuels",
+   "mapped_count": 3,
+   "d1_count": 3,
+   "d2_count": 3,
+   "d1_deliv": 8922218.0,
+   "d2_deliv": 8086393.0,
+   "ratio": 1.1034,
+   "breakout": true,
+   "members": [
+    {
+     "symbol": "BPCL",
+     "d1_deliv": 2077715.0,
+     "d2_deliv": 1392891.0,
+     "ratio": 1.4917
+    },
+    {
+     "symbol": "GAIL",
+     "d1_deliv": 625118.0,
+     "d2_deliv": 2051389.0,
+     "ratio": 0.3047
+    },
+    {
+     "symbol": "IOC",
+     "d1_deliv": 6219385.0,
+     "d2_deliv": 4642113.0,
+     "ratio": 1.3398
     }
    ]
   },
@@ -309,47 +131,41 @@
    "mapped_count": 1,
    "d1_count": 1,
    "d2_count": 1,
-   "d1_deliv": 1336735.0,
-   "d2_deliv": 3190479.0,
-   "ratio": 0.419,
+   "d1_deliv": 1276728.0,
+   "d2_deliv": 1336735.0,
+   "ratio": 0.9551,
    "breakout": false,
    "members": [
     {
      "symbol": "AMBUJACEM",
-     "d1_deliv": 1336735.0,
-     "d2_deliv": 3190479.0,
-     "ratio": 0.419
+     "d1_deliv": 1276728.0,
+     "d2_deliv": 1336735.0,
+     "ratio": 0.9551
     }
    ]
   },
   {
-   "sector_index": "Healthcare",
-   "sector_label": "Healthcare",
-   "mapped_count": 3,
-   "d1_count": 3,
-   "d2_count": 3,
-   "d1_deliv": 964457.0,
-   "d2_deliv": 2475117.0,
-   "ratio": 0.3897,
+   "sector_index": "Chemicals",
+   "sector_label": "Chemicals",
+   "mapped_count": 2,
+   "d1_count": 2,
+   "d2_count": 2,
+   "d1_deliv": 100480.0,
+   "d2_deliv": 140466.0,
+   "ratio": 0.7153,
    "breakout": false,
    "members": [
     {
-     "symbol": "DIVISLAB",
-     "d1_deliv": 300791.0,
-     "d2_deliv": 1425094.0,
-     "ratio": 0.2111
+     "symbol": "PIDILITIND",
+     "d1_deliv": 66951.0,
+     "d2_deliv": 101072.0,
+     "ratio": 0.6624
     },
     {
-     "symbol": "TORNTPHARM",
-     "d1_deliv": 151498.0,
-     "d2_deliv": 320216.0,
-     "ratio": 0.4731
-    },
-    {
-     "symbol": "ZYDUSLIFE",
-     "d1_deliv": 512168.0,
-     "d2_deliv": 729807.0,
-     "ratio": 0.7018
+     "symbol": "SOLARINDS",
+     "d1_deliv": 33529.0,
+     "d2_deliv": 39394.0,
+     "ratio": 0.8511
     }
    ]
   },
@@ -359,114 +175,180 @@
    "mapped_count": 11,
    "d1_count": 11,
    "d2_count": 11,
-   "d1_deliv": 21814211.0,
-   "d2_deliv": 57169059.0,
-   "ratio": 0.3816,
+   "d1_deliv": 14541163.0,
+   "d2_deliv": 21814211.0,
+   "ratio": 0.6666,
    "breakout": false,
    "members": [
     {
      "symbol": "BAJAJHLDNG",
-     "d1_deliv": 16519.0,
-     "d2_deliv": 5769.0,
-     "ratio": 2.8634
+     "d1_deliv": 2506.0,
+     "d2_deliv": 16519.0,
+     "ratio": 0.1517
     },
     {
      "symbol": "BANKBARODA",
-     "d1_deliv": 1262377.0,
-     "d2_deliv": 3828931.0,
-     "ratio": 0.3297
+     "d1_deliv": 764627.0,
+     "d2_deliv": 1262377.0,
+     "ratio": 0.6057
     },
     {
      "symbol": "CANBK",
-     "d1_deliv": 5481291.0,
-     "d2_deliv": 11330704.0,
-     "ratio": 0.4838
+     "d1_deliv": 3446448.0,
+     "d2_deliv": 5481291.0,
+     "ratio": 0.6288
     },
     {
      "symbol": "CHOLAFIN",
-     "d1_deliv": 478002.0,
-     "d2_deliv": 1166762.0,
-     "ratio": 0.4097
+     "d1_deliv": 183086.0,
+     "d2_deliv": 478002.0,
+     "ratio": 0.383
     },
     {
      "symbol": "HDFCAMC",
-     "d1_deliv": 132528.0,
-     "d2_deliv": 464770.0,
-     "ratio": 0.2851
+     "d1_deliv": 105550.0,
+     "d2_deliv": 132528.0,
+     "ratio": 0.7964
     },
     {
      "symbol": "IRFC",
-     "d1_deliv": 2385010.0,
-     "d2_deliv": 5322081.0,
-     "ratio": 0.4481
+     "d1_deliv": 2346405.0,
+     "d2_deliv": 2385010.0,
+     "ratio": 0.9838
     },
     {
      "symbol": "MUTHOOTFIN",
-     "d1_deliv": 176251.0,
-     "d2_deliv": 786036.0,
-     "ratio": 0.2242
+     "d1_deliv": 175568.0,
+     "d2_deliv": 176251.0,
+     "ratio": 0.9961
     },
     {
      "symbol": "PFC",
-     "d1_deliv": 2582465.0,
-     "d2_deliv": 2155368.0,
-     "ratio": 1.1982
+     "d1_deliv": 1359809.0,
+     "d2_deliv": 2582465.0,
+     "ratio": 0.5266
     },
     {
      "symbol": "PNB",
-     "d1_deliv": 5077344.0,
-     "d2_deliv": 21041349.0,
-     "ratio": 0.2413
+     "d1_deliv": 3679673.0,
+     "d2_deliv": 5077344.0,
+     "ratio": 0.7247
     },
     {
      "symbol": "TATACAP",
-     "d1_deliv": 249242.0,
-     "d2_deliv": 984569.0,
-     "ratio": 0.2531
+     "d1_deliv": 141525.0,
+     "d2_deliv": 249242.0,
+     "ratio": 0.5678
     },
     {
      "symbol": "UNIONBANK",
-     "d1_deliv": 3973182.0,
-     "d2_deliv": 10082720.0,
-     "ratio": 0.3941
+     "d1_deliv": 2335966.0,
+     "d2_deliv": 3973182.0,
+     "ratio": 0.5879
     }
    ]
   },
   {
-   "sector_index": "Consumer Services",
-   "sector_label": "Consumer Services",
-   "mapped_count": 1,
-   "d1_count": 1,
-   "d2_count": 1,
-   "d1_deliv": 84124.0,
-   "d2_deliv": 238737.0,
-   "ratio": 0.3524,
+   "sector_index": "Healthcare",
+   "sector_label": "Healthcare",
+   "mapped_count": 3,
+   "d1_count": 3,
+   "d2_count": 3,
+   "d1_deliv": 605968.0,
+   "d2_deliv": 964457.0,
+   "ratio": 0.6283,
    "breakout": false,
    "members": [
     {
-     "symbol": "DMART",
-     "d1_deliv": 84124.0,
-     "d2_deliv": 238737.0,
-     "ratio": 0.3524
+     "symbol": "DIVISLAB",
+     "d1_deliv": 100934.0,
+     "d2_deliv": 300791.0,
+     "ratio": 0.3356
+    },
+    {
+     "symbol": "TORNTPHARM",
+     "d1_deliv": 121328.0,
+     "d2_deliv": 151498.0,
+     "ratio": 0.8009
+    },
+    {
+     "symbol": "ZYDUSLIFE",
+     "d1_deliv": 383706.0,
+     "d2_deliv": 512168.0,
+     "ratio": 0.7492
     }
    ]
   },
   {
-   "sector_index": "Telecommunication",
-   "sector_label": "Telecommunication",
-   "mapped_count": 1,
-   "d1_count": 1,
-   "d2_count": 1,
-   "d1_deliv": 130095053.0,
-   "d2_deliv": 475967920.0,
-   "ratio": 0.2733,
+   "sector_index": "Capital Goods",
+   "sector_label": "Capital Goods",
+   "mapped_count": 10,
+   "d1_count": 10,
+   "d2_count": 10,
+   "d1_deliv": 3429159.0,
+   "d2_deliv": 6147727.0,
+   "ratio": 0.5578,
    "breakout": false,
    "members": [
     {
-     "symbol": "IDEA",
-     "d1_deliv": 130095053.0,
-     "d2_deliv": 475967920.0,
-     "ratio": 0.2733
+     "symbol": "ABB",
+     "d1_deliv": 23627.0,
+     "d2_deliv": 41278.0,
+     "ratio": 0.5724
+    },
+    {
+     "symbol": "CGPOWER",
+     "d1_deliv": 443836.0,
+     "d2_deliv": 1204661.0,
+     "ratio": 0.3684
+    },
+    {
+     "symbol": "CUMMINSIND",
+     "d1_deliv": 47492.0,
+     "d2_deliv": 206704.0,
+     "ratio": 0.2298
+    },
+    {
+     "symbol": "ENRIN",
+     "d1_deliv": 40191.0,
+     "d2_deliv": 90709.0,
+     "ratio": 0.4431
+    },
+    {
+     "symbol": "HAL",
+     "d1_deliv": 178447.0,
+     "d2_deliv": 468440.0,
+     "ratio": 0.3809
+    },
+    {
+     "symbol": "MAZDOCK",
+     "d1_deliv": 60675.0,
+     "d2_deliv": 162253.0,
+     "ratio": 0.374
+    },
+    {
+     "symbol": "POLYCAB",
+     "d1_deliv": 61488.0,
+     "d2_deliv": 849012.0,
+     "ratio": 0.0724
+    },
+    {
+     "symbol": "POWERINDIA",
+     "d1_deliv": 9074.0,
+     "d2_deliv": 50309.0,
+     "ratio": 0.1804
+    },
+    {
+     "symbol": "SIEMENS",
+     "d1_deliv": 36107.0,
+     "d2_deliv": 36701.0,
+     "ratio": 0.9838
+    },
+    {
+     "symbol": "TMCV",
+     "d1_deliv": 2528222.0,
+     "d2_deliv": 3037660.0,
+     "ratio": 0.8323
     }
    ]
   },
@@ -476,16 +358,134 @@
    "mapped_count": 1,
    "d1_count": 1,
    "d2_count": 1,
-   "d1_deliv": 349461.0,
-   "d2_deliv": 2911865.0,
-   "ratio": 0.12,
+   "d1_deliv": 181185.0,
+   "d2_deliv": 349461.0,
+   "ratio": 0.5185,
    "breakout": false,
    "members": [
     {
      "symbol": "DLF",
-     "d1_deliv": 349461.0,
-     "d2_deliv": 2911865.0,
-     "ratio": 0.12
+     "d1_deliv": 181185.0,
+     "d2_deliv": 349461.0,
+     "ratio": 0.5185
+    }
+   ]
+  },
+  {
+   "sector_index": "Power",
+   "sector_label": "Power",
+   "mapped_count": 4,
+   "d1_count": 4,
+   "d2_count": 4,
+   "d1_deliv": 7107878.0,
+   "d2_deliv": 17452882.0,
+   "ratio": 0.4073,
+   "breakout": false,
+   "members": [
+    {
+     "symbol": "ADANIENSOL",
+     "d1_deliv": 134180.0,
+     "d2_deliv": 729326.0,
+     "ratio": 0.184
+    },
+    {
+     "symbol": "ADANIGREEN",
+     "d1_deliv": 137551.0,
+     "d2_deliv": 512487.0,
+     "ratio": 0.2684
+    },
+    {
+     "symbol": "ADANIPOWER",
+     "d1_deliv": 5867426.0,
+     "d2_deliv": 14661957.0,
+     "ratio": 0.4002
+    },
+    {
+     "symbol": "TATAPOWER",
+     "d1_deliv": 968721.0,
+     "d2_deliv": 1549112.0,
+     "ratio": 0.6253
+    }
+   ]
+  },
+  {
+   "sector_index": "Telecommunication",
+   "sector_label": "Telecommunication",
+   "mapped_count": 1,
+   "d1_count": 1,
+   "d2_count": 1,
+   "d1_deliv": 48110521.0,
+   "d2_deliv": 130095053.0,
+   "ratio": 0.3698,
+   "breakout": false,
+   "members": [
+    {
+     "symbol": "IDEA",
+     "d1_deliv": 48110521.0,
+     "d2_deliv": 130095053.0,
+     "ratio": 0.3698
+    }
+   ]
+  },
+  {
+   "sector_index": "Information Technology",
+   "sector_label": "Information Technology",
+   "mapped_count": 2,
+   "d1_count": 2,
+   "d2_count": 2,
+   "d1_deliv": 773964.0,
+   "d2_deliv": 2304285.0,
+   "ratio": 0.3359,
+   "breakout": false,
+   "members": [
+    {
+     "symbol": "LTM",
+     "d1_deliv": 21763.0,
+     "d2_deliv": 40310.0,
+     "ratio": 0.5399
+    },
+    {
+     "symbol": "WIPRO",
+     "d1_deliv": 752201.0,
+     "d2_deliv": 2263975.0,
+     "ratio": 0.3322
+    }
+   ]
+  },
+  {
+   "sector_index": "Metals & Mining",
+   "sector_label": "Metals & Mining",
+   "mapped_count": 4,
+   "d1_count": 4,
+   "d2_count": 4,
+   "d1_deliv": 3770911.0,
+   "d2_deliv": 11968582.0,
+   "ratio": 0.3151,
+   "breakout": false,
+   "members": [
+    {
+     "symbol": "HINDZINC",
+     "d1_deliv": 387127.0,
+     "d2_deliv": 923877.0,
+     "ratio": 0.419
+    },
+    {
+     "symbol": "JINDALSTEL",
+     "d1_deliv": 61699.0,
+     "d2_deliv": 136738.0,
+     "ratio": 0.4512
+    },
+    {
+     "symbol": "VAML",
+     "d1_deliv": 1518492.0,
+     "d2_deliv": 3381439.0,
+     "ratio": 0.4491
+    },
+    {
+     "symbol": "VEDL",
+     "d1_deliv": 1803593.0,
+     "d2_deliv": 7526528.0,
+     "ratio": 0.2396
     }
    ]
   }
