@@ -1,5 +1,5 @@
 {
- "generated_ist": "2027-01-01 18:27",
+ "generated_ist": "2027-01-01 20:46",
  "group": "NIFTY NEXT 50",
  "D1": "2027-01-01",
  "NTD": "2027-01-04",
@@ -9,7 +9,7 @@
   "minVolRatio": 1.0,
   "minDelivRatio": 1.0
  },
- "results_available": false,
+ "results_available": true,
  "sources": {
   "eq_d1": "2027-01-01",
   "eq_d2": "2026-12-31",
@@ -49,10 +49,10 @@
     "4": true,
     "5": true,
     "6": true,
-    "7": null
+    "7": true
    },
-   "pass_count": 6,
-   "status": "PENDING RESULT CHECK"
+   "pass_count": 7,
+   "status": "QUALIFIED"
   },
   {
    "symbol": "IOC",
@@ -83,9 +83,9 @@
     "4": true,
     "5": true,
     "6": true,
-    "7": null
+    "7": true
    },
-   "pass_count": 5,
+   "pass_count": 6,
    "status": "NOT QUALIFIED"
   },
   {
@@ -117,9 +117,9 @@
     "4": true,
     "5": false,
     "6": true,
-    "7": null
+    "7": true
    },
-   "pass_count": 4,
+   "pass_count": 5,
    "status": "NOT QUALIFIED"
   },
   {
@@ -151,9 +151,9 @@
     "4": true,
     "5": true,
     "6": true,
-    "7": null
+    "7": true
    },
-   "pass_count": 4,
+   "pass_count": 5,
    "status": "NOT QUALIFIED"
   },
   {
@@ -185,9 +185,9 @@
     "4": true,
     "5": false,
     "6": true,
-    "7": null
+    "7": true
    },
-   "pass_count": 4,
+   "pass_count": 5,
    "status": "NOT QUALIFIED"
   },
   {
@@ -219,9 +219,9 @@
     "4": true,
     "5": true,
     "6": true,
-    "7": null
+    "7": true
    },
-   "pass_count": 4,
+   "pass_count": 5,
    "status": "NOT QUALIFIED"
   },
   {
@@ -253,9 +253,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 3,
+   "pass_count": 4,
    "status": "NOT QUALIFIED"
   },
   {
@@ -287,9 +287,9 @@
     "4": true,
     "5": false,
     "6": true,
-    "7": null
+    "7": true
    },
-   "pass_count": 3,
+   "pass_count": 4,
    "status": "NOT QUALIFIED"
   },
   {
@@ -321,9 +321,9 @@
     "4": false,
     "5": true,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 3,
+   "pass_count": 4,
    "status": "NOT QUALIFIED"
   },
   {
@@ -355,9 +355,9 @@
     "4": true,
     "5": false,
     "6": true,
-    "7": null
+    "7": true
    },
-   "pass_count": 3,
+   "pass_count": 4,
    "status": "NOT QUALIFIED"
   },
   {
@@ -389,9 +389,9 @@
     "4": false,
     "5": true,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 3,
+   "pass_count": 4,
    "status": "NOT QUALIFIED"
   },
   {
@@ -423,9 +423,9 @@
     "4": false,
     "5": false,
     "6": true,
-    "7": null
+    "7": true
    },
-   "pass_count": 3,
+   "pass_count": 4,
    "status": "NOT QUALIFIED"
   },
   {
@@ -457,9 +457,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 2,
+   "pass_count": 3,
    "status": "NOT QUALIFIED"
   },
   {
@@ -491,9 +491,9 @@
     "4": false,
     "5": true,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 2,
+   "pass_count": 3,
    "status": "NOT QUALIFIED"
   },
   {
@@ -525,9 +525,9 @@
     "4": false,
     "5": false,
     "6": true,
-    "7": null
+    "7": true
    },
-   "pass_count": 2,
+   "pass_count": 3,
    "status": "NOT QUALIFIED"
   },
   {
@@ -559,9 +559,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 2,
+   "pass_count": 3,
    "status": "NOT QUALIFIED"
   },
   {
@@ -593,9 +593,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 2,
+   "pass_count": 3,
    "status": "NOT QUALIFIED"
   },
   {
@@ -627,9 +627,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 2,
+   "pass_count": 3,
    "status": "NOT QUALIFIED"
   },
   {
@@ -661,9 +661,9 @@
     "4": false,
     "5": true,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 2,
+   "pass_count": 3,
    "status": "NOT QUALIFIED"
   },
   {
@@ -695,9 +695,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 2,
+   "pass_count": 3,
    "status": "NOT QUALIFIED"
   },
   {
@@ -729,9 +729,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 2,
+   "pass_count": 3,
    "status": "NOT QUALIFIED"
   },
   {
@@ -763,9 +763,9 @@
     "4": false,
     "5": true,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 2,
+   "pass_count": 3,
    "status": "NOT QUALIFIED"
   },
   {
@@ -797,9 +797,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -831,9 +831,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -865,9 +865,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -899,9 +899,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -933,9 +933,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -967,9 +967,9 @@
     "4": false,
     "5": false,
     "6": true,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1001,9 +1001,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1035,9 +1035,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1069,9 +1069,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1103,9 +1103,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1137,9 +1137,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1171,9 +1171,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1205,9 +1205,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1239,9 +1239,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1273,9 +1273,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1307,9 +1307,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1341,9 +1341,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1375,9 +1375,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1409,9 +1409,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1443,9 +1443,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1477,9 +1477,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1511,9 +1511,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1545,9 +1545,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1579,9 +1579,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1613,9 +1613,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1647,9 +1647,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1681,9 +1681,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   },
   {
@@ -1715,9 +1715,9 @@
     "4": false,
     "5": false,
     "6": false,
-    "7": null
+    "7": true
    },
-   "pass_count": 1,
+   "pass_count": 2,
    "status": "NOT QUALIFIED"
   }
  ],

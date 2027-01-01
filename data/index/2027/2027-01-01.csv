@@ -44,6 +44,9 @@ Nifty50 TR 2x Leverage,2027-01-01,19392.85,19599.25,19289.15,19499.8
 Nifty50 PR 1x Inverse,2027-01-01,213.65,214.2,212.5,213.05
 Nifty50 PR 2x Leverage,2027-01-01,12698.95,12834.15,12631.1,12769.0
 NIFTY100 Quality 30,2027-01-01,5795.05,5832.5,5784.3,5823.05
+Nifty Power,2027-01-01,-,-,-,7874.38
+Nifty Retail,2027-01-01,-,-,-,3303.17
+Nifty500 Healthcare,2027-01-01,24645.65,24715.25,24483,24661.85
 Nifty MidSmallcap400 50:50,2027-01-01,20023,20159.75,19965.35,20115.55
 Nifty Consumer Services,2027-01-01,-,-,-,3926.5
 Nifty Capital Goods,2027-01-01,-,-,-,15311.59
@@ -88,6 +91,9 @@ Nifty India Defence Equal Weight,2027-01-01,-,-,-,9071.86
 Nifty1000 Equal Weight,2027-01-01,-,-,-,7864.36
 Nifty500 Equal Weight,2027-01-01,14178.05,14273.5,14135.9,14249.75
 NIFTY50 Equal Weight,2027-01-01,33389.5,33567.7,33285.9,33498.55
+Nifty 50 Futures Index,2027-01-01,-,-,-,6067.92
+Nifty 50 Arbitrage,2027-01-01,-,-,-,2795.46
+Nifty 50 Futures TR Index,2027-01-01,-,-,-,27131.83
 Nifty India Corporate Group Index - Mahindra Group,2027-01-01,-,-,-,38443.44
 Nifty India Corporate Group Index - Aditya Birla Group,2027-01-01,-,-,-,9142.31
 Nifty India Corporate Group Index - Tata Group,2027-01-01,-,-,-,14476.42
@@ -149,6 +155,11 @@ Nifty Construction,2027-01-01,-,-,-,10712.3
 Nifty Hospitals,2027-01-01,-,-,-,4692.68
 Nifty Housing Finance,2027-01-01,-,-,-,658.6
 Nifty Insurance,2027-01-01,-,-,-,1805.45
-Nifty Power,2027-01-01,-,-,-,7874.38
-Nifty Retail,2027-01-01,-,-,-,3303.17
-Nifty500 Healthcare,2027-01-01,24645.65,24715.25,24483,24661.85
+Nifty 8-13 yr G-Sec,2027-01-01,3041.66,3041.67,3034.08,3034.49
+Nifty 4-8 yr G-Sec Index,2027-01-01,3338.29,3338.33,3334.57,3334.86
+Nifty 11-15 yr G-Sec Index,2027-01-01,3368.72,3368.74,3360.62,3362.74
+Nifty 15 yr and above G-Sec Index,2027-01-01,3553.59,3553.59,3539.31,3544.52
+Nifty Composite G-sec Index,2027-01-01,3137.87,3137.89,3130.08,3131.35
+Nifty 10 yr Benchmark G-Sec,2027-01-01,2662.77,2662.77,2656.47,2657.09
+Nifty 10 yr Benchmark G-Sec (Clean Price),2027-01-01,848.06,848.06,846.05,846.25
+Nifty 1D Rate Index,2027-01-01,-,-,-,2645.56
