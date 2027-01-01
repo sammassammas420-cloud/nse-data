@@ -1,12 +1,12 @@
 {
- "generated_ist": "2027-01-01 20:46",
+ "generated_ist": "2027-01-02 00:47",
  "D1": "2027-01-01",
  "D2": "2026-12-31",
  "status": {
-  "last_run_ist": "2027-01-01 17:31",
+  "last_run_ist": "2027-01-02 00:46",
   "blocked_by_nse": false,
-  "backfill_complete": false,
-  "eq_days_stored": 493,
+  "backfill_complete": true,
+  "eq_days_stored": 494,
   "pending": []
  },
  "rejected_count": 3,
@@ -17,42 +17,42 @@
    "ok": true
   },
   "02": {
-   "generated_ist": "2027-01-01 20:45",
+   "generated_ist": "2027-01-02 00:47",
    "D1": null,
    "ok": true
   },
   "03": {
-   "generated_ist": "2027-01-01 20:45",
+   "generated_ist": "2027-01-02 00:47",
    "D1": "2027-01-01",
    "ok": true
   },
   "04": {
-   "generated_ist": "2027-01-01 20:45",
+   "generated_ist": "2027-01-02 00:47",
    "D1": "2027-01-01",
    "ok": true
   },
   "05": {
-   "generated_ist": "2027-01-01 20:45",
+   "generated_ist": "2027-01-02 00:47",
    "D1": "2027-01-01",
    "ok": true
   },
   "05b": {
-   "generated_ist": "2027-01-01 20:45",
+   "generated_ist": "2027-01-02 00:47",
    "D1": "2027-01-01",
    "ok": true
   },
   "08": {
-   "generated_ist": "2027-01-01 20:46",
+   "generated_ist": "2027-01-02 00:47",
    "D1": "2027-01-01",
    "ok": true
   },
   "11": {
-   "generated_ist": "2027-01-01 20:46",
+   "generated_ist": "2027-01-02 00:47",
    "D1": "2027-01-01",
    "ok": true
   },
   "12": {
-   "generated_ist": "2027-01-01 20:46",
+   "generated_ist": "2027-01-02 00:47",
    "D1": "2027-01-01",
    "ok": true
   }
